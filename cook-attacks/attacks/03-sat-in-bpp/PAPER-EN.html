@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Second Attack: SAT in BPP</title>
+<style>
+body { font-family: Georgia, 'Times New Roman', serif; max-width: 44em;
+  margin: 3em auto; padding: 0 1.2em; line-height: 1.55; color: #111; }
+h1 { font-size: 1.7em; line-height: 1.25; } h2 { font-size: 1.25em; margin-top: 1.6em; }
+blockquote { border-left: 3px solid #888; margin-left: 0; padding-left: 1em; color: #333; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; }
+table { border-collapse: collapse; } td, th { border: 1px solid #bbb; padding: 0.3em 0.6em; }
+</style></head><body>
+<h1>The Second Attack: SAT in BPP</h1>
+<h2>Randomised decision is witness sampling, and sampling must concentrate</h2>
+<p><strong>Ali Sheikh — co-authored Humanity</strong></p>
+<p>31 December 2026 · Version 1.0 · Local work, unpublished</p>
+<p><strong>Keywords:</strong> SAT; BPP; RP; self-reducibility; Valiant–Vazirani;
+isolation; deficiency equation; witness sampling</p>
+<h2>Verdict</h2>
+<p>The statement under attack is one sentence: <strong>SAT ∈ BPP</strong> — one
+randomised polynomial-time machine whose error is at most 1/3 on
+every formula, worst case, no ensemble, no censoring. This paper
+attacks it from both sides and closes its shape.</p>
+<p>First, the two-sided error is an illusion for SAT. Because a
+witness can be checked, SAT ∈ BPP if and only if SAT ∈ RP if and
+only if NP = RP, and both are equivalent to a randomised sampler
+that outputs a satisfying assignment with inverse-polynomial
+probability on every satisfiable formula (Theorem 1). Whoever
+proves SAT ∈ BPP has built a witness finder; whoever builds a
+witness finder has proved SAT ∈ BPP. There is no weaker
+randomised-decision statement hiding between them.</p>
+<p>Second, the price of truth is exact and cited: NP = RP,
+coNP = coRP, the polynomial hierarchy inside BPP (Zachos),
+NP ⊆ P/poly (Adleman; Bennett–Gill), PH = Σ₂ (Karp–Lipton, and
+again by combining the previous two). The coins can even be
+frozen: for each input length a single coin string is good for
+every formula of that length — but finding it in polynomial time
+is exactly P = NP given the machine (Theorem 5). Randomness here
+is advice whose existence is free and whose address is the whole
+problem.</p>
+<p>Third, the explicit randomised schemes that do not concentrate on
+the solution set are dead, by exact arithmetic: uniform sampling,
+formula-blind sampling, bounded-marginal product sampling, random
+restriction with subcube enumeration, and random hash-cell
+enumeration all succeed with probability at most
+<code>(assignments tested) / 2^n</code> on unique-solution formulas, or the
+stated exponential analogue (Theorem 2). Isolation does not save
+them: by Valiant–Vazirani, deciding unique-solution formulas in
+BPP is equivalent to SAT ∈ BPP itself (Theorem 3) — isolation
+removes ambiguity, not search. Counting modulo a random prime
+would suffice, and that is the point: the randomness in the
+modulus is cheap, computing the residue is the counting gate
+(Theorem 4).</p>
+<p><strong>Reservation, stated once:</strong> SAT ∈ BPP itself is neither proved
+nor refuted here. Every scheme closed above is closed in its
+stated scope only; none is a lower bound against BPP, and no
+ensemble rate below is worst-case evidence. Try the equivalences,
+discuss them with scientists, researchers, and trusted sources,
+and return with a sampler that concentrates — or a proof that
+none can.</p>
+<h2>1. The sentence, exactly</h2>
+<p>Fix an encoding of Boolean formulas; <code>m = |φ|</code> is encoded length,
+<code>n ≤ m</code> the number of variables, <code>S(φ)</code> the number of satisfying
+assignments, <code>Sol(φ)</code> the set of them.</p>
+<blockquote>
+<p><strong>SAT ∈ BPP.</strong> There is a randomised machine <code>M</code> and a
+polynomial clock such that for every formula <code>φ</code>, <code>M(φ)</code> halts
+within the clock and answers correctly with probability at
+least 2/3 over its coins.</p>
+</blockquote>
+<p>In the deficiency equation <code>G = (μ, γ, A, δmax, π)</code>: the goal <code>γ</code>
+is the verdict on every formula; the archive <code>A</code> is the machine's
+program, constant size; the permitted deficiency is
+<code>δmax = 1/3</code>, worst case — the one slot moved from the uniform
+growth sentence, where <code>δmax</code> was 0; confirmation <code>π</code> is the
+machine alone, with coins. Two features carry all the weight.
+The error bound is <strong>worst case</strong>: a machine right on 99% of an
+ensemble and wrong on one formula family has not crossed this
+sentence, whatever its measured <code>δ</code>. And <strong>no case is censored</strong>:
+a formula the machine cannot answer is an error, not an abstention.
+Distributional success, however well measured, is a different
+statement with its ensemble in its name.</p>
+<p>Amplification is free and will be used silently: repeating <code>M</code>
+polynomially many times and taking a majority drives the error
+below <code>2^-q(m)</code> for any fixed polynomial <code>q</code>, still in polynomial
+time (Chernoff bound, cited).</p>
+<h2>2. Two-sided error collapses: decision is sampling</h2>
+<p><strong>Theorem 1 (equivalence chain).</strong> The following are equivalent:</p>
+<ol>
+<li>SAT ∈ BPP.</li>
+<li>SAT ∈ RP.</li>
+<li>NP = RP.</li>
+<li>NP ⊆ BPP.</li>
+<li><strong>Sampler form.</strong> There is a randomised polynomial-time
+   algorithm <code>A</code> and a polynomial <code>p</code> such that for every
+   satisfiable <code>φ</code>, <code>Pr[A(φ) ∈ Sol(φ)] ≥ 1/p(m)</code>.</li>
+</ol>
+<p><em>Proof.</em> (2)⇒(1) and (4)⇒(1) are immediate, since RP ⊆ BPP and
+SAT ∈ NP. (1)⇒(4): every NP language reduces to SAT in
+deterministic polynomial time (Cook–Levin, cited); compose the
+reduction with <code>M</code>. (1)⇒(5): amplify <code>M</code> to error at most
+<code>1/(10n)</code> per query. Build an assignment greedily: for
+<code>i = 1, …, n</code>, ask the amplified <code>M</code> whether the residual formula
+with the prefix fixed so far and <code>x_i = 0</code> is satisfiable; set
+<code>x_i = 0</code> if it says yes, else <code>x_i = 1</code>. If <code>φ</code> is satisfiable
+and every answer is correct, the invariant "the residual formula
+is satisfiable" is preserved at each step, and the final
+assignment satisfies <code>φ</code>. All <code>n</code> answers are correct with
+probability at least <code>1 − n·(1/(10n)) = 9/10</code> by the union bound,
+so the greedy procedure is a sampler with <code>p</code> constant. (5)⇒(2):
+run <code>A</code> independently <code>2p(m)</code> times, verify each output
+deterministically, accept if and only if some output satisfies
+<code>φ</code>. On unsatisfiable <code>φ</code> no output can verify, so acceptance
+probability is exactly 0. On satisfiable <code>φ</code> the failure
+probability is at most <code>(1 − 1/p(m))^{2p(m)} ≤ e^-2 &lt; 1/3</code>. That
+is an RP machine. (2)⇒(3): RP is closed under polynomial-time
+many-one reductions (reduce, then run; the one-sided error is
+preserved), so SAT ∈ RP gives NP ⊆ RP, and RP ⊆ NP always.
+(3)⇒(4) is immediate. ∎</p>
+<p>Three consequences locate the statement.</p>
+<p><strong>The error direction is free; the witness is the price.</strong> A BPP
+decider for SAT can be converted into a machine that never accepts
+an unsatisfiable formula, because verification filters every false
+accept. What cannot be filtered is a false reject on a satisfiable
+formula — that is the whole content of the statement, and it is
+exactly the sampler's failure probability. In door language: the
+door count <code>S</code> may be 1, the solution unique and checkable in
+polynomial time, and the statement still asks the machine to
+<em>arrive</em> at that one assignment with inverse-polynomial
+probability, uniformly over formulas.</p>
+<p><strong>Amplification is load-bearing, not cosmetic.</strong> The greedy
+construction spends one query per variable; an unamplified oracle
+with error 1/3 per query corrupts the prefix with probability
+approaching 1. The witness (E1) shows the mechanism at declared
+sizes: 300 seeded random 3-CNF formulas (<code>v = 12</code>, 51 clauses;
+225 satisfiable, 75 unsatisfiable), a simulated oracle with
+independent per-query error <code>ε</code>, 200 trials per formula. At
+<code>ε = 1/3</code> the satisfiable acceptance rate is 874/45000 ≈ 0.019 —
+the construction is destroyed, as the union bound permits. At
+<code>ε = 0.05</code> it is 26664/45000 ≈ 0.593, above the union-bound floor
+<code>1 − 12ε = 0.40</code>. At <code>ε = 0.01</code> it is 40687/45000 ≈ 0.904, above
+the floor 0.88. And at every <code>ε</code>, unsatisfiable formulas are
+accepted in <strong>0 of 15000</strong> trials: verification, not the oracle,
+carries the one-sidedness. This is a control for Theorem 1's
+mechanism, not evidence that the oracle exists.</p>
+<p><strong>The sampler form is the sharpest statement.</strong> It has one
+quantifier pattern to attack — <code>∃A ∃p ∀φ</code> satisfiable,
+<code>Pr[A(φ) ∈ Sol(φ)] ≥ 1/p(m)</code> — and its negation is equally
+concrete: every randomised polynomial-time sampler has a
+satisfiable formula on which it hits the solution set with
+probability below every inverse polynomial (for the <code>p</code> it
+claims). Sections 4–6 attack the sampler form scheme by scheme;
+Section 7 prices refuting it in general.</p>
+<h2>3. The price of truth</h2>
+<p>External theorems, cited not reproved. If SAT ∈ BPP, then by
+Theorem 1, NP = RP and, by complementation, coNP = coRP. Zachos
+(1988, cited) proved the hierarchy collapses into the coins:
+NP ⊆ BPP implies PH ⊆ BPP, indeed PH = BPP = MA = AM. Adleman
+(1978, cited), extended to two-sided error by Bennett and Gill
+(1981, cited), proved BPP ⊆ P/poly, so NP ⊆ BPP gives
+NP ⊆ P/poly; Karp–Lipton (1980, cited) then collapses PH to Σ₂,
+as does combining PH ⊆ BPP with Sipser–Gács–Lautemann
+(BPP ⊆ Σ₂ ∩ Π₂, cited). And if derandomisation ever proves
+BPP = P — a conjecture, cited as such, not a theorem — then
+SAT ∈ BPP would give P = NP outright. The statement is therefore
+not a soft intermediate: it collapses the hierarchy, kills
+one-way functions of the usual kind (via NP ⊆ P/poly, cited), and
+stands one derandomisation away from the full equality. That is
+the price a proof must be willing to pay, stated before anyone
+tries to pay it.</p>
+<p>The advice route deserves its own theorem, because it shows
+exactly where the uniformity hides.</p>
+<p><strong>Theorem 5 (coins freeze; finding them is the problem).</strong> If
+SAT ∈ BPP via machine <code>M</code>, then for each input length <code>m</code> there
+exists a coin string <code>r_m</code>, of polynomial length, such that
+<code>M(φ; r_m)</code> is correct for every formula <code>φ</code> of length <code>m</code>.
+Moreover, if a deterministic polynomial-time procedure <code>F</code> outputs
+such an <code>r_m</code> from <code>1^m</code>, then SAT ∈ P.</p>
+<p><em>Proof.</em> Amplify <code>M</code> to error at most <code>2^{-(2m+1)}</code> on length-<code>m</code>
+inputs. There are at most <code>2^m</code> such inputs, so by the union
+bound the fraction of coin strings that err on at least one input
+is at most <code>2^m · 2^{-(2m+1)} = 2^{-(m+1)} &lt; 1</code>; a good string
+exists. If <code>F</code> finds one uniformly, the deterministic machine
+that computes <code>r_m = F(1^m)</code> and simulates <code>M(φ; r_m)</code> decides
+SAT in polynomial time. ∎</p>
+<p>Witness E7 is the arithmetic at declared lengths: at <code>m = 40</code>,
+amplified error <code>2^-81</code>, at most <code>2^40</code> inputs, bad coin fraction
+at most <code>2^-41</code>. The good coins are overwhelmingly abundant and
+completely unaddressed: testing a candidate <code>r</code> requires knowing
+the verdicts it must match. In archive language, the archive slot
+<code>A</code> can hold the answer for a whole length, but building that
+archive uniformly is the growth statement returning through the
+advice door. Existence of advice is priced (NP ⊆ P/poly, open);
+a uniform advice-finder is P = NP. Between them sits exactly the
+randomised machine, which is why SAT ∈ BPP is weaker than
+P = NP and stronger than advice.</p>
+<h2>4. Density: schemes that do not concentrate are dead</h2>
+<p>Theorem 1(5) says the sampler's output distribution must place
+inverse-polynomial mass on <code>Sol(φ)</code> for every satisfiable <code>φ</code>,
+including formulas with <code>S(φ) = 1</code>, where the solution density in
+the cube is <code>2^-n</code>. Any scheme whose tested assignments are
+spread over the cube without using the formula's structure to
+concentrate pays the density in full.</p>
+<p><strong>Theorem 2 (density barrier, scheme by scheme).</strong> Each of the
+following sampler schemes fails the sampler form, with the stated
+exact success probability on a satisfiable formula with unique
+solution <code>x*</code>:</p>
+<ol>
+<li><strong>Uniform sampling</strong>, <code>q</code> samples: success
+   <code>1 − (1 − 2^-n)^q ≤ q/2^n</code>.</li>
+<li><strong>Formula-blind sampling</strong>: the output distribution <code>D</code>
+   depends only on <code>n</code>, not on <code>φ</code>. Then some <code>x</code> has
+   <code>D(x) ≤ 2^-n</code>, and the unit-clause formula forcing <code>x</code> defeats
+   the scheme; more strongly, <code>D(x) ≥ 1/poly(n)</code> for all <code>x</code> is
+   impossible since the masses sum to 1 over <code>2^n</code> points.</li>
+<li><strong>Bounded-marginal product sampling</strong>: independent bits, each
+   marginal in <code>[c, 1−c]</code> for a constant <code>c &gt; 0</code> (marginals may
+   depend on <code>φ</code> arbitrarily): one sample hits <code>x*</code> with
+   probability at most <code>(1−c)^n</code>; <code>q</code> samples, at most
+   <code>q(1−c)^n</code>.</li>
+<li><strong>Random restriction + enumeration</strong>: fix <code>n − c</code> variables
+   uniformly, enumerate the <code>2^c</code> subcube, <code>q</code> trials: success
+   <code>1 − (1 − 2^{-(n−c)})^q ≤ q·2^c/2^n</code>, i.e. at most
+   (assignments enumerated)<code>/2^n</code>. Polynomial total work forces
+   <code>q·2^c</code> polynomial, hence success exponentially small.</li>
+<li><strong>Random hash cell + enumeration</strong>: random affine hash with
+   <code>k</code> bits, enumerate one random cell (size <code>2^{n−k}</code>), <code>q</code>
+   trials: success <code>1 − (1 − 2^-k)^q ≤ q·2^{n−k}/2^n</code>, again at
+   most (assignments enumerated)<code>/2^n</code>.</li>
+</ol>
+<p><em>Proof.</em> (1) is the binomial formula and <code>1 − (1−t)^q ≤ qt</code>.
+(2) is counting. (3): each bit matches <code>x*</code> with probability at
+most <code>1 − c</code>, independently. (4): the subcube contains <code>x*</code> if
+and only if the fixed part agrees with <code>x*</code>, probability
+<code>2^{-(n−c)}</code> per trial. (5): the chosen cell contains <code>x*</code> if
+and only if the cell is <code>h(x*)</code>, probability <code>2^-k</code> per trial for
+a uniform random cell, and likewise for a fixed cell under a
+uniform random affine hash. ∎</p>
+<p>The common law is worth naming: <strong>enumeration budget is density</strong>.
+A scheme that tests <code>T</code> assignments chosen without concentrating
+on <code>Sol(φ)</code> succeeds on a unique-solution formula with
+probability at most about <code>T/2^n</code>; polynomial <code>T</code> is exponentially
+short. The sampler that Theorem 1 demands must therefore do the
+one thing these schemes refuse: read the formula and move its
+mass onto the solution set, for every formula, including the
+adversarial one. For the unit-clause family <code>φ_x</code> forcing each
+<code>x ∈ {0,1}^n</code>, the sampler's distribution must satisfy
+<code>D_{φ_x}({x}) ≥ 1/poly(n)</code> for every <code>x</code> — the distribution must
+travel with the formula essentially to a point. That is not a
+contradiction; it is the job description.</p>
+<p><em>Witness (exact arithmetic, with the declared predictions and
+their failures).</em> E2: unique solution, <code>q = n^3</code> uniform samples.
+Hit probability 0.624 at <code>n = 10</code> — the declared prediction
+"below 1/3 at every declared <code>n</code>" <strong>fails</strong> at <code>n = 10</code>, because
+<code>q = 1000</code> samples against a cube of 1024 is not a polynomial
+budget against an exponential cube yet; it is the whole cube. The
+prediction holds from <code>n = 16</code> on: 0.0606 at <code>n = 16</code>, 0.00760 at
+<code>n = 20</code>, 0.000824 at <code>n = 24</code>, <code>7.6×10^-6</code> at <code>n = 32</code>. The
+solution count needed for hit probability 2/3 at <code>q = n^3</code> grows
+from 2 at <code>n = 10</code> to 143995 at <code>n = 32</code>, a vanishing fraction of
+the cube that is nevertheless exponentially large in absolute
+terms — density, not fraction, is the currency. E4: restriction
+and hash cell with <code>c = ceil(3 log2 n)</code> free variables and
+<code>q = n^3</code> trials. Success is <code>1 − 1.4×10^-6</code> at <code>n = 24</code> — the
+declared prediction <strong>fails</strong> there too, for the same finite-size
+reason: the enumerated budget <code>q·2^c</code> exceeds the cube. It falls
+below 1/3 at <code>n = 32</code> (0.221) and is <code>5.1×10^-5</code> at <code>n = 48</code>,
+<code>3.7×10^-9</code> at <code>n = 64</code>. Both failures are recorded, not repaired:
+the theorem is the exact formula and its asymptotics; the finite
+crossing points are where polynomial budgets stop covering the
+cube, and the declaration's uniform "below 1/3" was wrong at the
+small end. A scheme-specific death at asymptotic sizes is not a
+BPP lower bound, and small-size success is not a sampler.</p>
+<p>What Theorem 2 does not close is named plainly: a sampler whose
+marginals approach 0 or 1 as a function of the formula, a
+branching process guided by clause structure, a local search that
+walks toward solutions — all concentrate, and none is touched by
+density. They are priced in Sections 5 and 6.</p>
+<h2>5. Isolation removes ambiguity, not search</h2>
+<p>A natural hope: if the solution were unique, perhaps it would be
+easier to find or to detect — the door already at <code>S = 1</code>.
+Valiant–Vazirani (1986, cited) closes that hope in both
+directions: there is a randomised polynomial-time map taking <code>φ</code>
+to <code>ψ</code> such that unsatisfiable <code>φ</code> gives unsatisfiable <code>ψ</code>
+always, and satisfiable <code>φ</code> gives <code>ψ</code> with exactly one satisfying
+assignment with probability at least <code>1/(8n)</code>. The map adds random
+affine hash constraints <code>h(x) = 0</code> with the number of hash bits
+guessed.</p>
+<p><strong>Theorem 3 (unique is as hard as general, in BPP).</strong> The promise
+problem UniqueSAT — distinguish <code>S(φ) = 1</code> from <code>S(φ) = 0</code>, no
+guarantee otherwise — is in BPP (as a promise problem) if and
+only if SAT ∈ BPP.</p>
+<p><em>Proof.</em> If SAT ∈ BPP, the same machine decides the promise.
+Conversely, given a BPP promise machine, amplify its error to at
+most <code>1/(1000n)</code> on promise inputs. Repeat the Valiant–Vazirani
+map <code>24n</code> times independently and run the promise machine on each
+image; accept if any run accepts. If <code>φ</code> is unsatisfiable, every
+image is unsatisfiable, a promise NO instance, so each run
+accepts with probability at most <code>1/(1000n)</code> and the union bound
+caps false acceptance at <code>24/1000</code>. If <code>φ</code> is satisfiable, each
+trial isolates with probability at least <code>1/(8n)</code>, so no trial
+isolates with probability at most <code>(1 − 1/(8n))^{24n} ≤ e^-3 &lt;
+0.05</code>; an isolating trial is a promise YES instance and is
+accepted with probability at least <code>1 − 1/(1000n)</code>, while
+non-isolating trials may answer arbitrarily — acceptance there is
+correct, rejection merely wastes the trial. Total acceptance on
+satisfiable <code>φ</code> exceeds 2/3. Hence SAT ∈ BPP, and by Theorem 1,
+NP = RP. ∎</p>
+<p><em>Witness (mechanism control).</em> E3: solution sets of exact sizes
+<code>S ∈ {1, 4, 16, 64, 256}</code> in <code>{0,1}^14</code>, random affine hashing,
+4000 trials each. With the hash-bit count chosen optimally for
+the known <code>S</code>, isolation rates are 0.496, 0.331, 0.310, 0.303,
+0.310 — all above the <code>1/8</code> floor of the cited proof. With the
+count guessed uniformly from <code>{2, …, 15}</code>, rates are 0.036 to
+0.104, above the <code>1/(8·14) ≈ 0.0089</code> floor. The <code>S = 0</code> control
+isolates in 0 of 4000 trials, as it must. Isolation works exactly
+as advertised — and the isolated formula still has to be solved.
+Its solution density is <code>2^-n</code>; Theorem 2 applies to it with full
+force. Hashing moves the deficiency from "which solution" to
+"where is the one solution", and the second is the statement.</p>
+<h2>6. Counting routes: the randomness is cheap, the residue is not</h2>
+<p><strong>Theorem 4 (random-modulus counting suffices).</strong> Suppose a
+deterministic polynomial-time algorithm computes <code>S(φ) mod p</code> for
+every formula <code>φ</code> and every prime <code>p ≤ 2|φ|^4</code> (given in binary).
+Then SAT ∈ RP, hence NP = RP.</p>
+<p><em>Proof.</em> On input <code>φ</code> of length <code>m</code>, choose a uniform random
+prime <code>p</code> in <code>[m^4, 2m^4]</code> (sampling a random prime in a
+polynomial interval is randomised polynomial time, cited) and
+compute <code>S(φ) mod p</code>. Accept if and only if the residue is
+nonzero. If <code>φ</code> is unsatisfiable, <code>S = 0</code>, the residue is 0, and
+the machine never accepts. If <code>φ</code> is satisfiable, it fails only
+when <code>p</code> divides <code>S</code>. Now <code>1 ≤ S ≤ 2^n</code>, so <code>S</code> has at most <code>n</code>
+prime divisors counted with multiplicity, while the interval
+contains <code>Ω(m^4 / log m)</code> primes (prime number theorem, cited);
+the failure probability is at most <code>n / Ω(m^4/log m)</code>, below 1/3
+for all large <code>m</code>, and small <code>m</code> are decided by brute force. ∎</p>
+<p><em>Witness (information check).</em> E5: the interval
+<code>[10^6, 2×10^6]</code> contains 70435 primes; none of them divides
+<code>S = 1</code>, <code>S = 2310</code>, or <code>S = 2·3·5·7·11·13·17·19·23·29</code>. A random
+large prime separates <code>S = 0</code> from <code>S &gt; 0</code> with overwhelming
+probability <em>given the residue</em>. The theorem's content is the
+converse reading: the entire difficulty sits in computing the
+residue. Fixed finite modulus sets are already dead (archive,
+Theorem 5 of the uniform growth paper: an explicit instance with
+<code>S = 2310</code> reading 0 modulo 2, 3, 5, 7, 11); a random modulus
+escapes that family only by moving the gate to modular counting,
+where <code>#SAT mod 2</code> is ⊕P-complete (cited) and exact counting is</p>
+<h1>P-complete with PH inside <code>P^#P</code> by Toda's theorem (cited).</h1>
+<p>Approximation does not soften the gate: a multiplicative
+approximation to <code>S</code> must output 0 exactly when <code>S = 0</code>, which is
+zero-detection, which decides SAT; an additive approximation with
+error below 1/2 rounds to the exact count. Approximate counting
+with an NP oracle is in BPP^NP (Stockmeyer, cited) — the oracle is
+doing the concentrating, and removing it is the statement again.</p>
+<p>The same pricing covers local search. Schöning's algorithm
+(cited) decides k-SAT in time <code>(2 − 2/(k+1))^n</code> up to polynomial
+factors: a randomised walk whose per-trial success probability on
+worst-case satisfiable formulas is exponentially small, repaid by
+exponentially many trials. That is a better exponential, not a
+sampler: Theorem 1(5) needs inverse-polynomial success per trial,
+uniformly. <em>Witness (diagnostic only).</em> E6: planted-solution
+random 3-CNF at clause ratio 4.26, Schöning-style walk (random
+start, <code>3v</code> flips), 500 trials per size. Success rates: 151/500
+at <code>v = 30</code>, 32/500 at <code>v = 50</code>, 21/500 at <code>v = 80</code>. The ensemble
+is planted, the denominator is 500, the censored fraction is 0,
+and the rates are reported as they fall: they show a walk that
+works on an ensemble at small sizes and decays — distributional
+evidence, in the distributional slot, crossing to worst case in
+neither direction.</p>
+<h2>7. The refutation side, and its barriers</h2>
+<p>Refuting SAT ∈ BPP means proving every randomised
+polynomial-time machine errs with probability above 1/3 on some
+formula — equivalently, by Theorem 1, that no sampler
+concentrates. The known barriers price the proof shapes. Oracle
+worlds exist on both sides (cited): relative to a random oracle,
+BPP sits strictly inside NP ∩ coNP almost surely, so
+NP ⊄ BPP there; and there are oracles relative to which
+NP ⊆ BPP. A relativising argument — black-box simulation,
+diagonalisation against candidate machines — therefore settles
+neither direction. Aaronson–Wigderson (2009, cited) strengthened
+this: NP ⊄ BPP relative to a multilinear extension oracle, so a
+proof of SAT ∈ BPP must not algebrize either. The circuit route
+to refutation — superpolynomial circuits for SAT — proves the
+strictly stronger NP ⊄ P/poly, and a natural property carrying it
+would break standard pseudorandomness assumptions
+(Razborov–Rudich 1997, cited). None of this says the statement is
+true; it says the refutation, like the proof, needs an ingredient
+that uses the formula's structure non-black-box, and no such
+ingredient is known on either side. That symmetry is the honest
+frontier of this attack: the statement is exactly priced, its
+equivalent forms are proved, its explicit schemes are dead, and
+its truth value is open with barriers on both doors.</p>
+<h2>8. The sharpest next statements</h2>
+<p>In order of sharpness, each losable in one place:</p>
+<ol>
+<li><strong>Sampler form (equivalent).</strong> A randomised polynomial-time
+   <code>A</code> and polynomial <code>p</code> with <code>Pr[A(φ) ∈ Sol(φ)] ≥ 1/p(m)</code> for
+   every satisfiable <code>φ</code>. Building it proves SAT ∈ BPP and
+   NP = RP; refuting it for every <code>A</code> proves NP ⊄ BPP. This is
+   the statement to attack, in either direction.</li>
+<li><strong>UniqueSAT in BPP (equivalent, Theorem 3).</strong> A promise
+   machine for <code>S = 1</code> versus <code>S = 0</code>. Isolation is free; the
+   search inside the isolated formula is the whole price.</li>
+<li><strong>Modular counting (sufficient, Theorem 4).</strong> A polynomial-time
+   algorithm for <code>S(φ) mod p</code>, <code>p</code> a random prime of polynomial
+   size. Stronger than needed — counting sits above the
+   hierarchy — but a concrete gate with a name.</li>
+<li><strong>Coin-finding (stronger, Theorem 5).</strong> A uniform finder for
+   the good coin string per length. Equivalent to P = NP given
+   the BPP machine; advice existence alone is NP ⊆ P/poly.</li>
+<li><strong>Next sampler classes to close or crack.</strong> Product samplers
+   whose marginals are computed from local clause statistics;
+   bounded-depth sampler circuits; walks with declared potentials.
+   Each is a stated class that can lose, unlike BPP itself, which
+   no finite experiment can lose.</li>
+</ol>
+<p>Evidence that would change this paper's verdict is item 1 in
+either direction, or item 2. A sampler succeeding on ensembles,
+however large, changes nothing until its worst-case formula is
+named; a scheme dying changes nothing beyond its stated scope.
+Until then the coverage stands: randomised decision for SAT is
+witness sampling, sampling must concentrate on a set that can be
+a single point in an exponential cube, isolation and hashing move
+the deficiency without removing it, and the coins that would
+settle every formula of a length exist without an address.</p>
+<p>Try it: <code>python3 verification/witness.py</code> regenerates every number
+above from seed 20261231; <code>python3 verification/audit.py</code> reruns it
+in a fresh directory, requires byte-identical results, checks the
+declaration lock, and checks the package manifest.</p>
+<p>My deficiency is that I cannot try this for you; try it yourself.</p>
+</body></html>

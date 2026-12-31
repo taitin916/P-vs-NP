@@ -1,0 +1,107 @@
+{
+  "calibration": {
+    "assignments": 64,
+    "flip_counts_per_variable": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "n": 6
+  },
+  "e1_restriction": {
+    "blocks": 16,
+    "mean_max_surviving_term_width": 2.0393,
+    "mean_parity_decision_tree_depth": 15.9374,
+    "mean_surviving_terms": 2.4281,
+    "mean_unset": 15.9374,
+    "term_width": 4,
+    "trials": 10000,
+    "unset_probability": 0.25,
+    "variables": 64
+  },
+  "e2_degrees": {
+    "functions": {
+      "AND": {
+        "degree": 8,
+        "monomials": 1
+      },
+      "MAJORITY": {
+        "degree": 8,
+        "monomials": 93
+      },
+      "MOD3_eq0": {
+        "degree": 8,
+        "monomials": 200
+      },
+      "MOD3_eq1": {
+        "degree": 8,
+        "monomials": 199
+      },
+      "OR": {
+        "degree": 8,
+        "monomials": 255
+      },
+      "PARITY": {
+        "degree": 8,
+        "monomials": 255
+      }
+    },
+    "n": 8
+  },
+  "e3_modular_counting": {
+    "rows": [
+      {
+        "k_range": [
+          3,
+          20
+        ],
+        "prime": 2,
+        "refutable_by_pure_counting_k": []
+      },
+      {
+        "k_range": [
+          3,
+          20
+        ],
+        "prime": 3,
+        "refutable_by_pure_counting_k": []
+      },
+      {
+        "k_range": [
+          3,
+          20
+        ],
+        "prime": 5,
+        "refutable_by_pure_counting_k": [
+          3
+        ]
+      }
+    ]
+  },
+  "e4_depth2_illustration": {
+    "rows": [
+      {
+        "clauses_M": 1048576,
+        "exponent_sqrt_k_ln_n": 21.91923844293413,
+        "k": 10,
+        "log2_n": 10
+      },
+      {
+        "clauses_M": 1099511627776,
+        "exponent_sqrt_k_ln_n": 61.99696856577434,
+        "k": 20,
+        "log2_n": 20
+      },
+      {
+        "clauses_M": 1208925819614629174706176,
+        "exponent_sqrt_k_ln_n": 175.35390754347304,
+        "k": 40,
+        "log2_n": 40
+      }
+    ]
+  },
+  "seed": 20261231
+}

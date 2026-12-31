@@ -1,0 +1,161 @@
+{
+  "calibration": {
+    "assignments": 512,
+    "mismatches": 0,
+    "n": 4
+  },
+  "e1_shared_subformula": {
+    "rows": [
+      {
+        "definition_symbols": 12,
+        "definitions": 2,
+        "n": 1,
+        "tree_nodes": 7
+      },
+      {
+        "definition_symbols": 21,
+        "definitions": 3,
+        "n": 2,
+        "tree_nodes": 19
+      },
+      {
+        "definition_symbols": 39,
+        "definitions": 5,
+        "n": 4,
+        "tree_nodes": 91
+      },
+      {
+        "definition_symbols": 75,
+        "definitions": 9,
+        "n": 8,
+        "tree_nodes": 1531
+      },
+      {
+        "definition_symbols": 111,
+        "definitions": 13,
+        "n": 12,
+        "tree_nodes": 24571
+      },
+      {
+        "definition_symbols": 147,
+        "definitions": 17,
+        "n": 16,
+        "tree_nodes": 393211
+      },
+      {
+        "definition_symbols": 183,
+        "definitions": 21,
+        "n": 20,
+        "tree_nodes": 6291451
+      }
+    ]
+  },
+  "e2_pebbling": {
+    "rows": [
+      {
+        "dag_nodes": 15,
+        "dag_resolution_steps": 21,
+        "derivation_tree_nodes": 31,
+        "height": 5,
+        "internal_nodes": 10
+      },
+      {
+        "dag_nodes": 55,
+        "dag_resolution_steps": 91,
+        "derivation_tree_nodes": 1023,
+        "height": 10,
+        "internal_nodes": 45
+      },
+      {
+        "dag_nodes": 120,
+        "dag_resolution_steps": 211,
+        "derivation_tree_nodes": 32767,
+        "height": 15,
+        "internal_nodes": 105
+      },
+      {
+        "dag_nodes": 210,
+        "dag_resolution_steps": 381,
+        "derivation_tree_nodes": 1048575,
+        "height": 20,
+        "internal_nodes": 190
+      },
+      {
+        "dag_nodes": 325,
+        "dag_resolution_steps": 601,
+        "derivation_tree_nodes": 33554431,
+        "height": 25,
+        "internal_nodes": 300
+      },
+      {
+        "dag_nodes": 465,
+        "dag_resolution_steps": 871,
+        "derivation_tree_nodes": 1073741823,
+        "height": 30,
+        "internal_nodes": 435
+      }
+    ]
+  },
+  "e3_counting_circuit": {
+    "rows": [
+      {
+        "counter_width": 4,
+        "definition_symbols": 480,
+        "definitions": 96,
+        "k": 3,
+        "variables": 12
+      },
+      {
+        "counter_width": 5,
+        "definition_symbols": 1500,
+        "definitions": 300,
+        "k": 5,
+        "variables": 30
+      },
+      {
+        "counter_width": 7,
+        "definition_symbols": 7700,
+        "definitions": 1540,
+        "k": 10,
+        "variables": 110
+      },
+      {
+        "counter_width": 9,
+        "definition_symbols": 37800,
+        "definitions": 7560,
+        "k": 20,
+        "variables": 420
+      },
+      {
+        "counter_width": 12,
+        "definition_symbols": 306000,
+        "definitions": 61200,
+        "k": 50,
+        "variables": 2550
+      }
+    ]
+  },
+  "e4_search_space": {
+    "rows": [
+      {
+        "gates": 10,
+        "input_variables": 20,
+        "log10_count": 41.583624920952495,
+        "syntactic_circuit_count_bound": 383375999244747512217600000000000000000000
+      },
+      {
+        "gates": 20,
+        "input_variables": 20,
+        "log10_count": 88.16479930623699,
+        "syntactic_circuit_count_bound": 14615016373309029182036848327162830196559325429760000000000000000000000000000000000000000
+      },
+      {
+        "gates": 40,
+        "input_variables": 20,
+        "log10_count": 190.41689933692848,
+        "syntactic_circuit_count_bound": 26115559639906601068156839921224240528979337359201454653465199260446713203376555815033966469706281811514595737600000000000000000000000000000000000000000000000000000000000000000000000000000000
+      }
+    ]
+  },
+  "seed": 20261231
+}

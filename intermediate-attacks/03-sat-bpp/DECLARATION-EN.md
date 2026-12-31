@@ -2,8 +2,9 @@
 
 ## 1. Declaration
 
-Frozen before any run in this session, 31 December 2026. Published in the P-vs-NP repository,
-intermediate-attacks page. This is the second attack ordered after the uniform
+Frozen before any run in this session, 31 December 2026. Local work,
+unpublished. No publish, no commit, no push is authorised by this
+declaration. This is the second attack ordered after the uniform
 growth map: the first attack (NP = coNP) runs in its own session and
 is not touched here.
 

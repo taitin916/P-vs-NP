@@ -45,7 +45,7 @@ recent Lean 4 runs it.
 
        lean --run DeficiencyDoor.lean
 
-   or, inside this folder, `./run.sh`.
+   or, inside this folder, `sh run.sh`.
 4. Check every proof without running:
 
        lean DeficiencyDoor.lean

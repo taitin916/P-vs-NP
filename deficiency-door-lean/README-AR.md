@@ -44,7 +44,7 @@ Lean 4 حديث يشغّله.
 
        lean --run DeficiencyDoor.lean
 
-   أو داخل هذا المجلد: `./run.sh`
+   أو داخل هذا المجلد: `sh run.sh`
 4. افحص كل البراهين بلا تشغيل:
 
        lean DeficiencyDoor.lean

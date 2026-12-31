@@ -76,3 +76,9 @@ envelopes; hiding a loss.
 
 Try it once, discuss it with scientists, researchers, and trusted
 sources, and return with what you find.
+
+---
+
+## A note
+
+This is not an attempt to win any prize. This is an attempt to spread knowledge and benefit for humanity, and nothing more.

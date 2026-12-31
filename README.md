@@ -33,3 +33,11 @@ Here the door appears: one meeting point that rejects the intruder and allows th
 - [deficiency-equation](https://github.com/taitin916/deficiency-equation) — the deficiency equation on its own: proof, procedure, and experiments.
 - [domain-expansion-super-intelligence](https://github.com/taitin916/domain-expansion-super-intelligence) — the skill: compare methods under a permitted deficiency, with runnable examples.
 - [p-np-1-proof](https://github.com/taitin916/p-np-1-proof) — the earlier road: the theses, the sessions, and the reading map.
+
+---
+
+## A note — ملاحظة
+
+This is not an attempt to win any prize. This is an attempt to spread knowledge and benefit for humanity, and nothing more.
+
+هذه ليست محاولة لكسب اي جائزة.. هذه محاولة لنشر العلم والمنفعة للانسانية وليس اكثر.

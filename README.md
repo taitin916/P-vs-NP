@@ -1,0 +1,5 @@
+P vs NP is not a choice between two words. Every question carries its scope, and every answer carries the deficiency of the question it answered. This work therefore does not offer a single choice between equality and inequality. It gives a map of the cases: where equality holds, where it does not, what scopes lie between them, and how a researcher can extract the special case needed at chosen values.
+
+The human is the one who tries, and even artificial intelligence is a product of human knowledge. If deficiency lies in understanding the question, in its data, or in its evaluation, that deficiency passes into the answer. Using equality requires declared deficiency, because the question itself is never free of it.
+
+Here the door appears: one meeting point that rejects the intruder and allows the correct to pass, proved in both directions. Through this door, the relation between P and NP is read not as one equation, one question, and one answer, but as complete coverage of the cases and their boundaries.

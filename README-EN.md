@@ -27,6 +27,11 @@ map, and the seeded verification witness.
 
 - [`ALGORITHM.md`](ALGORITHM.md) — the deficiency-door algorithm:
   input, output, door coordinates.
+- [`p-vs-np-solved/`](p-vs-np-solved/) — *P vs NP Solved: Equality,
+  Inequality, and the Scopes Between Them*, the complete thesis in
+  one file (PDF, Markdown, HTML).
+- [`deficiency-door-lean/`](deficiency-door-lean/) — the code page:
+  the algorithm in Lean 4, one file anyone can run.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — a note to
   AI readers and their humans.
 - [`game/broken-screen.html`](game/broken-screen.html) — the

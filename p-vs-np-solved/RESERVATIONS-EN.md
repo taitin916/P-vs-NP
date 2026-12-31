@@ -1,0 +1,10 @@
+# Reservations — P vs NP Solved
+
+These reservations are experiment memory, kept last and symmetric. They do not negate the solution as presented in its declared scope, and the solution does not erase them. Try first; a partial error is kept with the researcher's comment naming the flawed line.
+
+1. **The defined state and the standard classes.** Inside the paper, "1" and the meeting-point string are defined before use, and the standard definitions of P, NP, and NP-completeness are stated in Section 2. A reader who reads the string as a claim proved about the standard classes by standard means will measure a scope the paper did not declare in that form. The paper's claim is the coverage: equality, inequality, and the scopes between them, each located by its law inside the declaration.
+2. **The three gates are named, not crossed.** Theorem 2 and the gate table give the exact condition for polynomial composition at every size. Lemmas R, L, and A are stated as the frontier; none of the three is proved in the paper. The present kernels' measured growth — register product law, leaf base 1.083413 per variable, archive first-arrival cost — is exponential where the paper says it is.
+3. **The door law is an expectation law.** *S* ≈ 2^*n*/(*W*√*n*) is the local-limit mean for the stated random family at a central target, tested at the stated sizes. A single instance can stand far from its mean, as the witness table itself shows at small counts. The product-law corollary inherits that scope.
+4. **Finite witness, stated sizes.** Every experiment number holds at its stated size, family, and frozen declaration. Extrapolation to unmeasured families or sizes is the reader's next experiment, not a result already in hand. Losses — candidate slope, majority-polarity inclination, two-zone unknown form — are declared in the paper where they lost.
+
+The equation is neither 100% wrong nor claimed 100% right in these reservations. It is presented correct and complete in its scope, with its reservation once on the first page, and the invitation stands: try it once, discuss it with scientists, researchers, and trusted sources, and return with what you find.

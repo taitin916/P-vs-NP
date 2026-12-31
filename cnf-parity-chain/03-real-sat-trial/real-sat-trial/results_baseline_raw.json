@@ -1,0 +1,8252 @@
+{
+ "detectors": [
+  "mine",
+  "theirs"
+ ],
+ "timeout": 60,
+ "wall_seconds": 847.4,
+ "results": [
+  {
+   "name": "hole10.cnf",
+   "group": "satlib-hole",
+   "family": "pigeonhole (hole)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-hole/hole10.cnf",
+   "vars": 110,
+   "clauses": 561,
+   "bytes": 6271,
+   "solver": "unknown",
+   "solver_seconds": 30.016,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0431,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 1,
+    "verified": true,
+    "entries": 220,
+    "clauses_used": 561,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0378,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "entries": 21,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole",
+    "clauses_used": 561,
+    "clause_share": 1.0,
+    "vars_used": 110
+   }
+  },
+  {
+   "name": "hole6.cnf",
+   "group": "satlib-hole",
+   "family": "pigeonhole (hole)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-hole/hole6.cnf",
+   "vars": 42,
+   "clauses": 133,
+   "bytes": 2575,
+   "solver": "unsat",
+   "solver_seconds": 0.006,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.035,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 1,
+    "verified": true,
+    "entries": 84,
+    "clauses_used": 133,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0289,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "entries": 13,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole",
+    "clauses_used": 133,
+    "clause_share": 1.0,
+    "vars_used": 42
+   }
+  },
+  {
+   "name": "hole7.cnf",
+   "group": "satlib-hole",
+   "family": "pigeonhole (hole)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-hole/hole7.cnf",
+   "vars": 56,
+   "clauses": 204,
+   "bytes": 3724,
+   "solver": "unsat",
+   "solver_seconds": 0.126,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0364,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 1,
+    "verified": true,
+    "entries": 112,
+    "clauses_used": 204,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0294,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "entries": 15,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole",
+    "clauses_used": 204,
+    "clause_share": 1.0,
+    "vars_used": 56
+   }
+  },
+  {
+   "name": "hole8.cnf",
+   "group": "satlib-hole",
+   "family": "pigeonhole (hole)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-hole/hole8.cnf",
+   "vars": 72,
+   "clauses": 297,
+   "bytes": 5217,
+   "solver": "unsat",
+   "solver_seconds": 2.122,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0374,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 1,
+    "verified": true,
+    "entries": 144,
+    "clauses_used": 297,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0342,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "entries": 17,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole",
+    "clauses_used": 297,
+    "clause_share": 1.0,
+    "vars_used": 72
+   }
+  },
+  {
+   "name": "hole9.cnf",
+   "group": "satlib-hole",
+   "family": "pigeonhole (hole)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-hole/hole9.cnf",
+   "vars": 90,
+   "clauses": 415,
+   "bytes": 7098,
+   "solver": "unsat",
+   "solver_seconds": 13.946,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0391,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 1,
+    "verified": true,
+    "entries": 180,
+    "clauses_used": 415,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0338,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "entries": 19,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole",
+    "clauses_used": 415,
+    "clause_share": 1.0,
+    "vars_used": 90
+   }
+  },
+  {
+   "name": "pret150_25.cnf",
+   "group": "satlib-pret",
+   "family": "perturbed parity (pret)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-pret/pret150_25.cnf",
+   "vars": 150,
+   "clauses": 401,
+   "bytes": 11119,
+   "solver": "unsat",
+   "solver_seconds": 0.0,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0336,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 2,
+    "verified": true,
+    "entries": 400,
+    "clauses_used": 400,
+    "clause_share": 0.9975
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0295,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 100,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 400,
+    "clause_share": 0.9975,
+    "vars_used": 150
+   }
+  },
+  {
+   "name": "pret150_40.cnf",
+   "group": "satlib-pret",
+   "family": "perturbed parity (pret)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-pret/pret150_40.cnf",
+   "vars": 150,
+   "clauses": 401,
+   "bytes": 11119,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0334,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 2,
+    "verified": true,
+    "entries": 400,
+    "clauses_used": 400,
+    "clause_share": 0.9975
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0296,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 100,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 400,
+    "clause_share": 0.9975,
+    "vars_used": 150
+   }
+  },
+  {
+   "name": "pret150_60.cnf",
+   "group": "satlib-pret",
+   "family": "perturbed parity (pret)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-pret/pret150_60.cnf",
+   "vars": 150,
+   "clauses": 401,
+   "bytes": 11119,
+   "solver": "unsat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0345,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 2,
+    "verified": true,
+    "entries": 400,
+    "clauses_used": 400,
+    "clause_share": 0.9975
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0301,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 100,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 400,
+    "clause_share": 0.9975,
+    "vars_used": 150
+   }
+  },
+  {
+   "name": "pret150_75.cnf",
+   "group": "satlib-pret",
+   "family": "perturbed parity (pret)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-pret/pret150_75.cnf",
+   "vars": 150,
+   "clauses": 401,
+   "bytes": 11119,
+   "solver": "unsat",
+   "solver_seconds": 0.0,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0348,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 2,
+    "verified": true,
+    "entries": 400,
+    "clauses_used": 400,
+    "clause_share": 0.9975
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0294,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 100,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 400,
+    "clause_share": 0.9975,
+    "vars_used": 150
+   }
+  },
+  {
+   "name": "pret60_25.cnf",
+   "group": "satlib-pret",
+   "family": "perturbed parity (pret)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-pret/pret60_25.cnf",
+   "vars": 60,
+   "clauses": 161,
+   "bytes": 4878,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0329,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 2,
+    "verified": true,
+    "entries": 160,
+    "clauses_used": 160,
+    "clause_share": 0.9938
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0285,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 40,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 160,
+    "clause_share": 0.9938,
+    "vars_used": 60
+   }
+  },
+  {
+   "name": "pret60_40.cnf",
+   "group": "satlib-pret",
+   "family": "perturbed parity (pret)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-pret/pret60_40.cnf",
+   "vars": 60,
+   "clauses": 161,
+   "bytes": 4878,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0358,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 2,
+    "verified": true,
+    "entries": 160,
+    "clauses_used": 160,
+    "clause_share": 0.9938
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0295,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 40,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 160,
+    "clause_share": 0.9938,
+    "vars_used": 60
+   }
+  },
+  {
+   "name": "pret60_60.cnf",
+   "group": "satlib-pret",
+   "family": "perturbed parity (pret)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-pret/pret60_60.cnf",
+   "vars": 60,
+   "clauses": 161,
+   "bytes": 4878,
+   "solver": "unsat",
+   "solver_seconds": 0.0,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0326,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 2,
+    "verified": true,
+    "entries": 160,
+    "clauses_used": 160,
+    "clause_share": 0.9938
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.028,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 40,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 160,
+    "clause_share": 0.9938,
+    "vars_used": 60
+   }
+  },
+  {
+   "name": "pret60_75.cnf",
+   "group": "satlib-pret",
+   "family": "perturbed parity (pret)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-pret/pret60_75.cnf",
+   "vars": 60,
+   "clauses": 161,
+   "bytes": 4878,
+   "solver": "unsat",
+   "solver_seconds": 0.007,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0314,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 2,
+    "verified": true,
+    "entries": 160,
+    "clauses_used": 160,
+    "clause_share": 0.9938
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0283,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 40,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 160,
+    "clause_share": 0.9938,
+    "vars_used": 60
+   }
+  },
+  {
+   "name": "dubois100.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois100.cnf",
+   "vars": 300,
+   "clauses": 598,
+   "bytes": 12607,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0404,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.03,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "dubois20.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois20.cnf",
+   "vars": 60,
+   "clauses": 160,
+   "bytes": 2603,
+   "solver": "unsat",
+   "solver_seconds": 0.0,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0319,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 160,
+    "clauses_used": 160,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0283,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 40,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 160,
+    "clause_share": 1.0,
+    "vars_used": 60
+   }
+  },
+  {
+   "name": "dubois21.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois21.cnf",
+   "vars": 63,
+   "clauses": 168,
+   "bytes": 2723,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0328,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 168,
+    "clauses_used": 168,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0287,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 42,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 168,
+    "clause_share": 1.0,
+    "vars_used": 63
+   }
+  },
+  {
+   "name": "dubois22.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois22.cnf",
+   "vars": 66,
+   "clauses": 176,
+   "bytes": 2843,
+   "solver": "unsat",
+   "solver_seconds": 0.0,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0338,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 176,
+    "clauses_used": 176,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0295,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 44,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 176,
+    "clause_share": 1.0,
+    "vars_used": 66
+   }
+  },
+  {
+   "name": "dubois23.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois23.cnf",
+   "vars": 69,
+   "clauses": 184,
+   "bytes": 2963,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0355,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 184,
+    "clauses_used": 184,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0287,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 46,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 184,
+    "clause_share": 1.0,
+    "vars_used": 69
+   }
+  },
+  {
+   "name": "dubois24.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois24.cnf",
+   "vars": 72,
+   "clauses": 192,
+   "bytes": 3083,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0329,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 192,
+    "clauses_used": 192,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0315,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 48,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 192,
+    "clause_share": 1.0,
+    "vars_used": 72
+   }
+  },
+  {
+   "name": "dubois25.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois25.cnf",
+   "vars": 75,
+   "clauses": 200,
+   "bytes": 3203,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0331,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 200,
+    "clauses_used": 200,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0327,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 50,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 200,
+    "clause_share": 1.0,
+    "vars_used": 75
+   }
+  },
+  {
+   "name": "dubois26.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois26.cnf",
+   "vars": 78,
+   "clauses": 208,
+   "bytes": 3323,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0322,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 208,
+    "clauses_used": 208,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0291,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 52,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 208,
+    "clause_share": 1.0,
+    "vars_used": 78
+   }
+  },
+  {
+   "name": "dubois27.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois27.cnf",
+   "vars": 81,
+   "clauses": 216,
+   "bytes": 3443,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0327,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 216,
+    "clauses_used": 216,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0284,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 54,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 216,
+    "clause_share": 1.0,
+    "vars_used": 81
+   }
+  },
+  {
+   "name": "dubois28.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois28.cnf",
+   "vars": 84,
+   "clauses": 224,
+   "bytes": 3563,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0327,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 224,
+    "clauses_used": 224,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0331,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 56,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 224,
+    "clause_share": 1.0,
+    "vars_used": 84
+   }
+  },
+  {
+   "name": "dubois29.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois29.cnf",
+   "vars": 87,
+   "clauses": 232,
+   "bytes": 3683,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0323,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 232,
+    "clauses_used": 232,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0289,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 58,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 232,
+    "clause_share": 1.0,
+    "vars_used": 87
+   }
+  },
+  {
+   "name": "dubois30.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois30.cnf",
+   "vars": 90,
+   "clauses": 240,
+   "bytes": 3803,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0324,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 240,
+    "clauses_used": 240,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0293,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 60,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 240,
+    "clause_share": 1.0,
+    "vars_used": 90
+   }
+  },
+  {
+   "name": "dubois50.cnf",
+   "group": "satlib-dubois",
+   "family": "dubois (Tseitin-like)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-dubois/dubois50.cnf",
+   "vars": 150,
+   "clauses": 400,
+   "bytes": 6409,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0332,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 400,
+    "clauses_used": 400,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0396,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 100,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 400,
+    "clause_share": 1.0,
+    "vars_used": 150
+   }
+  },
+  {
+   "name": "par16-1-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-1-c.cnf",
+   "vars": 317,
+   "clauses": 1264,
+   "bytes": 21153,
+   "solver": "sat",
+   "solver_seconds": 0.005,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0583,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0341,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-1.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-1.cnf",
+   "vars": 1015,
+   "clauses": 3310,
+   "bytes": 53045,
+   "solver": "sat",
+   "solver_seconds": 0.099,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0965,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0446,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-2-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-2-c.cnf",
+   "vars": 349,
+   "clauses": 1392,
+   "bytes": 23393,
+   "solver": "sat",
+   "solver_seconds": 0.076,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0622,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0356,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-2.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-2.cnf",
+   "vars": 1015,
+   "clauses": 3374,
+   "bytes": 54390,
+   "solver": "sat",
+   "solver_seconds": 0.103,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1128,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0552,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-3-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-3-c.cnf",
+   "vars": 334,
+   "clauses": 1332,
+   "bytes": 22343,
+   "solver": "sat",
+   "solver_seconds": 0.119,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0706,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0345,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-3.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-3.cnf",
+   "vars": 1015,
+   "clauses": 3344,
+   "bytes": 53722,
+   "solver": "sat",
+   "solver_seconds": 0.027,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0449,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-4-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-4-c.cnf",
+   "vars": 324,
+   "clauses": 1292,
+   "bytes": 21643,
+   "solver": "sat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0678,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.038,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-4.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-4.cnf",
+   "vars": 1015,
+   "clauses": 3324,
+   "bytes": 53337,
+   "solver": "sat",
+   "solver_seconds": 0.052,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0982,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.045,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-5-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-5-c.cnf",
+   "vars": 341,
+   "clauses": 1360,
+   "bytes": 22833,
+   "solver": "sat",
+   "solver_seconds": 0.063,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0596,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0336,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par16-5.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par16-5.cnf",
+   "vars": 1015,
+   "clauses": 3358,
+   "bytes": 54046,
+   "solver": "sat",
+   "solver_seconds": 0.115,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0968,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.045,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-1-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-1-c.cnf",
+   "vars": 1315,
+   "clauses": 5254,
+   "bytes": 92408,
+   "solver": "unknown",
+   "solver_seconds": 30.023,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1489,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0544,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-1.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-1.cnf",
+   "vars": 3176,
+   "clauses": 10277,
+   "bytes": 186508,
+   "solver": "unknown",
+   "solver_seconds": 30.128,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2463,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0934,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-2-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-2-c.cnf",
+   "vars": 1303,
+   "clauses": 5206,
+   "bytes": 91472,
+   "solver": "unknown",
+   "solver_seconds": 102.887,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1551,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0659,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-2.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-2.cnf",
+   "vars": 3176,
+   "clauses": 10253,
+   "bytes": 186087,
+   "solver": "unknown",
+   "solver_seconds": 33.424,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3111,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0971,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-3-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-3-c.cnf",
+   "vars": 1325,
+   "clauses": 5294,
+   "bytes": 93188,
+   "solver": "unknown",
+   "solver_seconds": 32.31,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1538,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0582,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-3.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-3.cnf",
+   "vars": 3176,
+   "clauses": 10297,
+   "bytes": 186964,
+   "solver": "unknown",
+   "solver_seconds": 30.053,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2579,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0873,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-4-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-4-c.cnf",
+   "vars": 1333,
+   "clauses": 5326,
+   "bytes": 93812,
+   "solver": "unknown",
+   "solver_seconds": 32.944,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1502,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0557,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-4.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-4.cnf",
+   "vars": 3176,
+   "clauses": 10313,
+   "bytes": 187458,
+   "solver": "unknown",
+   "solver_seconds": 30.069,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2516,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0838,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-5-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-5-c.cnf",
+   "vars": 1339,
+   "clauses": 5350,
+   "bytes": 94280,
+   "solver": "unknown",
+   "solver_seconds": 61.731,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1619,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0736,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par32-5.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par32-5.cnf",
+   "vars": 3176,
+   "clauses": 10325,
+   "bytes": 187770,
+   "solver": "unknown",
+   "solver_seconds": 30.011,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2815,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0973,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-1-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-1-c.cnf",
+   "vars": 64,
+   "clauses": 254,
+   "bytes": 4170,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0448,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0347,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-1.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-1.cnf",
+   "vars": 350,
+   "clauses": 1149,
+   "bytes": 18305,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0599,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0367,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-2-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-2-c.cnf",
+   "vars": 68,
+   "clauses": 270,
+   "bytes": 4402,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0399,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0343,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-2.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-2.cnf",
+   "vars": 350,
+   "clauses": 1157,
+   "bytes": 18470,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0635,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0364,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-3-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-3-c.cnf",
+   "vars": 75,
+   "clauses": 298,
+   "bytes": 4808,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0412,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0326,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-3.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-3.cnf",
+   "vars": 350,
+   "clauses": 1171,
+   "bytes": 18760,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0605,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0371,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-4-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-4-c.cnf",
+   "vars": 67,
+   "clauses": 266,
+   "bytes": 4344,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0398,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0318,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-4.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-4.cnf",
+   "vars": 350,
+   "clauses": 1155,
+   "bytes": 18403,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0581,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0387,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-5-c.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-5-c.cnf",
+   "vars": 75,
+   "clauses": 298,
+   "bytes": 4808,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0407,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.038,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "par8-5.cnf",
+   "group": "satlib-par",
+   "family": "parity learning (par)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-par/par8-5.cnf",
+   "vars": 350,
+   "clauses": 1171,
+   "bytes": 18769,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.063,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.037,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "aim-100-1_6-no-2.cnf",
+   "group": "satlib-aim",
+   "family": "AIM crafted",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-aim/aim-100-1_6-no-2.cnf",
+   "vars": 100,
+   "clauses": 160,
+   "bytes": 2258,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0398,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0351,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "aim-100-1_6-yes1-1.cnf",
+   "group": "satlib-aim",
+   "family": "AIM crafted",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-aim/aim-100-1_6-yes1-1.cnf",
+   "vars": 100,
+   "clauses": 160,
+   "bytes": 2259,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0387,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0329,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "aim-200-1_6-no-1.cnf",
+   "group": "satlib-aim",
+   "family": "AIM crafted",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-aim/aim-200-1_6-no-1.cnf",
+   "vars": 200,
+   "clauses": 320,
+   "bytes": 4746,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0428,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0336,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "aim-200-1_6-yes1-2.cnf",
+   "group": "satlib-aim",
+   "family": "AIM crafted",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-aim/aim-200-1_6-yes1-2.cnf",
+   "vars": 200,
+   "clauses": 320,
+   "bytes": 4760,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0471,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0328,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "aim-200-2_0-no-3.cnf",
+   "group": "satlib-aim",
+   "family": "AIM crafted",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-aim/aim-200-2_0-no-3.cnf",
+   "vars": 200,
+   "clauses": 400,
+   "bytes": 5849,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0496,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0333,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "aim-50-2_0-no-4.cnf",
+   "group": "satlib-aim",
+   "family": "AIM crafted",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-aim/aim-50-2_0-no-4.cnf",
+   "vars": 50,
+   "clauses": 100,
+   "bytes": 1488,
+   "solver": "unsat",
+   "solver_seconds": 0.0,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0409,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0337,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "aim-50-3_4-yes1-3.cnf",
+   "group": "satlib-aim",
+   "family": "AIM crafted",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-aim/aim-50-3_4-yes1-3.cnf",
+   "vars": 50,
+   "clauses": 170,
+   "bytes": 2331,
+   "solver": "sat",
+   "solver_seconds": 0.0,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0424,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0321,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "aim-50-6_0-yes1-3.cnf",
+   "group": "satlib-aim",
+   "family": "AIM crafted",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-aim/aim-50-6_0-yes1-3.cnf",
+   "vars": 50,
+   "clauses": 300,
+   "bytes": 3878,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0425,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0329,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bf0432-007.cnf",
+   "group": "satlib-bf",
+   "family": "circuit fault analysis (bf)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bf.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bf/bf0432-007.cnf",
+   "vars": 1040,
+   "clauses": 3668,
+   "bytes": 51037,
+   "solver": "unsat",
+   "solver_seconds": 0.008,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1144,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 2
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0566,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bf1355-075.cnf",
+   "group": "satlib-bf",
+   "family": "circuit fault analysis (bf)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bf.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bf/bf1355-075.cnf",
+   "vars": 2180,
+   "clauses": 6778,
+   "bytes": 99710,
+   "solver": "unsat",
+   "solver_seconds": 0.006,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1826,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0785,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bf1355-638.cnf",
+   "group": "satlib-bf",
+   "family": "circuit fault analysis (bf)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bf.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bf/bf1355-638.cnf",
+   "vars": 2177,
+   "clauses": 6768,
+   "bytes": 99647,
+   "solver": "unsat",
+   "solver_seconds": 0.006,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2088,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0756,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bf2670-001.cnf",
+   "group": "satlib-bf",
+   "family": "circuit fault analysis (bf)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bf.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bf/bf2670-001.cnf",
+   "vars": 1393,
+   "clauses": 3434,
+   "bytes": 44503,
+   "solver": "unsat",
+   "solver_seconds": 0.003,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1204,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 2
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0505,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ssa0432-003.cnf",
+   "group": "satlib-ssa",
+   "family": "circuit fault analysis (ssa)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ssa/ssa0432-003.cnf",
+   "vars": 435,
+   "clauses": 1027,
+   "bytes": 12361,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0577,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0347,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ssa2670-130.cnf",
+   "group": "satlib-ssa",
+   "family": "circuit fault analysis (ssa)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ssa/ssa2670-130.cnf",
+   "vars": 1359,
+   "clauses": 3321,
+   "bytes": 42773,
+   "solver": "unsat",
+   "solver_seconds": 0.003,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1098,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0522,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ssa2670-141.cnf",
+   "group": "satlib-ssa",
+   "family": "circuit fault analysis (ssa)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ssa/ssa2670-141.cnf",
+   "vars": 986,
+   "clauses": 2315,
+   "bytes": 27708,
+   "solver": "unsat",
+   "solver_seconds": 0.003,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0831,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 2
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0767,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ssa6288-047.cnf",
+   "group": "satlib-ssa",
+   "family": "circuit fault analysis (ssa)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ssa/ssa6288-047.cnf",
+   "vars": 10410,
+   "clauses": 34238,
+   "bytes": 549401,
+   "solver": "unsat",
+   "solver_seconds": 0.033,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.744,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.5277,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ssa7552-038.cnf",
+   "group": "satlib-ssa",
+   "family": "circuit fault analysis (ssa)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ssa/ssa7552-038.cnf",
+   "vars": 1501,
+   "clauses": 3575,
+   "bytes": 46173,
+   "solver": "sat",
+   "solver_seconds": 0.014,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1207,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0544,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ssa7552-158.cnf",
+   "group": "satlib-ssa",
+   "family": "circuit fault analysis (ssa)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ssa/ssa7552-158.cnf",
+   "vars": 1363,
+   "clauses": 3034,
+   "bytes": 37785,
+   "solver": "sat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1383,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0675,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ssa7552-159.cnf",
+   "group": "satlib-ssa",
+   "family": "circuit fault analysis (ssa)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ssa/ssa7552-159.cnf",
+   "vars": 1363,
+   "clauses": 3032,
+   "bytes": 37757,
+   "solver": "sat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1016,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.051,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ssa7552-160.cnf",
+   "group": "satlib-ssa",
+   "family": "circuit fault analysis (ssa)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ssa/ssa7552-160.cnf",
+   "vars": 1391,
+   "clauses": 3126,
+   "bytes": 38949,
+   "solver": "sat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.141,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0675,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ii16a1.cnf",
+   "group": "satlib-ii",
+   "family": "inductive inference (ii)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ii/ii16a1.cnf",
+   "vars": 1650,
+   "clauses": 19368,
+   "bytes": 304987,
+   "solver": "sat",
+   "solver_seconds": 0.01,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.4799,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.282,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ii16d2.cnf",
+   "group": "satlib-ii",
+   "family": "inductive inference (ii)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ii/ii16d2.cnf",
+   "vars": 836,
+   "clauses": 12461,
+   "bytes": 219332,
+   "solver": "sat",
+   "solver_seconds": 0.012,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.4052,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 1.041,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ii16e1.cnf",
+   "group": "satlib-ii",
+   "family": "inductive inference (ii)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ii/ii16e1.cnf",
+   "vars": 1245,
+   "clauses": 14766,
+   "bytes": 365895,
+   "solver": "sat",
+   "solver_seconds": 0.009,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.4709,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 6.5527,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ii32b2.cnf",
+   "group": "satlib-ii",
+   "family": "inductive inference (ii)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ii/ii32b2.cnf",
+   "vars": 261,
+   "clauses": 2558,
+   "bytes": 66617,
+   "solver": "sat",
+   "solver_seconds": 0.003,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1068,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0505,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ii32d1.cnf",
+   "group": "satlib-ii",
+   "family": "inductive inference (ii)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ii/ii32d1.cnf",
+   "vars": 332,
+   "clauses": 2703,
+   "bytes": 54672,
+   "solver": "sat",
+   "solver_seconds": 0.005,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0958,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0453,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ii8d1.cnf",
+   "group": "satlib-ii",
+   "family": "inductive inference (ii)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ii/ii8d1.cnf",
+   "vars": 530,
+   "clauses": 3207,
+   "bytes": 47644,
+   "solver": "sat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1198,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.062,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "jnh203.cnf",
+   "group": "satlib-jnh",
+   "family": "random JNH",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-jnh/jnh203.cnf",
+   "vars": 100,
+   "clauses": 800,
+   "bytes": 22339,
+   "solver": "unsat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0802,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0389,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "jnh204.cnf",
+   "group": "satlib-jnh",
+   "family": "random JNH",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-jnh/jnh204.cnf",
+   "vars": 100,
+   "clauses": 800,
+   "bytes": 22375,
+   "solver": "sat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0666,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0379,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "jnh211.cnf",
+   "group": "satlib-jnh",
+   "family": "random JNH",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-jnh/jnh211.cnf",
+   "vars": 100,
+   "clauses": 800,
+   "bytes": 22249,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0595,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0367,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "jnh220.cnf",
+   "group": "satlib-jnh",
+   "family": "random JNH",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-jnh/jnh220.cnf",
+   "vars": 100,
+   "clauses": 800,
+   "bytes": 22487,
+   "solver": "sat",
+   "solver_seconds": 0.003,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0606,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0363,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "jnh3.cnf",
+   "group": "satlib-jnh",
+   "family": "random JNH",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-jnh/jnh3.cnf",
+   "vars": 100,
+   "clauses": 850,
+   "bytes": 23859,
+   "solver": "unsat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0634,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0385,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "jnh304.cnf",
+   "group": "satlib-jnh",
+   "family": "random JNH",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-jnh/jnh304.cnf",
+   "vars": 100,
+   "clauses": 900,
+   "bytes": 25194,
+   "solver": "unsat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0632,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0376,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "anomaly.cnf",
+   "group": "satlib-blocksworld",
+   "family": "planning blocks world",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-blocksworld/anomaly.cnf",
+   "vars": 48,
+   "clauses": 261,
+   "bytes": 2779,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0412,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.036,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bw_large.a.cnf",
+   "group": "satlib-blocksworld",
+   "family": "planning blocks world",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-blocksworld/bw_large.a.cnf",
+   "vars": 459,
+   "clauses": 4675,
+   "bytes": 59478,
+   "solver": "sat",
+   "solver_seconds": 0.004,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1378,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0535,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bw_large.b.cnf",
+   "group": "satlib-blocksworld",
+   "family": "planning blocks world",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-blocksworld/bw_large.b.cnf",
+   "vars": 1087,
+   "clauses": 13772,
+   "bytes": 180958,
+   "solver": "sat",
+   "solver_seconds": 0.011,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3241,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.104,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bw_large.c.cnf",
+   "group": "satlib-blocksworld",
+   "family": "planning blocks world",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-blocksworld/bw_large.c.cnf",
+   "vars": 3016,
+   "clauses": 50457,
+   "bytes": 732370,
+   "solver": "sat",
+   "solver_seconds": 0.065,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.038,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.279,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bw_large.d.cnf",
+   "group": "satlib-blocksworld",
+   "family": "planning blocks world",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-blocksworld/bw_large.d.cnf",
+   "vars": 6325,
+   "clauses": 131973,
+   "bytes": 1947721,
+   "solver": "sat",
+   "solver_seconds": 0.25,
+   "mine": {
+    "status": "ok",
+    "seconds": 2.8217,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.8526,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "huge.cnf",
+   "group": "satlib-blocksworld",
+   "family": "planning blocks world",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-blocksworld/huge.cnf",
+   "vars": 459,
+   "clauses": 7054,
+   "bytes": 87372,
+   "solver": "sat",
+   "solver_seconds": 0.006,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1806,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0616,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "medium.cnf",
+   "group": "satlib-blocksworld",
+   "family": "planning blocks world",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-blocksworld/medium.cnf",
+   "vars": 116,
+   "clauses": 953,
+   "bytes": 10299,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0663,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0387,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "logistics.a.cnf",
+   "group": "satlib-logistics",
+   "family": "planning logistics",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/logistics.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-logistics/logistics.a.cnf",
+   "vars": 828,
+   "clauses": 6718,
+   "bytes": 96062,
+   "solver": "sat",
+   "solver_seconds": 0.009,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2128,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0942,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "logistics.b.cnf",
+   "group": "satlib-logistics",
+   "family": "planning logistics",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/logistics.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-logistics/logistics.b.cnf",
+   "vars": 843,
+   "clauses": 7301,
+   "bytes": 102571,
+   "solver": "sat",
+   "solver_seconds": 0.005,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1903,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 5
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0683,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "logistics.c.cnf",
+   "group": "satlib-logistics",
+   "family": "planning logistics",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/logistics.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-logistics/logistics.c.cnf",
+   "vars": 1141,
+   "clauses": 10719,
+   "bytes": 153645,
+   "solver": "sat",
+   "solver_seconds": 0.009,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3535,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0792,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "logistics.d.cnf",
+   "group": "satlib-logistics",
+   "family": "planning logistics",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/logistics.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-logistics/logistics.d.cnf",
+   "vars": 4713,
+   "clauses": 21991,
+   "bytes": 320645,
+   "solver": "sat",
+   "solver_seconds": 0.014,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.5249,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1594,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bmc-galileo-8.cnf",
+   "group": "satlib-bmc",
+   "family": "bounded model checking",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bmc/bmc-galileo-8.cnf",
+   "vars": 58074,
+   "clauses": 294821,
+   "bytes": 5414591,
+   "solver": "sat",
+   "solver_seconds": 0.945,
+   "mine": {
+    "status": "ok",
+    "seconds": 13.7306,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 3.2003,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bmc-galileo-9.cnf",
+   "group": "satlib-bmc",
+   "family": "bounded model checking",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bmc/bmc-galileo-9.cnf",
+   "vars": 63624,
+   "clauses": 326999,
+   "bytes": 6020020,
+   "solver": "sat",
+   "solver_seconds": 0.684,
+   "mine": {
+    "status": "ok",
+    "seconds": 16.0962,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 3.2595,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bmc-ibm-1.cnf",
+   "group": "satlib-bmc",
+   "family": "bounded model checking",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bmc/bmc-ibm-1.cnf",
+   "vars": 9685,
+   "clauses": 55870,
+   "bytes": 902531,
+   "solver": "sat",
+   "solver_seconds": 0.434,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.4764,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.3954,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bmc-ibm-12.cnf",
+   "group": "satlib-bmc",
+   "family": "bounded model checking",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bmc/bmc-ibm-12.cnf",
+   "vars": 39598,
+   "clauses": 194778,
+   "bytes": 3570667,
+   "solver": "sat",
+   "solver_seconds": 2.298,
+   "mine": {
+    "status": "ok",
+    "seconds": 5.5631,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 2.9097,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bmc-ibm-3.cnf",
+   "group": "satlib-bmc",
+   "family": "bounded model checking",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bmc/bmc-ibm-3.cnf",
+   "vars": 14930,
+   "clauses": 72106,
+   "bytes": 1235170,
+   "solver": "sat",
+   "solver_seconds": 0.146,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.8964,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.5765,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bmc-ibm-6.cnf",
+   "group": "satlib-bmc",
+   "family": "bounded model checking",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-bmc/bmc-ibm-6.cnf",
+   "vars": 51639,
+   "clauses": 368352,
+   "bytes": 6938400,
+   "solver": "sat",
+   "solver_seconds": 0.968,
+   "mine": {
+    "status": "ok",
+    "seconds": 12.3486,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 4.4491,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat30-23.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat30-60.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat30-23.cnf",
+   "vars": 90,
+   "clauses": 300,
+   "bytes": 3424,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0784,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 2
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0569,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat30-26.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat30-60.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat30-26.cnf",
+   "vars": 90,
+   "clauses": 300,
+   "bytes": 3418,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0626,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 2
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0555,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat30-66.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat30-60.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat30-66.cnf",
+   "vars": 90,
+   "clauses": 300,
+   "bytes": 3424,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0641,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0586,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat50-106.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat50-115.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat50-106.cnf",
+   "vars": 150,
+   "clauses": 545,
+   "bytes": 6297,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0671,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0537,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat50-592.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat50-115.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat50-592.cnf",
+   "vars": 150,
+   "clauses": 545,
+   "bytes": 6282,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0671,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.06,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat50-872.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat50-115.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat50-872.cnf",
+   "vars": 150,
+   "clauses": 545,
+   "bytes": 6285,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.072,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0549,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat100-3.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat100-239.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat100-3.cnf",
+   "vars": 300,
+   "clauses": 1117,
+   "bytes": 13243,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0782,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 4
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0577,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat100-33.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat100-239.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat100-33.cnf",
+   "vars": 300,
+   "clauses": 1117,
+   "bytes": 13234,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0794,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0595,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "flat100-56.cnf",
+   "group": "satlib-flat",
+   "family": "graph colouring flat",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat100-239.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-flat/flat100-56.cnf",
+   "vars": 300,
+   "clauses": 1117,
+   "bytes": 13228,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0798,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0594,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uf50-0389.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uf (sat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf50-218.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uf50-0389.cnf",
+   "vars": 50,
+   "clauses": 218,
+   "bytes": 2754,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0627,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0538,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uf50-0431.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uf (sat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf50-218.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uf50-0431.cnf",
+   "vars": 50,
+   "clauses": 218,
+   "bytes": 2778,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0627,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0603,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uf50-0443.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uf (sat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf50-218.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uf50-0443.cnf",
+   "vars": 50,
+   "clauses": 218,
+   "bytes": 2731,
+   "solver": "sat",
+   "solver_seconds": 0.0,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.067,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0559,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uf50-0977.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uf (sat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf50-218.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uf50-0977.cnf",
+   "vars": 50,
+   "clauses": 218,
+   "bytes": 2712,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0615,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0556,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uf100-0116.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uf (sat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf100-430.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uf100-0116.cnf",
+   "vars": 100,
+   "clauses": 430,
+   "bytes": 5380,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0667,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0534,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uf100-0367.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uf (sat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf100-430.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uf100-0367.cnf",
+   "vars": 100,
+   "clauses": 430,
+   "bytes": 5373,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0796,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.068,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uf100-0617.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uf (sat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf100-430.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uf100-0617.cnf",
+   "vars": 100,
+   "clauses": 430,
+   "bytes": 5408,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0654,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0551,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uf100-0916.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uf (sat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf100-430.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uf100-0916.cnf",
+   "vars": 100,
+   "clauses": 430,
+   "bytes": 5422,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0663,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0583,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uuf50-0144.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uuf (unsat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf50-218.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uuf50-0144.cnf",
+   "vars": 50,
+   "clauses": 218,
+   "bytes": 2740,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0614,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0659,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uuf50-0153.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uuf (unsat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf50-218.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uuf50-0153.cnf",
+   "vars": 50,
+   "clauses": 218,
+   "bytes": 2742,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0671,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0558,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uuf50-028.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uuf (unsat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf50-218.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uuf50-028.cnf",
+   "vars": 50,
+   "clauses": 218,
+   "bytes": 2766,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.073,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0524,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uuf50-0293.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uuf (unsat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf50-218.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uuf50-0293.cnf",
+   "vars": 50,
+   "clauses": 218,
+   "bytes": 2721,
+   "solver": "unsat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0622,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0547,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uuf100-0354.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uuf (unsat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf100-430.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uuf100-0354.cnf",
+   "vars": 100,
+   "clauses": 430,
+   "bytes": 5428,
+   "solver": "unsat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0702,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0589,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uuf100-0435.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uuf (unsat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf100-430.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uuf100-0435.cnf",
+   "vars": 100,
+   "clauses": 430,
+   "bytes": 5405,
+   "solver": "unsat",
+   "solver_seconds": 0.003,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1388,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0537,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uuf100-0676.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uuf (unsat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf100-430.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uuf100-0676.cnf",
+   "vars": 100,
+   "clauses": 430,
+   "bytes": 5429,
+   "solver": "unsat",
+   "solver_seconds": 0.014,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0618,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.055,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "uuf100-0878.cnf",
+   "group": "satlib-random3sat",
+   "family": "random 3-SAT uuf (unsat)",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf100-430.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-random3sat/uuf100-0878.cnf",
+   "vars": 100,
+   "clauses": 430,
+   "bytes": 5391,
+   "solver": "unsat",
+   "solver_seconds": 0.005,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.061,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.047,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ais10.cnf",
+   "group": "satlib-ais",
+   "family": "all-interval series",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ais.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ais/ais10.cnf",
+   "vars": 181,
+   "clauses": 3151,
+   "bytes": 36937,
+   "solver": "sat",
+   "solver_seconds": 0.005,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1108,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0589,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ais12.cnf",
+   "group": "satlib-ais",
+   "family": "all-interval series",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ais.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ais/ais12.cnf",
+   "vars": 265,
+   "clauses": 5666,
+   "bytes": 68880,
+   "solver": "sat",
+   "solver_seconds": 0.005,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1686,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0674,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ais6.cnf",
+   "group": "satlib-ais",
+   "family": "all-interval series",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ais.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ais/ais6.cnf",
+   "vars": 61,
+   "clauses": 581,
+   "bytes": 6216,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0644,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0516,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ais8.cnf",
+   "group": "satlib-ais",
+   "family": "all-interval series",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ais.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-ais/ais8.cnf",
+   "vars": 113,
+   "clauses": 1520,
+   "bytes": 16772,
+   "solver": "sat",
+   "solver_seconds": 0.001,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0818,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0498,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "qg3-08.cnf",
+   "group": "satlib-qg",
+   "family": "quasigroup",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-qg/qg3-08.cnf",
+   "vars": 512,
+   "clauses": 10469,
+   "bytes": 139368,
+   "solver": "sat",
+   "solver_seconds": 0.006,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3086,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0926,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "qg3-09.cnf",
+   "group": "satlib-qg",
+   "family": "quasigroup",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-qg/qg3-09.cnf",
+   "vars": 729,
+   "clauses": 16732,
+   "bytes": 225411,
+   "solver": "unsat",
+   "solver_seconds": 1.615,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.5119,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.119,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "qg4-08.cnf",
+   "group": "satlib-qg",
+   "family": "quasigroup",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-qg/qg4-08.cnf",
+   "vars": 512,
+   "clauses": 9685,
+   "bytes": 131211,
+   "solver": "unsat",
+   "solver_seconds": 0.013,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2928,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0908,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "qg4-09.cnf",
+   "group": "satlib-qg",
+   "family": "quasigroup",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-qg/qg4-09.cnf",
+   "vars": 729,
+   "clauses": 15580,
+   "bytes": 213132,
+   "solver": "sat",
+   "solver_seconds": 0.008,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.4697,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1206,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "qg6-09.cnf",
+   "group": "satlib-qg",
+   "family": "quasigroup",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-qg/qg6-09.cnf",
+   "vars": 729,
+   "clauses": 21844,
+   "bytes": 310798,
+   "solver": "sat",
+   "solver_seconds": 0.018,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.6112,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1444,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "qg7-09.cnf",
+   "group": "satlib-qg",
+   "family": "quasigroup",
+   "source": "SATLIB",
+   "url": "https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz",
+   "gbd_result": "",
+   "path": "instances/satlib-qg/qg7-09.cnf",
+   "vars": 729,
+   "clauses": 22060,
+   "bytes": 314104,
+   "solver": "sat",
+   "solver_seconds": 0.009,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.6288,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.144,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "battleship-14-26-sat.cnf",
+   "group": "gbd-main-sample",
+   "family": "battleship",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/7083b70c1976162e2693d7a493717ffd",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/battleship-14-26-sat.cnf",
+   "vars": 364,
+   "clauses": 2562,
+   "bytes": 46267,
+   "solver": "unknown",
+   "solver_seconds": 82.738,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1245,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0527,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "arles_thres20_p10_r7532.cnf",
+   "group": "gbd-main-sample",
+   "family": "p-center",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/d971241ca861121371d20be1d61c15a3",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/arles_thres20_p10_r7532.cnf",
+   "vars": 2320,
+   "clauses": 8620,
+   "bytes": 156708,
+   "solver": "unsat",
+   "solver_seconds": 0.005,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2506,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0903,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "intervals327.cnf",
+   "group": "gbd-main-sample",
+   "family": "interval-matching",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/67904554c73addf89fe675bd8e494641",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/intervals327.cnf",
+   "vars": 2604,
+   "clauses": 64331,
+   "bytes": 795293,
+   "solver": "unknown",
+   "solver_seconds": 30.045,
+   "mine": {
+    "status": "ok",
+    "seconds": 2.0906,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.3629,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "puzzle30_sat.cnf",
+   "group": "gbd-main-sample",
+   "family": "sliding-puzzle",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/6c34b7032712e16b08d97a0449d610e2",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/puzzle30_sat.cnf",
+   "vars": 23029,
+   "clauses": 86273,
+   "bytes": 1669132,
+   "solver": "unknown",
+   "solver_seconds": 30.424,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.9472,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.5022,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "gto_p60c238-sc2018.cnf",
+   "group": "gbd-main-sample",
+   "family": "grandtour-puzzle",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/3f67f6767764855e516e5394be1145e5",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/gto_p60c238-sc2018.cnf",
+   "vars": 1043,
+   "clauses": 3649,
+   "bytes": 45932,
+   "solver": "unknown",
+   "solver_seconds": 30.166,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1299,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 294
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0607,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "myciel6-cn.used-as.sat04-319.cnf",
+   "group": "gbd-main-sample",
+   "family": "coloring-mycielski-graph",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/482295be38dc1d63a16f3cf649ef7ef6",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/myciel6-cn.used-as.sat04-319.cnf",
+   "vars": 2550,
+   "clauses": 9915,
+   "bytes": 149976,
+   "solver": "unknown",
+   "solver_seconds": 30.047,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2659,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0839,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "SGI_30_80_26_70_4-log.shuffled-as.sat03-208.cnf",
+   "group": "gbd-main-sample",
+   "family": "subgraph-isomorphism",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/39fba35826ce8c87cd8e8de1969b2dd2",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/SGI_30_80_26_70_4-log.shuffled-as.sat03-208.cnf",
+   "vars": 130,
+   "clauses": 53458,
+   "bytes": 2066808,
+   "solver": "unknown",
+   "solver_seconds": 30.151,
+   "mine": {
+    "status": "ok",
+    "seconds": 54.685,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.6804,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "size_5_5_5_i198_r12.cnf",
+   "group": "gbd-main-sample",
+   "family": "tensors",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/7a67847b81b414d659f005200cf56f6b",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/size_5_5_5_i198_r12.cnf",
+   "vars": 3220,
+   "clauses": 12439,
+   "bytes": 190293,
+   "solver": "unknown",
+   "solver_seconds": 30.009,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3184,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1009,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "pmg-12-UNSAT.sat05-3940.reshuffled-07.cnf",
+   "group": "gbd-main-sample",
+   "family": "long-learned-clauses",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/a64f3c1afd7e0f6165efbe9fc2fc8003",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/pmg-12-UNSAT.sat05-3940.reshuffled-07.cnf",
+   "vars": 190,
+   "clauses": 632,
+   "bytes": 8711,
+   "solver": "unknown",
+   "solver_seconds": 30.012,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0521,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 506,
+    "clauses_used": 506,
+    "clause_share": 0.8006
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.042,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "jkkk-one-one-10-34-sat.cnf",
+   "group": "gbd-main-sample",
+   "family": "ensemble-computation",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/67aa1a256f92020dccdf66b235de3986",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/jkkk-one-one-10-34-sat.cnf",
+   "vars": 11607,
+   "clauses": 73804,
+   "bytes": 1326903,
+   "solver": "unknown",
+   "solver_seconds": 36.704,
+   "mine": {
+    "status": "ok",
+    "seconds": 2.4123,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 1.7836,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "lec_mult_DvK_11x10.sanitized.cnf",
+   "group": "gbd-main-sample",
+   "family": "miter",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/278aa933fdef642f33fb02a2b18717c1",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/lec_mult_DvK_11x10.sanitized.cnf",
+   "vars": 4538,
+   "clauses": 13573,
+   "bytes": 194322,
+   "solver": "unknown",
+   "solver_seconds": 30.034,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.436,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0976,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mdp-36-11-sat.cnf",
+   "group": "gbd-main-sample",
+   "family": "minimum-disagreement-parity",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/6fa8b4b7f4b059bd46913dbe741c0b94",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/mdp-36-11-sat.cnf",
+   "vars": 1302,
+   "clauses": 7382,
+   "bytes": 120838,
+   "solver": "unknown",
+   "solver_seconds": 53.389,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.26,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0815,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "div-mitern171.cnf",
+   "group": "gbd-main-sample",
+   "family": "circuit-equivalence-checking",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/fe800e62b55609cb152965c223e72280",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/div-mitern171.cnf",
+   "vars": 3221,
+   "clauses": 13721,
+   "bytes": 235800,
+   "solver": "unknown",
+   "solver_seconds": 31.634,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3851,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 2
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1211,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "2013113162201nw.shuffled-as.sat03-1668.cnf",
+   "group": "gbd-main-sample",
+   "family": "purdom-instances",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/e4ac15cf2373fe0a3601065225178916",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/2013113162201nw.shuffled-as.sat03-1668.cnf",
+   "vars": 5029,
+   "clauses": 19934,
+   "bytes": 354733,
+   "solver": "unknown",
+   "solver_seconds": 30.054,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.4833,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1364,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "ramsey_3_6_18.normalised.cnf",
+   "group": "gbd-main-sample",
+   "family": "ramsey-numbers",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/9118e76885506476cd50cef8b2ec5def",
+   "gbd_result": "unknown",
+   "path": "instances/gbd-main-sample/ramsey_3_6_18.normalised.cnf",
+   "vars": 153,
+   "clauses": 19380,
+   "bytes": 1242580,
+   "solver": "unknown",
+   "solver_seconds": 30.036,
+   "mine": {
+    "status": "ok",
+    "seconds": 11.2988,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.3079,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "jgiraldezlevy.2200.9086.08.40.41.cnf",
+   "group": "gbd-main-sample",
+   "family": "random-modularity",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/0fa9521ff633b27be11525a7b0f7d8b6",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/jgiraldezlevy.2200.9086.08.40.41.cnf",
+   "vars": 2200,
+   "clauses": 9086,
+   "bytes": 154340,
+   "solver": "unknown",
+   "solver_seconds": 30.175,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2329,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0831,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mp1-ps_5000_21250_3_0_0.8_0_1.50_6.cnf",
+   "group": "gbd-main-sample",
+   "family": "popularity-similarity",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/2a53e9c6a25a50d753a94ead66065826",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/mp1-ps_5000_21250_3_0_0.8_0_1.50_6.cnf",
+   "vars": 5000,
+   "clauses": 21250,
+   "bytes": 352187,
+   "solver": "unsat",
+   "solver_seconds": 28.146,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.5307,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1353,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "simon-r24-1.sanitized.cnf",
+   "group": "gbd-main-sample",
+   "family": "cryptography-simon",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/3129198788f182ce6955b18aa3c7e61e",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/simon-r24-1.sanitized.cnf",
+   "vars": 3968,
+   "clauses": 13248,
+   "bytes": 211681,
+   "solver": "unknown",
+   "solver_seconds": 49.35,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2988,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1118,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "gensys-icl002.shuffled-as.sat05-2714.cnf",
+   "group": "gbd-main-sample",
+   "family": "quasigroup-completion",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/70af2c3bfd44bcf9baa2a9605f4a17fe",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/gensys-icl002.shuffled-as.sat05-2714.cnf",
+   "vars": 1444,
+   "clauses": 7479,
+   "bytes": 316155,
+   "solver": "unsat",
+   "solver_seconds": 28.14,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.3892,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1355,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rubikcube701-sc2017.cnf",
+   "group": "gbd-main-sample",
+   "family": "rubikcube",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/047c92e7c0a36a23d8107f4313517719",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/rubikcube701-sc2017.cnf",
+   "vars": 3066,
+   "clauses": 62609,
+   "bytes": 1115961,
+   "solver": "unknown",
+   "solver_seconds": 30.052,
+   "mine": {
+    "status": "ok",
+    "seconds": 2.0005,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.3805,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "Schur_161_5_d38.cnf",
+   "group": "gbd-main-sample",
+   "family": "coloring",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/b172b4c218f1e44e205575d2b51e82c4",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-main-sample/Schur_161_5_d38.cnf",
+   "vars": 757,
+   "clauses": 27689,
+   "bytes": 444527,
+   "solver": "unknown",
+   "solver_seconds": 30.016,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.7849,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.17,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "instance_n6_i6_pp_ci_ce.cnf",
+   "group": "gbd-main-sample",
+   "family": "parity-games",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/fdfcd52a21824b7181d66672f283ba04",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/instance_n6_i6_pp_ci_ce.cnf",
+   "vars": 7278,
+   "clauses": 63935,
+   "bytes": 1244080,
+   "solver": "sat",
+   "solver_seconds": 0.503,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.8437,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.4863,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "case11.normalised.cnf",
+   "group": "gbd-main-sample",
+   "family": "unknown-cases",
+   "source": "GBD SAT Competition main 2022-2025",
+   "url": "https://benchmark-database.de/file/2de9b79919882078aea76f297fc923e5",
+   "gbd_result": "sat",
+   "path": "instances/gbd-main-sample/case11.normalised.cnf",
+   "vars": 760,
+   "clauses": 43648,
+   "bytes": 514557,
+   "solver": "unknown",
+   "solver_seconds": 30.026,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.5689,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.2717,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "urquhart3_25bis.shuffled.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/01d142c43f3ce9a8c5ef7a1ecdbb6cba",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/urquhart3_25bis.shuffled.cnf",
+   "vars": 99,
+   "clauses": 264,
+   "bytes": 3241,
+   "solver": "unsat",
+   "solver_seconds": 4.637,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0498,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 264,
+    "clauses_used": 264,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0424,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 66,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 264,
+    "clause_share": 1.0,
+    "vars_used": 99
+   }
+  },
+  {
+   "name": "tseitin_grid_n14_m14.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/47a1a6f5687ed19c5c0f77c2c81f3f81",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_grid_n14_m14.cnf",
+   "vars": 364,
+   "clauses": 1352,
+   "bytes": 24691,
+   "solver": "unknown",
+   "solver_seconds": 30.01,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0559,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 1352,
+    "clauses_used": 1352,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0491,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 196,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 1352,
+    "clause_share": 1.0,
+    "vars_used": 364
+   }
+  },
+  {
+   "name": "tseitin_n196_d3.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/9cdf94203777c9f036f412bef1cc7c85",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_n196_d3.cnf",
+   "vars": 294,
+   "clauses": 784,
+   "bytes": 11298,
+   "solver": "unknown",
+   "solver_seconds": 30.188,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0688,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0444,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rphp_p14_r14.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/9f7ec7ef3a908c2e93b5553670a207b1",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p14_r14.cnf",
+   "vars": 392,
+   "clauses": 2681,
+   "bytes": 43503,
+   "solver": "unknown",
+   "solver_seconds": 33.075,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.129,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0559,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_grid_n16_m16.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/c23aed727ae2d9cbb888d771991995aa",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_grid_n16_m16.cnf",
+   "vars": 480,
+   "clauses": 1800,
+   "bytes": 33531,
+   "solver": "unknown",
+   "solver_seconds": 30.003,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0586,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 1800,
+    "clauses_used": 1800,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.052,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 256,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 1800,
+    "clause_share": 1.0,
+    "vars_used": 480
+   }
+  },
+  {
+   "name": "tseitin_n192_d3.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/d21199e73859ca35386912c5c475d6c7",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_n192_d3.cnf",
+   "vars": 288,
+   "clauses": 768,
+   "bytes": 11054,
+   "solver": "unknown",
+   "solver_seconds": 45.815,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.059,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 768,
+    "clauses_used": 768,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0523,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 192,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 768,
+    "clause_share": 1.0,
+    "vars_used": 288
+   }
+  },
+  {
+   "name": "rphp_p6_r28.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/d518d21a9d851741940749cb59f558af",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p6_r28.cnf",
+   "vars": 336,
+   "clauses": 2512,
+   "bytes": 49167,
+   "solver": "unknown",
+   "solver_seconds": 30.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.112,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0577,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_n200_d3.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/eede03732955f620b5291f9dcf9f95df",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_n200_d3.cnf",
+   "vars": 300,
+   "clauses": 800,
+   "bytes": 11550,
+   "solver": "unknown",
+   "solver_seconds": 30.004,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0622,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 800,
+    "clauses_used": 800,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0485,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 200,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 800,
+    "clause_share": 1.0,
+    "vars_used": 300
+   }
+  },
+  {
+   "name": "mod2c-rand3bip-sat-240-2.shuffled-as.sat05-2519.cnf",
+   "group": "gbd-random-graph-xorsat",
+   "family": "random-graph-xorsat",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/fff3f8c76467cdf9d92689969fd94281",
+   "gbd_result": "sat",
+   "path": "instances/gbd-random-graph-xorsat/mod2c-rand3bip-sat-240-2.shuffled-as.sat05-2519.cnf",
+   "vars": 338,
+   "clauses": 2376,
+   "bytes": 48563,
+   "solver": "unknown",
+   "solver_seconds": 37.811,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1209,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0613,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "Urquhart-s3-b3.shuffled-as.sat03-1556.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/0297c2a35f116ffd5382aea5b421e6df",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/Urquhart-s3-b3.shuffled-as.sat03-1556.cnf",
+   "vars": 45,
+   "clauses": 376,
+   "bytes": 7953,
+   "solver": "unsat",
+   "solver_seconds": 4.799,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.055,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 376,
+    "clauses_used": 376,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0485,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 18,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 376,
+    "clause_share": 1.0,
+    "vars_used": 45
+   }
+  },
+  {
+   "name": "php15-mixed-15percent-blocked.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/03e9d1abe418a1727bbf2ead77d69d02",
+   "gbd_result": "unknown",
+   "path": "instances/gbd-pigeon-hole/php15-mixed-15percent-blocked.cnf",
+   "vars": 354,
+   "clauses": 2938,
+   "bytes": 33385,
+   "solver": "unknown",
+   "solver_seconds": 30.685,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.116,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0572,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "or_randxor_k3_n600_m600.cnf",
+   "group": "gbd-or_randxor",
+   "family": "or_randxor",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/0be1e12a8e7282d1a4e389bb90f6dbc7",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-or_randxor/or_randxor_k3_n600_m600.cnf",
+   "vars": 1200,
+   "clauses": 8093,
+   "bytes": 164237,
+   "solver": "unknown",
+   "solver_seconds": 30.008,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2405,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0987,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess16-mixed-35percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/112b0ac22b2a567cd3badfed3a5497fd",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess16-mixed-35percent-blocked.cnf",
+   "vars": 16278,
+   "clauses": 988,
+   "bytes": 15494,
+   "solver": "unsat",
+   "solver_seconds": 31.581,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0782,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0529,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_d3_n10000.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/1153a473e1d5dd21ccd33189d594a4aa",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_d3_n10000.cnf",
+   "vars": 15000,
+   "clauses": 40000,
+   "bytes": 771170,
+   "solver": "unknown",
+   "solver_seconds": 30.029,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2983,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 40000,
+    "clauses_used": 40000,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.279,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 10000,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 40000,
+    "clause_share": 1.0,
+    "vars_used": 15000
+   }
+  },
+  {
+   "name": "rphp_p20_r20.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/189e5991b041a89700513106988e720d",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p20_r20.cnf",
+   "vars": 800,
+   "clauses": 7850,
+   "bytes": 130467,
+   "solver": "unknown",
+   "solver_seconds": 30.018,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2746,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0836,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_grid_n100_m100.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/1a20649a8c79d6675d934cec271d573f",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_grid_n100_m100.cnf",
+   "vars": 19800,
+   "clauses": 78408,
+   "bytes": 2011830,
+   "solver": "unknown",
+   "solver_seconds": 30.049,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.5345,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 78408,
+    "clauses_used": 78408,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.4599,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 10000,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 78408,
+    "clause_share": 1.0,
+    "vars_used": 19800
+   }
+  },
+  {
+   "name": "rphp_p60_r60.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/23c4e178c94c0dff82ea6c87abed7ecc",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p60_r60.cnf",
+   "vars": 7200,
+   "clauses": 214350,
+   "bytes": 4217571,
+   "solver": "unknown",
+   "solver_seconds": 39.464,
+   "mine": {
+    "status": "ok",
+    "seconds": 22.9639,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 1.8961,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_d3_n200.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/385e2c7010a419a9bd47b9258c9d2903",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_d3_n200.cnf",
+   "vars": 300,
+   "clauses": 800,
+   "bytes": 11550,
+   "solver": "unknown",
+   "solver_seconds": 30.404,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1393,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 800,
+    "clauses_used": 800,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.143,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 200,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 800,
+    "clause_share": 1.0,
+    "vars_used": 300
+   }
+  },
+  {
+   "name": "mchess18-mixed-45percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/41457ee03686b32962c12445524f62a9",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess18-mixed-45percent-blocked.cnf",
+   "vars": 26095,
+   "clauses": 1281,
+   "bytes": 20678,
+   "solver": "unknown",
+   "solver_seconds": 30.013,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1298,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1031,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "php-010-009.shuffled-as.sat05-1185.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/44092fcc83a5cba81419e82cfd18602c",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-pigeon-hole/php-010-009.shuffled-as.sat05-1185.cnf",
+   "vars": 90,
+   "clauses": 415,
+   "bytes": 3951,
+   "solver": "unsat",
+   "solver_seconds": 17.095,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2207,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 1,
+    "verified": true,
+    "entries": 180,
+    "clauses_used": 415,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1216,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "entries": 19,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole",
+    "clauses_used": 415,
+    "clause_share": 1.0,
+    "vars_used": 90
+   }
+  },
+  {
+   "name": "tseitingrid7x160_shuffled-sc2016.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/4d2f74ef97b6d40ebd71f85dcb75c543",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitingrid7x160_shuffled-sc2016.cnf",
+   "vars": 2240,
+   "clauses": 8960,
+   "bytes": 197344,
+   "solver": "unknown",
+   "solver_seconds": 30.046,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1954,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 8960,
+    "clauses_used": 8960,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1965,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 1120,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 8960,
+    "clause_share": 1.0,
+    "vars_used": 2240
+   }
+  },
+  {
+   "name": "or_randxor_k3_n520_m520.cnf",
+   "group": "gbd-or_randxor",
+   "family": "or_randxor",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/4fdcf4248a332c1c9a89d37439c879a9",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-or_randxor/or_randxor_k3_n520_m520.cnf",
+   "vars": 1040,
+   "clauses": 6991,
+   "bytes": 138258,
+   "solver": "unknown",
+   "solver_seconds": 30.04,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3213,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.209,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rphp_p30_r30.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/54ab5a53d2fdfcda16ec74768b29f901",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p30_r30.cnf",
+   "vars": 1800,
+   "clauses": 26625,
+   "bytes": 497339,
+   "solver": "unknown",
+   "solver_seconds": 30.064,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.281,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.2343,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "php18-mixed-35percent-blocked.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/578b5e6a2f0b295168cb6c5420810a72",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-pigeon-hole/php18-mixed-35percent-blocked.cnf",
+   "vars": 526,
+   "clauses": 10710,
+   "bytes": 122949,
+   "solver": "unknown",
+   "solver_seconds": 30.033,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.393,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1431,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess18-mixed-25percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/644fd765d26bd4a380922ccd0f594c58",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess18-mixed-25percent-blocked.cnf",
+   "vars": 26095,
+   "clauses": 1223,
+   "bytes": 19804,
+   "solver": "unknown",
+   "solver_seconds": 30.151,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1462,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1174,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess20-mixed-25percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/6aacae96461cb65176942b6dc88ea470",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess20-mixed-25percent-blocked.cnf",
+   "vars": 39805,
+   "clauses": 1513,
+   "bytes": 24946,
+   "solver": "unknown",
+   "solver_seconds": 30.074,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1176,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1484,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mod2c-rand3bip-sat-250-2.shuffled-as.sat05-2534.cnf",
+   "group": "gbd-random-graph-xorsat",
+   "family": "random-graph-xorsat",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/73063c6257a4ffc29f5bea7028403a64",
+   "gbd_result": "sat",
+   "path": "instances/gbd-random-graph-xorsat/mod2c-rand3bip-sat-250-2.shuffled-as.sat05-2534.cnf",
+   "vars": 354,
+   "clauses": 2596,
+   "bytes": 54759,
+   "solver": "unknown",
+   "solver_seconds": 49.603,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2346,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1175,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess20-mixed-45percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/751afd7ddf8f242ed7bd93517ba82149",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess20-mixed-45percent-blocked.cnf",
+   "vars": 39805,
+   "clauses": 1585,
+   "bytes": 26049,
+   "solver": "unknown",
+   "solver_seconds": 30.022,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1375,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1571,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "or_randxor_k3_n640_m640.cnf",
+   "group": "gbd-or_randxor",
+   "family": "or_randxor",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/758f9ed67b4d2068c209157335e07266",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-or_randxor/or_randxor_k3_n640_m640.cnf",
+   "vars": 1280,
+   "clauses": 8636,
+   "bytes": 176123,
+   "solver": "unknown",
+   "solver_seconds": 38.161,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3404,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.2035,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "or_randxor_k3_n560_m560.cnf",
+   "group": "gbd-or_randxor",
+   "family": "or_randxor",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/828e1066a477e98e8d834528df3fc874",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-or_randxor/or_randxor_k3_n560_m560.cnf",
+   "vars": 1120,
+   "clauses": 7559,
+   "bytes": 151955,
+   "solver": "unknown",
+   "solver_seconds": 30.031,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3099,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1895,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_d3_n160.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/835ac60ca83af6f334b64b61c4ad345b",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_d3_n160.cnf",
+   "vars": 240,
+   "clauses": 640,
+   "bytes": 9070,
+   "solver": "unknown",
+   "solver_seconds": 30.036,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1221,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 640,
+    "clauses_used": 640,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1544,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 160,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 640,
+    "clause_share": 1.0,
+    "vars_used": 240
+   }
+  },
+  {
+   "name": "mchess22-mixed-45percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/87ec32f70c5e3a279e636f7f62e70a19",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess22-mixed-45percent-blocked.cnf",
+   "vars": 58317,
+   "clauses": 1927,
+   "bytes": 31984,
+   "solver": "unknown",
+   "solver_seconds": 30.062,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1629,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1067,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess16-mixed-45percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/8d458780fb74c28c01a5fe89990ad521",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess16-mixed-45percent-blocked.cnf",
+   "vars": 16278,
+   "clauses": 1010,
+   "bytes": 15816,
+   "solver": "unsat",
+   "solver_seconds": 21.209,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.205,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1082,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "php18-mixed-15percent-blocked.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/964162c1faee2c1e3a4dfa4f9c75c34f",
+   "gbd_result": "unknown",
+   "path": "instances/gbd-pigeon-hole/php18-mixed-15percent-blocked.cnf",
+   "vars": 526,
+   "clauses": 5477,
+   "bytes": 63393,
+   "solver": "unknown",
+   "solver_seconds": 30.41,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2488,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1308,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "php17-mixed-15percent-blocked.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/99d134de6323a845a2828596a48bbb1d",
+   "gbd_result": "unknown",
+   "path": "instances/gbd-pigeon-hole/php17-mixed-15percent-blocked.cnf",
+   "vars": 460,
+   "clauses": 4494,
+   "bytes": 51773,
+   "solver": "unknown",
+   "solver_seconds": 30.774,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2226,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1258,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "php17-mixed-35percent-blocked.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/a6d7268b35eec18656a85ad91b0413e9",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-pigeon-hole/php17-mixed-35percent-blocked.cnf",
+   "vars": 460,
+   "clauses": 8655,
+   "bytes": 98867,
+   "solver": "unknown",
+   "solver_seconds": 30.267,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3501,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1467,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rook-47-0-1.cnf",
+   "group": "gbd-rooks",
+   "family": "rooks",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/a7a9ca7e06b6b1e979950ea96183d07d",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-rooks/rook-47-0-1.cnf",
+   "vars": 108144,
+   "clauses": 417259,
+   "bytes": 7732644,
+   "solver": "unknown",
+   "solver_seconds": 31.289,
+   "mine": {
+    "status": "ok",
+    "seconds": 12.3807,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 3.3676,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "php16-mixed-15percent-blocked.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/b3840e295097a13e6697fff6be813eeb",
+   "gbd_result": "unknown",
+   "path": "instances/gbd-pigeon-hole/php16-mixed-15percent-blocked.cnf",
+   "vars": 412,
+   "clauses": 3654,
+   "bytes": 41776,
+   "solver": "unknown",
+   "solver_seconds": 30.175,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2032,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1281,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess22-mixed-35percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/cd86fbfd8b7e0d66ec5fe8fe85c014d3",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess22-mixed-35percent-blocked.cnf",
+   "vars": 58317,
+   "clauses": 1883,
+   "bytes": 31297,
+   "solver": "unknown",
+   "solver_seconds": 30.101,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1244,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0952,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tph8.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/d17aa530bbd09452b0f32daf4ab9c8f0",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-pigeon-hole/tph8.cnf",
+   "vars": 136,
+   "clauses": 5457,
+   "bytes": 80005,
+   "solver": "unknown",
+   "solver_seconds": 30.025,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2148,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.117,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess16-mixed-25percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/d7f381cd99ca40ba3324c8cc03a54269",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess16-mixed-25percent-blocked.cnf",
+   "vars": 16278,
+   "clauses": 965,
+   "bytes": 15170,
+   "solver": "unknown",
+   "solver_seconds": 30.404,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.108,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0764,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "or_randxor_k3_n540_m540.cnf",
+   "group": "gbd-or_randxor",
+   "family": "or_randxor",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/e6d247292b525447a220323901842e4c",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-or_randxor/or_randxor_k3_n540_m540.cnf",
+   "vars": 1080,
+   "clauses": 7287,
+   "bytes": 144874,
+   "solver": "unknown",
+   "solver_seconds": 30.028,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2468,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1303,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rphp_p8_r250.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/eaf2f0803dd2045f1b189ee834ef0c8f",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p8_r250.cnf",
+   "vars": 4000,
+   "clauses": 227133,
+   "bytes": 5799571,
+   "solver": "unknown",
+   "solver_seconds": 31.635,
+   "mine": {
+    "status": "ok",
+    "seconds": 25.4073,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 2.0946,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess22-mixed-25percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/fb5d0254bc4b8d258eb84ea1dbcdda13",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess22-mixed-25percent-blocked.cnf",
+   "vars": 58317,
+   "clauses": 1839,
+   "bytes": 30613,
+   "solver": "unknown",
+   "solver_seconds": 30.038,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1235,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.071,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess18-mixed-35percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/fe8b1ef742724947620a419d0180a640",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess18-mixed-35percent-blocked.cnf",
+   "vars": 26095,
+   "clauses": 1252,
+   "bytes": 20235,
+   "solver": "unknown",
+   "solver_seconds": 30.075,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1196,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.095,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "Urquhart-s5-b4.shuffled.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/ff5170c690129f8c94658e82b6aab05c",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/Urquhart-s5-b4.shuffled.cnf",
+   "vars": 114,
+   "clauses": 888,
+   "bytes": 19818,
+   "solver": "unknown",
+   "solver_seconds": 30.039,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1047,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 888,
+    "clauses_used": 888,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0807,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 50,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 888,
+    "clause_share": 1.0,
+    "vars_used": 114
+   }
+  },
+  {
+   "name": "mchess20-mixed-35percent-blocked.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/ff867fd35aa52058382a8b0c21cd1f38",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess20-mixed-35percent-blocked.cnf",
+   "vars": 39805,
+   "clauses": 1549,
+   "bytes": 25503,
+   "solver": "unknown",
+   "solver_seconds": 30.105,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1713,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0905,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "marg5x5.shuffled-as.sat03-1455.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/07b476c83150d3cb7e08f5d045e255ab",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/marg5x5.shuffled-as.sat03-1455.cnf",
+   "vars": 105,
+   "clauses": 512,
+   "bytes": 9026,
+   "solver": "unknown",
+   "solver_seconds": 30.063,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0919,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 512,
+    "clauses_used": 512,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0862,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 50,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 512,
+    "clause_share": 1.0,
+    "vars_used": 105
+   }
+  },
+  {
+   "name": "or_randxor_k3_n510_m510.sanitized.cnf",
+   "group": "gbd-or_randxor",
+   "family": "or_randxor",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/0ef029cb7616d4a89eb6d1f63e89f67e",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-or_randxor/or_randxor_k3_n510_m510.sanitized.cnf",
+   "vars": 1020,
+   "clauses": 6888,
+   "bytes": 135184,
+   "solver": "unknown",
+   "solver_seconds": 30.156,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2268,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.137,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "urqh1c5x5.shuffled-as.sat03-1468.cnf.mis-103.debugged.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/0fa8623240b5c14c1308f863a6dc88ab",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/urqh1c5x5.shuffled-as.sat03-1468.cnf.mis-103.debugged.cnf",
+   "vars": 13313,
+   "clauses": 26968,
+   "bytes": 410675,
+   "solver": "unknown",
+   "solver_seconds": 30.049,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.6052,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.2108,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rphp_p8_r170.sanitized.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/1156429862d3c03160406d6d1a786f11",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p8_r170.sanitized.cnf",
+   "vars": 2720,
+   "clauses": 106853,
+   "bytes": 2702931,
+   "solver": "unknown",
+   "solver_seconds": 30.099,
+   "mine": {
+    "status": "ok",
+    "seconds": 8.4375,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.8243,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "two-trees-511v.sanitized.cnf",
+   "group": "gbd-binary-tree-parity",
+   "family": "binary-tree-parity",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/16c5482d8e658b54e20d59cfd4b1d588",
+   "gbd_result": "sat",
+   "path": "instances/gbd-binary-tree-parity/two-trees-511v.sanitized.cnf",
+   "vars": 511,
+   "clauses": 2039,
+   "bytes": 30007,
+   "solver": "unknown",
+   "solver_seconds": 31.208,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.117,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0617,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rook-42-0-1.cnf",
+   "group": "gbd-rooks",
+   "family": "rooks",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/2115182958f6cfb5a172a24f989b86dd",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-rooks/rook-42-0-1.cnf",
+   "vars": 77529,
+   "clauses": 297899,
+   "bytes": 5424748,
+   "solver": "unknown",
+   "solver_seconds": 30.778,
+   "mine": {
+    "status": "ok",
+    "seconds": 8.2898,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 2.2436,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_d3_n158.sanitized.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/24bdfb34654b1aa703fae31ea91e7c7f",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_d3_n158.sanitized.cnf",
+   "vars": 237,
+   "clauses": 632,
+   "bytes": 8946,
+   "solver": "unknown",
+   "solver_seconds": 30.482,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0597,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 632,
+    "clauses_used": 632,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0539,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 158,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 632,
+    "clause_share": 1.0,
+    "vars_used": 237
+   }
+  },
+  {
+   "name": "mchess_17.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/2c3c28f6d939d157e909c57a265fc908",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess_17.cnf",
+   "vars": 544,
+   "clauses": 1815,
+   "bytes": 22436,
+   "solver": "unknown",
+   "solver_seconds": 30.103,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1001,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 5
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0596,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rphp_p8_r160.sanitized.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/2dd4b14a8a820e7baa073554ae2c6cb0",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p8_r160.sanitized.cnf",
+   "vars": 2560,
+   "clauses": 94968,
+   "bytes": 2397750,
+   "solver": "unknown",
+   "solver_seconds": 30.356,
+   "mine": {
+    "status": "ok",
+    "seconds": 7.1394,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.7255,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitingrid6x200_shuffled.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/35789168b67a74985804902008251269",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitingrid6x200_shuffled.cnf",
+   "vars": 2400,
+   "clauses": 9600,
+   "bytes": 212704,
+   "solver": "unknown",
+   "solver_seconds": 30.019,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1319,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 9600,
+    "clauses_used": 9600,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1146,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 1200,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 9600,
+    "clause_share": 1.0,
+    "vars_used": 2400
+   }
+  },
+  {
+   "name": "tseitin_grid_n11_m20.sanitized.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/36dbc206c7d9773bebb03f752070cee9",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_grid_n11_m20.sanitized.cnf",
+   "vars": 409,
+   "clauses": 1520,
+   "bytes": 27931,
+   "solver": "unknown",
+   "solver_seconds": 30.004,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.067,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 1520,
+    "clauses_used": 1520,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0555,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 220,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 1520,
+    "clause_share": 1.0,
+    "vars_used": 409
+   }
+  },
+  {
+   "name": "tseitin_d3_n174.sanitized.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/556cf803f9de4b2ec688825b5ff7e325",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_d3_n174.sanitized.cnf",
+   "vars": 261,
+   "clauses": 696,
+   "bytes": 9938,
+   "solver": "unknown",
+   "solver_seconds": 30.059,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0614,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 696,
+    "clauses_used": 696,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.052,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 174,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 696,
+    "clause_share": 1.0,
+    "vars_used": 261
+   }
+  },
+  {
+   "name": "two-trees-1023v.sanitized.cnf",
+   "group": "gbd-binary-tree-parity",
+   "family": "binary-tree-parity",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/7db30d12cb06f0dc2f30abff80d96d6a",
+   "gbd_result": "sat",
+   "path": "instances/gbd-binary-tree-parity/two-trees-1023v.sanitized.cnf",
+   "vars": 1023,
+   "clauses": 4088,
+   "bytes": 61658,
+   "solver": "unknown",
+   "solver_seconds": 31.427,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1411,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0752,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess_16.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/8704094951693f99fd21403a039c8131",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess_16.cnf",
+   "vars": 480,
+   "clauses": 1596,
+   "bytes": 19624,
+   "solver": "unknown",
+   "solver_seconds": 30.007,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0888,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 5
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0548,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "FmlaImplyChain_3_7_8.sanitized.cnf",
+   "group": "gbd-equivalence-chain-principle",
+   "family": "equivalence-chain-principle",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/8d2dfc50c1759dc11a6564d5c368c6df",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-equivalence-chain-principle/FmlaImplyChain_3_7_8.sanitized.cnf",
+   "vars": 18718,
+   "clauses": 111923,
+   "bytes": 2014707,
+   "solver": "unknown",
+   "solver_seconds": 30.174,
+   "mine": {
+    "status": "ok",
+    "seconds": 2.382,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.6419,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "urq45.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/aa39c6d885d283a085d033ab7b89f8c8",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/urq45.cnf",
+   "vars": 74,
+   "clauses": 694,
+   "bytes": 15911,
+   "solver": "unknown",
+   "solver_seconds": 40.789,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0652,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 694,
+    "clauses_used": 694,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.051,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 32,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 694,
+    "clause_share": 1.0,
+    "vars_used": 74
+   }
+  },
+  {
+   "name": "StConn_7_128.sanitized.cnf",
+   "group": "gbd-st-connectivity-principle",
+   "family": "st-connectivity-principle",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/b3c587501567db72e6e66c6930cf15ed",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-st-connectivity-principle/StConn_7_128.sanitized.cnf",
+   "vars": 3306,
+   "clauses": 22933,
+   "bytes": 386092,
+   "solver": "unknown",
+   "solver_seconds": 30.014,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.5191,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1875,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "StConn_8_32.sanitized.cnf",
+   "group": "gbd-st-connectivity-principle",
+   "family": "st-connectivity-principle",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/b3f53d4c67b234d27e21f5e56bfd39e8",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-st-connectivity-principle/StConn_8_32.sanitized.cnf",
+   "vars": 936,
+   "clauses": 6488,
+   "bytes": 95108,
+   "solver": "unknown",
+   "solver_seconds": 30.005,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0783,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_d3_n162.sanitized.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/c69c5163c9087ffe770743bd4cdafcc9",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_d3_n162.sanitized.cnf",
+   "vars": 243,
+   "clauses": 648,
+   "bytes": 9194,
+   "solver": "unknown",
+   "solver_seconds": 30.297,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0577,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 648,
+    "clauses_used": 648,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0491,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 162,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 648,
+    "clause_share": 1.0,
+    "vars_used": 243
+   }
+  },
+  {
+   "name": "clique_n2_k10.sanitized.cnf",
+   "group": "gbd-clique-formulas",
+   "family": "clique-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/cb2e8b7fada420c5046f587ea754d052",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-clique-formulas/clique_n2_k10.sanitized.cnf",
+   "vars": 180,
+   "clauses": 3160,
+   "bytes": 34667,
+   "solver": "unsat",
+   "solver_seconds": 13.419,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1181,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0597,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "mchess_15.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/ec84eecb124c63d4757e083dd0e5a9ff",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess_15.cnf",
+   "vars": 420,
+   "clauses": 1391,
+   "bytes": 16994,
+   "solver": "unknown",
+   "solver_seconds": 30.023,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1119,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 5
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.067,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "FmlaImplyChain_3_7_7.sanitized.cnf",
+   "group": "gbd-equivalence-chain-principle",
+   "family": "equivalence-chain-principle",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/f18c7c7b8666458fd04ea7a253ae1e20",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-equivalence-chain-principle/FmlaImplyChain_3_7_7.sanitized.cnf",
+   "vars": 16093,
+   "clauses": 95942,
+   "bytes": 1700216,
+   "solver": "unknown",
+   "solver_seconds": 30.046,
+   "mine": {
+    "status": "ok",
+    "seconds": 2.021,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.5718,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bphp_p23_h22.sanitized.cnf",
+   "group": "gbd-binary-pigeon-hole",
+   "family": "binary-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/fa5c6d6736a42650656c5bc018413254",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-binary-pigeon-hole/bphp_p23_h22.sanitized.cnf",
+   "vars": 115,
+   "clauses": 5796,
+   "bytes": 209070,
+   "solver": "unknown",
+   "solver_seconds": 30.006,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.8668,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1038,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_n188_d3.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/42f1311ce504db8cc0cb590a568da20a",
+   "gbd_result": "unknown",
+   "path": "instances/gbd-tseitin-formulas/tseitin_n188_d3.cnf",
+   "vars": 282,
+   "clauses": 752,
+   "bytes": 10806,
+   "solver": "unknown",
+   "solver_seconds": 30.221,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.057,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 752,
+    "clauses_used": 752,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0482,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 188,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 752,
+    "clause_share": 1.0,
+    "vars_used": 282
+   }
+  },
+  {
+   "name": "mchess_20.cnf",
+   "group": "gbd-mutilated-chessboard",
+   "family": "mutilated-chessboard",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/45742d067cc851edc1201d8a02586eac",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-mutilated-chessboard/mchess_20.cnf",
+   "vars": 760,
+   "clauses": 2556,
+   "bytes": 31950,
+   "solver": "unknown",
+   "solver_seconds": 30.016,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1014,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 5
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0626,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "harder-fphp-016-015.sat05-1230.reshuffled-07.cnf",
+   "group": "gbd-pigeon-hole",
+   "family": "pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/6f40bd5ac85e2a53b392d8f0369e7f1f",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-pigeon-hole/harder-fphp-016-015.sat05-1230.reshuffled-07.cnf",
+   "vars": 240,
+   "clauses": 3496,
+   "bytes": 36251,
+   "solver": "unknown",
+   "solver_seconds": 32.964,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0782,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 1,
+    "verified": true,
+    "entries": 480,
+    "clauses_used": 1816,
+    "clause_share": 0.5195
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0598,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "tseitin_grid_n12_m12.cnf",
+   "group": "gbd-tseitin-formulas",
+   "family": "tseitin-formulas",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/77a0d54f2fb3740a9a321623c0c10f3e",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-tseitin-formulas/tseitin_grid_n12_m12.cnf",
+   "vars": 264,
+   "clauses": 968,
+   "bytes": 17154,
+   "solver": "unknown",
+   "solver_seconds": 30.133,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0582,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "structure": "tseitin",
+    "num_components": 1,
+    "verified": true,
+    "entries": 968,
+    "clauses_used": 968,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0514,
+    "found": true,
+    "types": [
+     "tseitin"
+    ],
+    "entries": 144,
+    "verified": true,
+    "verify_msg": "ACCEPT: tseitin",
+    "clauses_used": 968,
+    "clause_share": 1.0,
+    "vars_used": 264
+   }
+  },
+  {
+   "name": "mod2c-rand3bip-sat-250-3.shuffled-as.sat05-2535.cnf",
+   "group": "gbd-random-graph-xorsat",
+   "family": "random-graph-xorsat",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/b5431f41e3264c64508c30da215c69c6",
+   "gbd_result": "sat",
+   "path": "instances/gbd-random-graph-xorsat/mod2c-rand3bip-sat-250-3.shuffled-as.sat05-2535.cnf",
+   "vars": 352,
+   "clauses": 2492,
+   "bytes": 51267,
+   "solver": "unknown",
+   "solver_seconds": 74.965,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.1256,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0646,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rphp5_050_shuffled.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/cb950b9accfb53eb98f77b0f995ac0ae",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp5_050_shuffled.cnf",
+   "vars": 500,
+   "clauses": 5705,
+   "bytes": 104941,
+   "solver": "unknown",
+   "solver_seconds": 30.21,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.2337,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0956,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rphp5_085_shuffled.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/e12874b16df577b301608d03731595d8",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp5_085_shuffled.cnf",
+   "vars": 850,
+   "clauses": 15645,
+   "bytes": 294476,
+   "solver": "unknown",
+   "solver_seconds": 30.5,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.6875,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1488,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "rphp_p25_r25.cnf",
+   "group": "gbd-relativized-pigeon-hole",
+   "family": "relativized-pigeon-hole",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/e430acf720b63044e5c825a00a76b0eb",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-relativized-pigeon-hole/rphp_p25_r25.cnf",
+   "vars": 1250,
+   "clauses": 15375,
+   "bytes": 278309,
+   "solver": "unknown",
+   "solver_seconds": 30.011,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.567,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1203,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "9symml_gr_2pin_w5.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/8846c4e670244c665607ebc6d0a9a5cc",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/9symml_gr_2pin_w5.shuffled.cnf",
+   "vars": 2604,
+   "clauses": 32450,
+   "bytes": 944565,
+   "solver": "unsat",
+   "solver_seconds": 0.034,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.2808,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 4
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.3651,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "9symml_gr_rcs_w5.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/42ed227bc5b6e9fbb40699f87dc4d161",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/9symml_gr_rcs_w5.shuffled.cnf",
+   "vars": 1295,
+   "clauses": 24309,
+   "bytes": 278219,
+   "solver": "unsat",
+   "solver_seconds": 0.042,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.7136,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 4
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 18.7451,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "entries": 11,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole",
+    "clauses_used": 81,
+    "clause_share": 0.0033,
+    "vars_used": 30
+   }
+  },
+  {
+   "name": "aloul-chnl11-13.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/7399b86263f8b97f37480968786d1a9a",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/aloul-chnl11-13.cnf",
+   "vars": 286,
+   "clauses": 1742,
+   "bytes": 20399,
+   "solver": "unknown",
+   "solver_seconds": 30.008,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.062,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "structure": "mixed:pigeonhole+pigeonhole",
+    "num_components": 2,
+    "verified": true,
+    "entries": 572,
+    "clauses_used": 1742,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0517,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "entries": 46,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole, pigeonhole",
+    "clauses_used": 1476,
+    "clause_share": 0.8473,
+    "vars_used": 264
+   }
+  },
+  {
+   "name": "aloul-sr06-chnl10-13.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/9421f2f63e63850f146c2e2d9413820c",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/aloul-sr06-chnl10-13.cnf",
+   "vars": 260,
+   "clauses": 1586,
+   "bytes": 18423,
+   "solver": "unknown",
+   "solver_seconds": 30.459,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0855,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "structure": "mixed:pigeonhole+pigeonhole",
+    "num_components": 2,
+    "verified": true,
+    "entries": 520,
+    "clauses_used": 1586,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.055,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "entries": 42,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole, pigeonhole",
+    "clauses_used": 1122,
+    "clause_share": 0.7074,
+    "vars_used": 220
+   }
+  },
+  {
+   "name": "alu2_gr_rcs_w7.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/34aebb93dc0f9f68f6cc8b51efe1cc0c",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/alu2_gr_rcs_w7.shuffled.cnf",
+   "vars": 3570,
+   "clauses": 73478,
+   "bytes": 924616,
+   "solver": "unsat",
+   "solver_seconds": 0.769,
+   "mine": {
+    "status": "ok",
+    "seconds": 2.097,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "timeout",
+    "seconds": 60,
+    "found": false,
+    "stderr": ""
+   }
+  },
+  {
+   "name": "apex7_gr_2pin_w4.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/236316907366f4bdf1528297f457779d",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/apex7_gr_2pin_w4.shuffled.cnf",
+   "vars": 1322,
+   "clauses": 10940,
+   "bytes": 212051,
+   "solver": "unsat",
+   "solver_seconds": 0.012,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.3399,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 5
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.1116,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "c499_gr_2pin_w5.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/a2392859bd6719021ced9756c30c8933",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/c499_gr_2pin_w5.shuffled.cnf",
+   "vars": 2070,
+   "clauses": 19908,
+   "bytes": 559843,
+   "solver": "unsat",
+   "solver_seconds": 0.019,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.6968,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.2342,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "c499_gr_rcs_w5.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/affcb81bcd07d73012f772e174cdab68",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/c499_gr_rcs_w5.shuffled.cnf",
+   "vars": 1560,
+   "clauses": 15777,
+   "bytes": 187157,
+   "solver": "unsat",
+   "solver_seconds": 0.013,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.217,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 1,
+    "verified": true,
+    "entries": 60,
+    "clauses_used": 81,
+    "clause_share": 0.0051
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 3.5855,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "entries": 33,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole, pigeonhole, pigeonhole",
+    "clauses_used": 243,
+    "clause_share": 0.0154,
+    "vars_used": 90
+   }
+  },
+  {
+   "name": "c880_gr_rcs_w5.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/1f693da03f63d7fe318e511fe32fd09d",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/c880_gr_rcs_w5.shuffled.cnf",
+   "vars": 3280,
+   "clauses": 44291,
+   "bytes": 556738,
+   "solver": "unsat",
+   "solver_seconds": 0.028,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.6337,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "structure": "pigeonhole",
+    "num_components": 7,
+    "verified": true,
+    "entries": 60,
+    "clauses_used": 81,
+    "clause_share": 0.0018
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 49.6575,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "entries": 110,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole, pigeonhole, pigeonhole, pigeonhole, pigeonhole, pigeonhole, pigeonhole, pigeonhole, pigeonhole, pigeonhole",
+    "clauses_used": 810,
+    "clause_share": 0.0183,
+    "vars_used": 300
+   }
+  },
+  {
+   "name": "c880_gr_rcs_w6.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/73279b00b13e6099b1fd727378b0dcae",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/c880_gr_rcs_w6.shuffled.cnf",
+   "vars": 3936,
+   "clauses": 53018,
+   "bytes": 672547,
+   "solver": "unsat",
+   "solver_seconds": 7.018,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.4566,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 7
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 33.4275,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "example2_gr_2pin_w5.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/6486cd04a3965e50cc0fa261511b86fc",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/example2_gr_2pin_w5.shuffled.cnf",
+   "vars": 3603,
+   "clauses": 36344,
+   "bytes": 1061918,
+   "solver": "unsat",
+   "solver_seconds": 0.039,
+   "mine": {
+    "status": "ok",
+    "seconds": 1.3201,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 24
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.3892,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "example2_gr_rcs_w5.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/15a96101f9621bd5ed5edf9540c54f55",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/example2_gr_rcs_w5.shuffled.cnf",
+   "vars": 2220,
+   "clauses": 23144,
+   "bytes": 284680,
+   "solver": "unsat",
+   "solver_seconds": 0.015,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.6802,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 24
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 8.3932,
+    "found": true,
+    "types": [
+     "pigeonhole"
+    ],
+    "entries": 11,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole",
+    "clauses_used": 81,
+    "clause_share": 0.0035,
+    "vars_used": 30
+   }
+  },
+  {
+   "name": "homer06.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/3c194bebd33c343386d0cd3225b6faac",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/homer06.shuffled.cnf",
+   "vars": 180,
+   "clauses": 830,
+   "bytes": 8670,
+   "solver": "unsat",
+   "solver_seconds": 13.985,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0586,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "structure": "mixed:pigeonhole+pigeonhole",
+    "num_components": 2,
+    "verified": true,
+    "entries": 360,
+    "clauses_used": 830,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0502,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "entries": 38,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole, pigeonhole",
+    "clauses_used": 830,
+    "clause_share": 1.0,
+    "vars_used": 180
+   }
+  },
+  {
+   "name": "homer07.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/95bb75b5ed3f63de357b4d406f0359d9",
+   "gbd_result": "unsat",
+   "path": "instances/gbd-fpga-routing/homer07.shuffled.cnf",
+   "vars": 198,
+   "clauses": 1012,
+   "bytes": 10562,
+   "solver": "unsat",
+   "solver_seconds": 15.047,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0635,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "structure": "mixed:pigeonhole+pigeonhole",
+    "num_components": 2,
+    "verified": true,
+    "entries": 396,
+    "clauses_used": 1012,
+    "clause_share": 1.0
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0545,
+    "found": true,
+    "types": [
+     "pigeonhole",
+     "pigeonhole"
+    ],
+    "entries": 38,
+    "verified": true,
+    "verify_msg": "ACCEPT: pigeonhole, pigeonhole",
+    "clauses_used": 830,
+    "clause_share": 0.8202,
+    "vars_used": 180
+   }
+  },
+  {
+   "name": "bart23.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/e88d7cee13b8236278250494837bb819",
+   "gbd_result": "sat",
+   "path": "instances/gbd-fpga-routing/bart23.shuffled.cnf",
+   "vars": 312,
+   "clauses": 1833,
+   "bytes": 24519,
+   "solver": "sat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.106,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0564,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "bart17.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/68fb9e8640946901d3957dc0499bfc4d",
+   "gbd_result": "sat",
+   "path": "instances/gbd-fpga-routing/bart17.shuffled.cnf",
+   "vars": 231,
+   "clauses": 1166,
+   "bytes": 15065,
+   "solver": "sat",
+   "solver_seconds": 0.002,
+   "mine": {
+    "status": "ok",
+    "seconds": 0.0817,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 1
+   },
+   "theirs": {
+    "status": "ok",
+    "seconds": 0.0476,
+    "found": false,
+    "types": [],
+    "entries": 0
+   }
+  },
+  {
+   "name": "vda_gr_rcs_w9.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/59ded647826181af059f60779b875e67",
+   "gbd_result": "sat",
+   "path": "instances/gbd-fpga-routing/vda_gr_rcs_w9.shuffled.cnf",
+   "vars": 6498,
+   "clauses": 130997,
+   "bytes": 1684161,
+   "solver": "sat",
+   "solver_seconds": 0.196,
+   "mine": {
+    "status": "ok",
+    "seconds": 3.7666,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 4
+   },
+   "theirs": {
+    "status": "timeout",
+    "seconds": 60,
+    "found": false,
+    "stderr": ""
+   }
+  },
+  {
+   "name": "vda_gr_rcs_w8.shuffled.cnf",
+   "group": "gbd-fpga-routing",
+   "family": "fpga-routing",
+   "source": "GBD",
+   "url": "https://benchmark-database.de/file/4c89e8704c4970eaa101e160cc0710dc",
+   "gbd_result": "sat",
+   "path": "instances/gbd-fpga-routing/vda_gr_rcs_w8.shuffled.cnf",
+   "vars": 5776,
+   "clauses": 116522,
+   "bytes": 1494238,
+   "solver": "sat",
+   "solver_seconds": 6.628,
+   "mine": {
+    "status": "ok",
+    "seconds": 3.2956,
+    "found": false,
+    "types": [],
+    "structure": "none found",
+    "num_components": 4
+   },
+   "theirs": {
+    "status": "timeout",
+    "seconds": 60,
+    "found": false,
+    "stderr": ""
+   }
+  }
+ ]
+}

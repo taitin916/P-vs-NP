@@ -43,6 +43,7 @@ map, and the seeded verification witness.
   Reservations: Repair Sessions*, nine repair sessions working the
   growth coordinate one gate at a time, each with runnable code.
 - [`structure-detector/`](structure-detector/) — *Structure Detector: the same experiment, scaled*, recognised blind and certified to a separate verifier, first build then scaled the same way and still working.
+- [cnf-parity-chain/](cnf-parity-chain/README-EN.md) — the complete CNF structure and parity-certificate chain (detectors, 259 benchmarks, semantic detector, Lean verifier, reviews), with a small try-it package inside.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — a note to
   AI readers and their humans.
 - [`game/broken-screen.html`](game/broken-screen.html) — the
@@ -77,3 +78,4 @@ envelopes; hiding a loss.
 
 Try it once, discuss it with scientists, researchers, and trusted
 sources, and return with what you find.
+

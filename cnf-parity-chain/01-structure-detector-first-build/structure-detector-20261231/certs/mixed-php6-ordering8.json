@@ -1,0 +1,428 @@
+{
+ "format": "structure-certificate/1",
+ "structures": [
+  {
+   "type": "ordering",
+   "entries": [
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 1,
+       "atom": 51
+      },
+      {
+       "from": 2,
+       "atom": -91
+      },
+      {
+       "from": 3,
+       "atom": 10
+      },
+      {
+       "from": 4,
+       "atom": -83
+      },
+      {
+       "from": 5,
+       "atom": -69
+      },
+      {
+       "from": 6,
+       "atom": -87
+      },
+      {
+       "from": 7,
+       "atom": 17
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 38
+      },
+      {
+       "from": 2,
+       "atom": -68
+      },
+      {
+       "from": 3,
+       "atom": 31
+      },
+      {
+       "from": 4,
+       "atom": -60
+      },
+      {
+       "from": 5,
+       "atom": -80
+      },
+      {
+       "from": 6,
+       "atom": 97
+      },
+      {
+       "from": 7,
+       "atom": 22
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": -32
+      },
+      {
+       "from": 1,
+       "atom": -25
+      },
+      {
+       "from": 3,
+       "atom": -12
+      },
+      {
+       "from": 4,
+       "atom": -72
+      },
+      {
+       "from": 5,
+       "atom": 24
+      },
+      {
+       "from": 6,
+       "atom": 67
+      },
+      {
+       "from": 7,
+       "atom": -88
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 44
+      },
+      {
+       "from": 1,
+       "atom": -46
+      },
+      {
+       "from": 2,
+       "atom": -96
+      },
+      {
+       "from": 4,
+       "atom": -28
+      },
+      {
+       "from": 5,
+       "atom": 15
+      },
+      {
+       "from": 6,
+       "atom": 45
+      },
+      {
+       "from": 7,
+       "atom": 62
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": -23
+      },
+      {
+       "from": 1,
+       "atom": -4
+      },
+      {
+       "from": 2,
+       "atom": -39
+      },
+      {
+       "from": 3,
+       "atom": 66
+      },
+      {
+       "from": 5,
+       "atom": -19
+      },
+      {
+       "from": 6,
+       "atom": -35
+      },
+      {
+       "from": 7,
+       "atom": -48
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 6
+      },
+      {
+       "from": 1,
+       "atom": 85
+      },
+      {
+       "from": 2,
+       "atom": -53
+      },
+      {
+       "from": 3,
+       "atom": 86
+      },
+      {
+       "from": 4,
+       "atom": -98
+      },
+      {
+       "from": 6,
+       "atom": 49
+      },
+      {
+       "from": 7,
+       "atom": 20
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": -95
+      },
+      {
+       "from": 1,
+       "atom": -61
+      },
+      {
+       "from": 2,
+       "atom": 78
+      },
+      {
+       "from": 3,
+       "atom": 30
+      },
+      {
+       "from": 4,
+       "atom": 65
+      },
+      {
+       "from": 5,
+       "atom": 40
+      },
+      {
+       "from": 7,
+       "atom": 50
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 89
+      },
+      {
+       "from": 1,
+       "atom": -74
+      },
+      {
+       "from": 2,
+       "atom": 57
+      },
+      {
+       "from": 3,
+       "atom": -21
+      },
+      {
+       "from": 4,
+       "atom": -84
+      },
+      {
+       "from": 5,
+       "atom": -90
+      },
+      {
+       "from": 6,
+       "atom": -2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pigeonhole",
+   "entries": [
+    {
+     "kind": "row",
+     "atoms": [
+      -56,
+      5,
+      33,
+      55,
+      -43,
+      -75
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -47,
+      13,
+      -16,
+      54,
+      92,
+      1
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      18,
+      7,
+      8,
+      41,
+      36,
+      77
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -37,
+      70,
+      -82,
+      64,
+      59,
+      -14
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -79,
+      -26,
+      71,
+      -3,
+      76,
+      63
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -94,
+      42,
+      9,
+      -52,
+      93,
+      -81
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      11,
+      -27,
+      58,
+      -34,
+      -29,
+      -73
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -56,
+      -47,
+      18,
+      -37,
+      -79,
+      -94,
+      11
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      5,
+      13,
+      7,
+      70,
+      -26,
+      42,
+      -27
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      33,
+      -16,
+      8,
+      -82,
+      71,
+      9,
+      58
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      55,
+      54,
+      41,
+      64,
+      -3,
+      -52,
+      -34
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -43,
+      92,
+      36,
+      59,
+      76,
+      93,
+      -29
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -75,
+      1,
+      77,
+      -14,
+      63,
+      -81,
+      -73
+     ]
+    }
+   ]
+  }
+ ]
+}

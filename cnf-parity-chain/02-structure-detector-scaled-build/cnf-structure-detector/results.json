@@ -1,0 +1,1003 @@
+{
+  "pigeonhole": [
+    {
+      "size": "PHP(4,3)",
+      "vars": 12,
+      "clauses": 22,
+      "found": true,
+      "structure": "pigeonhole",
+      "detected_families": [
+        "pigeonhole"
+      ],
+      "certificate_type": "counting",
+      "certificate_entries": 24,
+      "seconds": 0.0005,
+      "verified": true,
+      "verify_reason": "counting contradiction: 4 > 3",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "PHP(6,5)",
+      "vars": 30,
+      "clauses": 81,
+      "found": true,
+      "structure": "pigeonhole",
+      "detected_families": [
+        "pigeonhole"
+      ],
+      "certificate_type": "counting",
+      "certificate_entries": 60,
+      "seconds": 0.0011,
+      "verified": true,
+      "verify_reason": "counting contradiction: 6 > 5",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "PHP(8,7)",
+      "vars": 56,
+      "clauses": 204,
+      "found": true,
+      "structure": "pigeonhole",
+      "detected_families": [
+        "pigeonhole"
+      ],
+      "certificate_type": "counting",
+      "certificate_entries": 112,
+      "seconds": 0.0023,
+      "verified": true,
+      "verify_reason": "counting contradiction: 8 > 7",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "PHP(11,10)",
+      "vars": 110,
+      "clauses": 561,
+      "found": true,
+      "structure": "pigeonhole",
+      "detected_families": [
+        "pigeonhole"
+      ],
+      "certificate_type": "counting",
+      "certificate_entries": 220,
+      "seconds": 0.007,
+      "verified": true,
+      "verify_reason": "counting contradiction: 11 > 10",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "PHP(21,20)",
+      "vars": 420,
+      "clauses": 4221,
+      "found": true,
+      "structure": "pigeonhole",
+      "detected_families": [
+        "pigeonhole"
+      ],
+      "certificate_type": "counting",
+      "certificate_entries": 840,
+      "seconds": 0.05,
+      "verified": true,
+      "verify_reason": "counting contradiction: 21 > 20",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "PHP(36,35)",
+      "vars": 1260,
+      "clauses": 22086,
+      "found": true,
+      "structure": "pigeonhole",
+      "detected_families": [
+        "pigeonhole"
+      ],
+      "certificate_type": "counting",
+      "certificate_entries": 2520,
+      "seconds": 0.3384,
+      "verified": true,
+      "verify_reason": "counting contradiction: 36 > 35",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "PHP(51,50)",
+      "vars": 2550,
+      "clauses": 63801,
+      "found": true,
+      "structure": "pigeonhole",
+      "detected_families": [
+        "pigeonhole"
+      ],
+      "certificate_type": "counting",
+      "certificate_entries": 5100,
+      "seconds": 1.1172,
+      "verified": true,
+      "verify_reason": "counting contradiction: 51 > 50",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    }
+  ],
+  "tseitin_3reg": [
+    {
+      "size": "3-reg n=10",
+      "vars": 15,
+      "clauses": 40,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 40,
+      "seconds": 0.0002,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 10 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "3-reg n=20",
+      "vars": 30,
+      "clauses": 80,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 80,
+      "seconds": 0.0004,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 20 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "3-reg n=50",
+      "vars": 75,
+      "clauses": 200,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 200,
+      "seconds": 0.0009,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 50 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "3-reg n=100",
+      "vars": 150,
+      "clauses": 400,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 400,
+      "seconds": 0.0018,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 100 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "3-reg n=200",
+      "vars": 300,
+      "clauses": 800,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 800,
+      "seconds": 0.0048,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 200 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    }
+  ],
+  "tseitin_4reg": [
+    {
+      "size": "4-reg n=10",
+      "vars": 20,
+      "clauses": 80,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 80,
+      "seconds": 0.0005,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 10 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "4-reg n=20",
+      "vars": 40,
+      "clauses": 160,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 160,
+      "seconds": 0.0009,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 20 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "4-reg n=50",
+      "vars": 100,
+      "clauses": 400,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 400,
+      "seconds": 0.0023,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 50 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "4-reg n=100",
+      "vars": 200,
+      "clauses": 800,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 800,
+      "seconds": 0.0046,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 100 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "4-reg n=200",
+      "vars": 400,
+      "clauses": 1600,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 1600,
+      "seconds": 0.0099,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 200 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    }
+  ],
+  "tseitin_grid": [
+    {
+      "size": "grid 3x4 (n=12)",
+      "vars": 17,
+      "clauses": 48,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 48,
+      "seconds": 0.0004,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 12 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "grid 5x5 (n=25)",
+      "vars": 40,
+      "clauses": 128,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 128,
+      "seconds": 0.0007,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 25 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "grid 8x8 (n=64)",
+      "vars": 112,
+      "clauses": 392,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 392,
+      "seconds": 0.0022,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 64 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "grid 10x10 (n=100)",
+      "vars": 180,
+      "clauses": 648,
+      "found": true,
+      "structure": "tseitin",
+      "detected_families": [
+        "tseitin"
+      ],
+      "certificate_type": "parity",
+      "certificate_entries": 648,
+      "seconds": 0.0036,
+      "verified": true,
+      "verify_reason": "F2 parity contradiction across 100 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    }
+  ],
+  "ordering": [
+    {
+      "size": "GT_5",
+      "vars": 20,
+      "clauses": 75,
+      "found": true,
+      "structure": "ordering",
+      "detected_families": [
+        "ordering"
+      ],
+      "certificate_type": "resolution",
+      "certificate_entries": 40,
+      "seconds": 0.0006,
+      "verified": true,
+      "verify_reason": "resolution refutation verified in 40 steps",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "GT_8",
+      "vars": 56,
+      "clauses": 372,
+      "found": true,
+      "structure": "ordering",
+      "detected_families": [
+        "ordering"
+      ],
+      "certificate_type": "resolution",
+      "certificate_entries": 168,
+      "seconds": 0.0034,
+      "verified": true,
+      "verify_reason": "resolution refutation verified in 168 steps",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "GT_12",
+      "vars": 132,
+      "clauses": 1398,
+      "found": true,
+      "structure": "ordering",
+      "detected_families": [
+        "ordering"
+      ],
+      "certificate_type": "resolution",
+      "certificate_entries": 572,
+      "seconds": 0.0132,
+      "verified": true,
+      "verify_reason": "resolution refutation verified in 572 steps",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "GT_16",
+      "vars": 240,
+      "clauses": 3496,
+      "found": true,
+      "structure": "ordering",
+      "detected_families": [
+        "ordering"
+      ],
+      "certificate_type": "resolution",
+      "certificate_entries": 1360,
+      "seconds": 0.0399,
+      "verified": true,
+      "verify_reason": "resolution refutation verified in 1360 steps",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "GT_20",
+      "vars": 380,
+      "clauses": 7050,
+      "found": true,
+      "structure": "ordering",
+      "detected_families": [
+        "ordering"
+      ],
+      "certificate_type": "resolution",
+      "certificate_entries": 2660,
+      "seconds": 0.0947,
+      "verified": true,
+      "verify_reason": "resolution refutation verified in 2660 steps",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "GT_25",
+      "vars": 600,
+      "clauses": 14125,
+      "found": true,
+      "structure": "ordering",
+      "detected_families": [
+        "ordering"
+      ],
+      "certificate_type": "resolution",
+      "certificate_entries": 5200,
+      "seconds": 0.1967,
+      "verified": true,
+      "verify_reason": "resolution refutation verified in 5200 steps",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "GT_30",
+      "vars": 870,
+      "clauses": 24825,
+      "found": true,
+      "structure": "ordering",
+      "detected_families": [
+        "ordering"
+      ],
+      "certificate_type": "resolution",
+      "certificate_entries": 8990,
+      "seconds": 0.421,
+      "verified": true,
+      "verify_reason": "resolution refutation verified in 8990 steps",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    }
+  ],
+  "mixed": [
+    {
+      "size": "PHP(8,7) + Tseitin(3-reg,20)",
+      "vars": 86,
+      "clauses": 284,
+      "found": true,
+      "structure": "mixed:pigeonhole+tseitin",
+      "detected_families": [
+        "pigeonhole",
+        "tseitin"
+      ],
+      "certificate_type": "mixed",
+      "certificate_entries": 192,
+      "seconds": 0.0027,
+      "verified": true,
+      "verify_reason": "mixed: counting contradiction: 8 > 7; F2 parity contradiction across 20 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "PHP(11,10) + GT_10",
+      "vars": 200,
+      "clauses": 1336,
+      "found": true,
+      "structure": "mixed:ordering+pigeonhole",
+      "detected_families": [
+        "ordering",
+        "pigeonhole"
+      ],
+      "certificate_type": "mixed",
+      "certificate_entries": 550,
+      "seconds": 0.0123,
+      "verified": true,
+      "verify_reason": "mixed: resolution refutation verified in 330 steps; counting contradiction: 11 > 10",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "Tseitin(4-reg,20) + GT_12",
+      "vars": 172,
+      "clauses": 1558,
+      "found": true,
+      "structure": "mixed:tseitin+ordering",
+      "detected_families": [
+        "tseitin",
+        "ordering"
+      ],
+      "certificate_type": "mixed",
+      "certificate_entries": 732,
+      "seconds": 0.0138,
+      "verified": true,
+      "verify_reason": "mixed: F2 parity contradiction across 20 equations; resolution refutation verified in 572 steps",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "Tseitin(grid 5x5) + PHP(16,15)",
+      "vars": 280,
+      "clauses": 1944,
+      "found": true,
+      "structure": "mixed:pigeonhole+tseitin",
+      "detected_families": [
+        "pigeonhole",
+        "tseitin"
+      ],
+      "certificate_type": "mixed",
+      "certificate_entries": 608,
+      "seconds": 0.0194,
+      "verified": true,
+      "verify_reason": "mixed: counting contradiction: 16 > 15; F2 parity contradiction across 25 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "GT_15 + Tseitin(3-reg,50)",
+      "vars": 285,
+      "clauses": 3050,
+      "found": true,
+      "structure": "mixed:ordering+tseitin",
+      "detected_families": [
+        "ordering",
+        "tseitin"
+      ],
+      "certificate_type": "mixed",
+      "certificate_entries": 1320,
+      "seconds": 0.034,
+      "verified": true,
+      "verify_reason": "mixed: resolution refutation verified in 1120 steps; F2 parity contradiction across 50 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    },
+    {
+      "size": "PHP(21,20) + Tseitin(grid 8x8)",
+      "vars": 532,
+      "clauses": 4613,
+      "found": true,
+      "structure": "mixed:pigeonhole+tseitin",
+      "detected_families": [
+        "pigeonhole",
+        "tseitin"
+      ],
+      "certificate_type": "mixed",
+      "certificate_entries": 1232,
+      "seconds": 0.0488,
+      "verified": true,
+      "verify_reason": "mixed: counting contradiction: 21 > 20; F2 parity contradiction across 64 equations",
+      "tampered_rejected": true,
+      "sat_cert_rejected": true,
+      "sat_detector_none": true
+    }
+  ],
+  "random_3sat": [
+    {
+      "size": "n=20 SAT #1",
+      "n": 20,
+      "clauses": 85,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0027
+    },
+    {
+      "size": "n=20 SAT #2",
+      "n": 20,
+      "clauses": 85,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0026
+    },
+    {
+      "size": "n=20 SAT #3",
+      "n": 20,
+      "clauses": 85,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0028
+    },
+    {
+      "size": "n=20 UNSAT #1",
+      "n": 20,
+      "clauses": 85,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0028
+    },
+    {
+      "size": "n=20 SAT #4",
+      "n": 20,
+      "clauses": 85,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0028
+    },
+    {
+      "size": "n=20 UNSAT #2",
+      "n": 20,
+      "clauses": 85,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0027
+    },
+    {
+      "size": "n=20 SAT #5",
+      "n": 20,
+      "clauses": 85,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0026
+    },
+    {
+      "size": "n=20 UNSAT #3",
+      "n": 20,
+      "clauses": 85,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0028
+    },
+    {
+      "size": "n=20 UNSAT #4",
+      "n": 20,
+      "clauses": 85,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0027
+    },
+    {
+      "size": "n=20 UNSAT #5",
+      "n": 20,
+      "clauses": 85,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0027
+    },
+    {
+      "size": "n=30 SAT #1",
+      "n": 30,
+      "clauses": 128,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0048
+    },
+    {
+      "size": "n=30 SAT #2",
+      "n": 30,
+      "clauses": 128,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0045
+    },
+    {
+      "size": "n=30 SAT #3",
+      "n": 30,
+      "clauses": 128,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0043
+    },
+    {
+      "size": "n=30 UNSAT #1",
+      "n": 30,
+      "clauses": 128,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0045
+    },
+    {
+      "size": "n=30 SAT #4",
+      "n": 30,
+      "clauses": 128,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0046
+    },
+    {
+      "size": "n=30 SAT #5",
+      "n": 30,
+      "clauses": 128,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0044
+    },
+    {
+      "size": "n=30 UNSAT #2",
+      "n": 30,
+      "clauses": 128,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0046
+    },
+    {
+      "size": "n=30 UNSAT #3",
+      "n": 30,
+      "clauses": 128,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0044
+    },
+    {
+      "size": "n=30 UNSAT #4",
+      "n": 30,
+      "clauses": 128,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0048
+    },
+    {
+      "size": "n=30 UNSAT #5",
+      "n": 30,
+      "clauses": 128,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0046
+    },
+    {
+      "size": "n=40 UNSAT #1",
+      "n": 40,
+      "clauses": 170,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0066
+    },
+    {
+      "size": "n=40 SAT #1",
+      "n": 40,
+      "clauses": 170,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0076
+    },
+    {
+      "size": "n=40 UNSAT #2",
+      "n": 40,
+      "clauses": 170,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0067
+    },
+    {
+      "size": "n=40 SAT #2",
+      "n": 40,
+      "clauses": 170,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0065
+    },
+    {
+      "size": "n=40 UNSAT #3",
+      "n": 40,
+      "clauses": 170,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0069
+    },
+    {
+      "size": "n=40 SAT #3",
+      "n": 40,
+      "clauses": 170,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0071
+    },
+    {
+      "size": "n=40 UNSAT #4",
+      "n": 40,
+      "clauses": 170,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0065
+    },
+    {
+      "size": "n=40 SAT #4",
+      "n": 40,
+      "clauses": 170,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.007
+    },
+    {
+      "size": "n=40 SAT #5",
+      "n": 40,
+      "clauses": 170,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0065
+    },
+    {
+      "size": "n=40 UNSAT #5",
+      "n": 40,
+      "clauses": 170,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0068
+    },
+    {
+      "size": "n=50 SAT #1",
+      "n": 50,
+      "clauses": 213,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.009
+    },
+    {
+      "size": "n=50 UNSAT #1",
+      "n": 50,
+      "clauses": 213,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0095
+    },
+    {
+      "size": "n=50 SAT #2",
+      "n": 50,
+      "clauses": 213,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0086
+    },
+    {
+      "size": "n=50 UNSAT #2",
+      "n": 50,
+      "clauses": 213,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0092
+    },
+    {
+      "size": "n=50 UNSAT #3",
+      "n": 50,
+      "clauses": 213,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0084
+    },
+    {
+      "size": "n=50 SAT #3",
+      "n": 50,
+      "clauses": 213,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0089
+    },
+    {
+      "size": "n=50 UNSAT #4",
+      "n": 50,
+      "clauses": 213,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0091
+    },
+    {
+      "size": "n=50 SAT #4",
+      "n": 50,
+      "clauses": 213,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0098
+    },
+    {
+      "size": "n=50 SAT #5",
+      "n": 50,
+      "clauses": 213,
+      "status": "SAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0086
+    },
+    {
+      "size": "n=50 UNSAT #5",
+      "n": 50,
+      "clauses": 213,
+      "status": "UNSAT",
+      "found": false,
+      "structure": "none found",
+      "seconds": 0.0087
+    }
+  ],
+  "summary": {
+    "total_seconds": 13.518,
+    "all_structured_found": true,
+    "all_negative_checks_rejected": true,
+    "random_3sat_total": 40,
+    "random_3sat_unsat": 20,
+    "random_3sat_sat": 20,
+    "random_3sat_found": 0
+  }
+}

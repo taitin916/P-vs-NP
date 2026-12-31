@@ -21,6 +21,7 @@ Here the door appears: one meeting point that rejects the intruder and allows th
 - [thesis-reservations/](thesis-reservations/) — *Thesis Reservations: Repair Sessions*, nine repair sessions working the growth coordinate one gate at a time, each with runnable code, in English and Arabic.
 - [cook-attacks/](cook-attacks/) — *Cook Attacks: The Uniform Growth Statement and Its Intermediates*, six sessions pricing every route into Cook's sentence — the statement itself, NP = coNP, SAT in BPP, extended Frege, and two sessions on AC⁰[p]-Frege — each with runnable code.
 - [structure-detector/](structure-detector/) — *Structure Detector: the same experiment, scaled*, a CNF formula with no label recognised blind and certified to a separate verifier, first build then scaled the same way and still working, in English and Arabic.
+- [cnf-parity-chain/](cnf-parity-chain/README-EN.md) — the complete CNF structure and parity-certificate chain, with a small try-it package inside.
 - [A-NOTE-TO-AI-READERS.md](A-NOTE-TO-AI-READERS.md) — a note to AI readers and their humans.
 - [game/broken-screen.html](game/broken-screen.html) — لغز الشاشة المكسورة, the broken-screen game.
 - [figures/](figures/) — door curve, τ curve, distance ladder.
@@ -34,3 +35,4 @@ Here the door appears: one meeting point that rejects the intruder and allows th
 - [deficiency-equation](https://github.com/taitin916/deficiency-equation) — the deficiency equation on its own: proof, procedure, and experiments.
 - [domain-expansion-super-intelligence](https://github.com/taitin916/domain-expansion-super-intelligence) — the skill: compare methods under a permitted deficiency, with runnable examples.
 - [p-np-1-proof](https://github.com/taitin916/p-np-1-proof) — the earlier road: the theses, the sessions, and the reading map.
+

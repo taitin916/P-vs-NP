@@ -1,0 +1,601 @@
+{
+ "detector": "detector.py",
+ "verifier": "verifier.py",
+ "disguise": "variable permutation + per-variable polarity flips + clause and literal shuffling, applied before the detector sees each DIMACS file",
+ "instances": [
+  {
+   "family": "pigeonhole",
+   "size": "holes=3",
+   "instance": "instances/pigeonhole-holes=3.cnf",
+   "variables": 12,
+   "clauses": 22,
+   "expected": [
+    "pigeonhole"
+   ],
+   "found": [
+    "pigeonhole"
+   ],
+   "certificate": "certs/pigeonhole-holes=3.json",
+   "cert_entries": 7,
+   "detector_seconds": 0.0693,
+   "detector_line": "found: pigeonhole (7 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: pigeonhole",
+   "entry_removal_tests": 7,
+   "entry_removal_rejected": 7,
+   "sat_variant": {
+    "instance": "instances/pigeonhole-holes=3-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.068,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "pigeonhole",
+   "size": "holes=4",
+   "instance": "instances/pigeonhole-holes=4.cnf",
+   "variables": 20,
+   "clauses": 45,
+   "expected": [
+    "pigeonhole"
+   ],
+   "found": [
+    "pigeonhole"
+   ],
+   "certificate": "certs/pigeonhole-holes=4.json",
+   "cert_entries": 9,
+   "detector_seconds": 0.0693,
+   "detector_line": "found: pigeonhole (9 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: pigeonhole",
+   "entry_removal_tests": 9,
+   "entry_removal_rejected": 9,
+   "sat_variant": {
+    "instance": "instances/pigeonhole-holes=4-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0673,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "pigeonhole",
+   "size": "holes=5",
+   "instance": "instances/pigeonhole-holes=5.cnf",
+   "variables": 30,
+   "clauses": 81,
+   "expected": [
+    "pigeonhole"
+   ],
+   "found": [
+    "pigeonhole"
+   ],
+   "certificate": "certs/pigeonhole-holes=5.json",
+   "cert_entries": 11,
+   "detector_seconds": 0.0738,
+   "detector_line": "found: pigeonhole (11 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: pigeonhole",
+   "entry_removal_tests": 11,
+   "entry_removal_rejected": 11,
+   "sat_variant": {
+    "instance": "instances/pigeonhole-holes=5-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0667,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "pigeonhole",
+   "size": "holes=6",
+   "instance": "instances/pigeonhole-holes=6.cnf",
+   "variables": 42,
+   "clauses": 133,
+   "expected": [
+    "pigeonhole"
+   ],
+   "found": [
+    "pigeonhole"
+   ],
+   "certificate": "certs/pigeonhole-holes=6.json",
+   "cert_entries": 13,
+   "detector_seconds": 0.0693,
+   "detector_line": "found: pigeonhole (13 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: pigeonhole",
+   "entry_removal_tests": 13,
+   "entry_removal_rejected": 13,
+   "sat_variant": {
+    "instance": "instances/pigeonhole-holes=6-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0681,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "pigeonhole",
+   "size": "holes=8",
+   "instance": "instances/pigeonhole-holes=8.cnf",
+   "variables": 72,
+   "clauses": 297,
+   "expected": [
+    "pigeonhole"
+   ],
+   "found": [
+    "pigeonhole"
+   ],
+   "certificate": "certs/pigeonhole-holes=8.json",
+   "cert_entries": 17,
+   "detector_seconds": 0.0714,
+   "detector_line": "found: pigeonhole (17 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: pigeonhole",
+   "entry_removal_tests": 17,
+   "entry_removal_rejected": 17,
+   "sat_variant": {
+    "instance": "instances/pigeonhole-holes=8-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.067,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "tseitin",
+   "size": "grid=3x3",
+   "instance": "instances/tseitin-grid=3x3.cnf",
+   "variables": 12,
+   "clauses": 32,
+   "expected": [
+    "tseitin"
+   ],
+   "found": [
+    "tseitin"
+   ],
+   "certificate": "certs/tseitin-grid=3x3.json",
+   "cert_entries": 9,
+   "detector_seconds": 0.068,
+   "detector_line": "found: tseitin (9 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: tseitin",
+   "entry_removal_tests": 9,
+   "entry_removal_rejected": 9,
+   "sat_variant": {
+    "instance": "instances/tseitin-grid=3x3-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0675,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "tseitin",
+   "size": "grid=4x4",
+   "instance": "instances/tseitin-grid=4x4.cnf",
+   "variables": 24,
+   "clauses": 72,
+   "expected": [
+    "tseitin"
+   ],
+   "found": [
+    "tseitin"
+   ],
+   "certificate": "certs/tseitin-grid=4x4.json",
+   "cert_entries": 16,
+   "detector_seconds": 0.0667,
+   "detector_line": "found: tseitin (16 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: tseitin",
+   "entry_removal_tests": 16,
+   "entry_removal_rejected": 16,
+   "sat_variant": {
+    "instance": "instances/tseitin-grid=4x4-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0701,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "tseitin",
+   "size": "grid=5x5",
+   "instance": "instances/tseitin-grid=5x5.cnf",
+   "variables": 40,
+   "clauses": 128,
+   "expected": [
+    "tseitin"
+   ],
+   "found": [
+    "tseitin"
+   ],
+   "certificate": "certs/tseitin-grid=5x5.json",
+   "cert_entries": 25,
+   "detector_seconds": 0.0675,
+   "detector_line": "found: tseitin (25 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: tseitin",
+   "entry_removal_tests": 25,
+   "entry_removal_rejected": 25,
+   "sat_variant": {
+    "instance": "instances/tseitin-grid=5x5-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0697,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "tseitin",
+   "size": "grid=6x6",
+   "instance": "instances/tseitin-grid=6x6.cnf",
+   "variables": 60,
+   "clauses": 200,
+   "expected": [
+    "tseitin"
+   ],
+   "found": [
+    "tseitin"
+   ],
+   "certificate": "certs/tseitin-grid=6x6.json",
+   "cert_entries": 36,
+   "detector_seconds": 0.0735,
+   "detector_line": "found: tseitin (36 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: tseitin",
+   "entry_removal_tests": 36,
+   "entry_removal_rejected": 36,
+   "sat_variant": {
+    "instance": "instances/tseitin-grid=6x6-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0819,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "ordering",
+   "size": "n=5",
+   "instance": "instances/ordering-n=5.cnf",
+   "variables": 20,
+   "clauses": 85,
+   "expected": [
+    "ordering"
+   ],
+   "found": [
+    "ordering"
+   ],
+   "certificate": "certs/ordering-n=5.json",
+   "cert_entries": 5,
+   "detector_seconds": 0.0721,
+   "detector_line": "found: ordering (5 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: ordering",
+   "entry_removal_tests": 5,
+   "entry_removal_rejected": 5,
+   "sat_variant": {
+    "instance": "instances/ordering-n=5-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0653,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "ordering",
+   "size": "n=6",
+   "instance": "instances/ordering-n=6.cnf",
+   "variables": 30,
+   "clauses": 156,
+   "expected": [
+    "ordering"
+   ],
+   "found": [
+    "ordering"
+   ],
+   "certificate": "certs/ordering-n=6.json",
+   "cert_entries": 6,
+   "detector_seconds": 0.0689,
+   "detector_line": "found: ordering (6 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: ordering",
+   "entry_removal_tests": 6,
+   "entry_removal_rejected": 6,
+   "sat_variant": {
+    "instance": "instances/ordering-n=6-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.067,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "ordering",
+   "size": "n=8",
+   "instance": "instances/ordering-n=8.cnf",
+   "variables": 56,
+   "clauses": 400,
+   "expected": [
+    "ordering"
+   ],
+   "found": [
+    "ordering"
+   ],
+   "certificate": "certs/ordering-n=8.json",
+   "cert_entries": 8,
+   "detector_seconds": 0.0702,
+   "detector_line": "found: ordering (8 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: ordering",
+   "entry_removal_tests": 8,
+   "entry_removal_rejected": 8,
+   "sat_variant": {
+    "instance": "instances/ordering-n=8-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0714,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "ordering",
+   "size": "n=10",
+   "instance": "instances/ordering-n=10.cnf",
+   "variables": 90,
+   "clauses": 820,
+   "expected": [
+    "ordering"
+   ],
+   "found": [
+    "ordering"
+   ],
+   "certificate": "certs/ordering-n=10.json",
+   "cert_entries": 10,
+   "detector_seconds": 0.0737,
+   "detector_line": "found: ordering (10 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: ordering",
+   "entry_removal_tests": 10,
+   "entry_removal_rejected": 10,
+   "sat_variant": {
+    "instance": "instances/ordering-n=10-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0798,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "mixed",
+   "size": "php4+tseitin4x4",
+   "instance": "instances/mixed-php4-tseitin4x4.cnf",
+   "variables": 44,
+   "clauses": 117,
+   "expected": [
+    "pigeonhole",
+    "tseitin"
+   ],
+   "found": [
+    "pigeonhole",
+    "tseitin"
+   ],
+   "certificate": "certs/mixed-php4-tseitin4x4.json",
+   "cert_entries": 25,
+   "detector_seconds": 0.0707,
+   "detector_line": "found: tseitin, pigeonhole (25 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: tseitin, pigeonhole",
+   "entry_removal_tests": 25,
+   "entry_removal_rejected": 25,
+   "sat_variant": {
+    "instance": "instances/mixed-php4-tseitin4x4-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0663,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "mixed",
+   "size": "php5+ordering6",
+   "instance": "instances/mixed-php5-ordering6.cnf",
+   "variables": 60,
+   "clauses": 237,
+   "expected": [
+    "ordering",
+    "pigeonhole"
+   ],
+   "found": [
+    "ordering",
+    "pigeonhole"
+   ],
+   "certificate": "certs/mixed-php5-ordering6.json",
+   "cert_entries": 17,
+   "detector_seconds": 0.0708,
+   "detector_line": "found: ordering, pigeonhole (17 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: ordering, pigeonhole",
+   "entry_removal_tests": 17,
+   "entry_removal_rejected": 17,
+   "sat_variant": {
+    "instance": "instances/mixed-php5-ordering6-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0669,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "mixed",
+   "size": "tseitin5x5+ordering5",
+   "instance": "instances/mixed-tseitin5x5-ordering5.cnf",
+   "variables": 60,
+   "clauses": 213,
+   "expected": [
+    "ordering",
+    "tseitin"
+   ],
+   "found": [
+    "ordering",
+    "tseitin"
+   ],
+   "certificate": "certs/mixed-tseitin5x5-ordering5.json",
+   "cert_entries": 30,
+   "detector_seconds": 0.069,
+   "detector_line": "found: tseitin, ordering (30 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: tseitin, ordering",
+   "entry_removal_tests": 30,
+   "entry_removal_rejected": 30,
+   "sat_variant": {
+    "instance": "instances/mixed-tseitin5x5-ordering5-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0658,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "mixed",
+   "size": "php6+ordering8",
+   "instance": "instances/mixed-php6-ordering8.cnf",
+   "variables": 98,
+   "clauses": 533,
+   "expected": [
+    "ordering",
+    "pigeonhole"
+   ],
+   "found": [
+    "ordering",
+    "pigeonhole"
+   ],
+   "certificate": "certs/mixed-php6-ordering8.json",
+   "cert_entries": 21,
+   "detector_seconds": 0.0727,
+   "detector_line": "found: ordering, pigeonhole (21 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: ordering, pigeonhole",
+   "entry_removal_tests": 21,
+   "entry_removal_rejected": 21,
+   "sat_variant": {
+    "instance": "instances/mixed-php6-ordering8-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0726,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "mixed",
+   "size": "php8+tseitin6x6",
+   "instance": "instances/mixed-php8-tseitin6x6.cnf",
+   "variables": 132,
+   "clauses": 497,
+   "expected": [
+    "pigeonhole",
+    "tseitin"
+   ],
+   "found": [
+    "pigeonhole",
+    "tseitin"
+   ],
+   "certificate": "certs/mixed-php8-tseitin6x6.json",
+   "cert_entries": 53,
+   "detector_seconds": 0.0732,
+   "detector_line": "found: tseitin, pigeonhole (53 certificate entries)",
+   "verifier_accepts": true,
+   "verifier_line": "ACCEPT: tseitin, pigeonhole",
+   "entry_removal_tests": 53,
+   "entry_removal_rejected": 53,
+   "sat_variant": {
+    "instance": "instances/mixed-php8-tseitin6x6-sat.cnf",
+    "detector_found": [],
+    "detector_line": "none found",
+    "detector_seconds": 0.0689,
+    "old_certificate_accepted": false
+   },
+   "pass": true
+  },
+  {
+   "family": "random-3sat",
+   "size": "n=30,m=128",
+   "instance": "instances/random3sat-n30-m128.cnf",
+   "variables": 30,
+   "clauses": 128,
+   "kind": "sat",
+   "seed_used": 4242,
+   "found": [],
+   "cert_entries": 0,
+   "detector_seconds": 0.0704,
+   "detector_line": "none found",
+   "pass": true
+  },
+  {
+   "family": "random-3sat",
+   "size": "n=50,m=213",
+   "instance": "instances/random3sat-n50-m213.cnf",
+   "variables": 50,
+   "clauses": 213,
+   "kind": "sat",
+   "seed_used": 5151,
+   "found": [],
+   "cert_entries": 0,
+   "detector_seconds": 0.0716,
+   "detector_line": "none found",
+   "pass": true
+  },
+  {
+   "family": "random-3sat",
+   "size": "n=25,m=150",
+   "instance": "instances/random3sat-n25-m150.cnf",
+   "variables": 25,
+   "clauses": 150,
+   "kind": "unsat",
+   "seed_used": 6162,
+   "found": [],
+   "cert_entries": 0,
+   "detector_seconds": 0.0712,
+   "detector_line": "none found",
+   "pass": true
+  },
+  {
+   "family": "random-3sat",
+   "size": "n=30,m=180",
+   "instance": "instances/random3sat-n30-m180.cnf",
+   "variables": 30,
+   "clauses": 180,
+   "kind": "unsat",
+   "seed_used": 7171,
+   "found": [],
+   "cert_entries": 0,
+   "detector_seconds": 0.0731,
+   "detector_line": "none found",
+   "pass": true
+  }
+ ],
+ "summary": {
+  "instances": 22,
+  "passed": 22,
+  "entry_removal_tests": 318,
+  "entry_removal_rejected": 318
+ }
+}

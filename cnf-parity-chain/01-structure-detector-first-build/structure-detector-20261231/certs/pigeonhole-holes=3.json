@@ -1,0 +1,69 @@
+{
+ "format": "structure-certificate/1",
+ "structures": [
+  {
+   "type": "pigeonhole",
+   "entries": [
+    {
+     "kind": "row",
+     "atoms": [
+      9,
+      12,
+      5
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -3,
+      4,
+      2
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      7,
+      -8,
+      -11
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      6,
+      -10,
+      -1
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      9,
+      -3,
+      7,
+      6
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      12,
+      4,
+      -8,
+      -10
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      5,
+      2,
+      -11,
+      -1
+     ]
+    }
+   ]
+  }
+ ]
+}

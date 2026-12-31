@@ -1,0 +1,350 @@
+{
+ "format": "structure-certificate/1",
+ "structures": [
+  {
+   "type": "tseitin",
+   "entries": [
+    {
+     "kind": "vertex",
+     "vars": [
+      3,
+      21,
+      44,
+      55
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      3,
+      36,
+      56
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      5,
+      7,
+      26
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      5,
+      13
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      6,
+      17,
+      53
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      6,
+      37
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      7,
+      9,
+      19,
+      57
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      8,
+      24,
+      53
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      8,
+      33,
+      59
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      9,
+      21,
+      22,
+      50
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      11,
+      29,
+      39
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      11,
+      33,
+      45,
+      47
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      13,
+      23,
+      57
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      16,
+      31,
+      48,
+      50
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      16,
+      32,
+      52,
+      55
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      17,
+      20,
+      32,
+      35
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      19,
+      45,
+      48,
+      49
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      20,
+      37,
+      43
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      22,
+      26,
+      51
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      23,
+      29,
+      49
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      24,
+      31,
+      35,
+      47
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      36,
+      40
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      39,
+      59
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      40,
+      44,
+      51
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      43,
+      52,
+      56
+     ],
+     "forbidden_parity": 0
+    }
+   ]
+  },
+  {
+   "type": "ordering",
+   "entries": [
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 1,
+       "atom": 46
+      },
+      {
+       "from": 2,
+       "atom": -1
+      },
+      {
+       "from": 3,
+       "atom": 25
+      },
+      {
+       "from": 4,
+       "atom": 4
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": -14
+      },
+      {
+       "from": 2,
+       "atom": 34
+      },
+      {
+       "from": 3,
+       "atom": 27
+      },
+      {
+       "from": 4,
+       "atom": 54
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 30
+      },
+      {
+       "from": 1,
+       "atom": 28
+      },
+      {
+       "from": 3,
+       "atom": -38
+      },
+      {
+       "from": 4,
+       "atom": 18
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": -10
+      },
+      {
+       "from": 1,
+       "atom": -2
+      },
+      {
+       "from": 2,
+       "atom": -15
+      },
+      {
+       "from": 4,
+       "atom": -41
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 42
+      },
+      {
+       "from": 1,
+       "atom": 58
+      },
+      {
+       "from": 2,
+       "atom": 12
+      },
+      {
+       "from": 3,
+       "atom": -60
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

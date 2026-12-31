@@ -1,0 +1,84 @@
+{
+  "found": true,
+  "structure": "pigeonhole",
+  "num_components": 7,
+  "detected_components": [
+    {
+      "component_index": 0,
+      "family": "pigeonhole",
+      "num_vars": 3220,
+      "num_clauses": 44244
+    }
+  ],
+  "certificate": {
+    "type": "counting",
+    "lower_clauses": [
+      3461,
+      8634,
+      14442,
+      20262,
+      29702,
+      31432
+    ],
+    "upper_groups": [
+      {
+        "literals": [
+          -2848,
+          1910,
+          -274,
+          -160,
+          -2203,
+          -1536
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          -2520,
+          1794,
+          -3230,
+          2492,
+          194,
+          3064
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          -1267,
+          -806,
+          1797,
+          -658,
+          3072,
+          -2898
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          -1448,
+          -1886,
+          606,
+          -1181,
+          -476,
+          -2576
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          3004,
+          -2101,
+          -2084,
+          -1002,
+          1111,
+          729
+        ],
+        "weight": 1
+      }
+    ],
+    "lower_total": 6,
+    "upper_total": 5
+  },
+  "seconds": 0.546503
+}

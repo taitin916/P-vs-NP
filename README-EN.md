@@ -10,20 +10,29 @@ map, and the seeded verification witness.
 
 ## Contents
 
-- `THESIS-EN.md` / `.html` / `.pdf` — the complete thesis: the paper,
+- [`THESIS-EN.md`](THESIS-EN.md) / [`THESIS-EN.html`](THESIS-EN.html) / [`THESIS-EN.pdf`](THESIS-EN.pdf) — the complete thesis: the paper,
   ending with the closing essay.
-- `PAPER-EN.md` / `.html` / `.pdf` — the paper, English.
-- `PAPER-AR.md` / `.html` / `.pdf` — the paper, Arabic.
-- `CLOSING-ESSAY-EN.md` / `.html` / `.pdf` — the closing essay,
+- [`PAPER-EN.md`](PAPER-EN.md) / [`PAPER-EN.html`](PAPER-EN.html) / [`PAPER-EN.pdf`](PAPER-EN.pdf) — the paper, English.
+- [`PAPER-AR.md`](PAPER-AR.md) / [`PAPER-AR.html`](PAPER-AR.html) / [`PAPER-AR.pdf`](PAPER-AR.pdf) — the paper, Arabic.
+- [`CLOSING-ESSAY-EN.md`](CLOSING-ESSAY-EN.md) / [`CLOSING-ESSAY-EN.html`](CLOSING-ESSAY-EN.html) / [`CLOSING-ESSAY-EN.pdf`](CLOSING-ESSAY-EN.pdf) — the closing essay,
   *Neutralizing Infinity Through Deficiency*, as written.
-- `SUPPLEMENTARY-EN.md` / `SUPPLEMENTARY-AR.md` — evidence map,
+- [`SUPPLEMENTARY-EN.md`](SUPPLEMENTARY-EN.md) / [`SUPPLEMENTARY-AR.md`](SUPPLEMENTARY-AR.md) — evidence map,
   river rule, figures.
-- `figures/` — door curve, τ curve, distance ladder.
-- `verification/coverage.py` — seeded coverage witness;
-  `verification/results.json` its exact output.
-  `verification/extraction_witness.py` — the S = 1 dial row.
-- `LICENSE`, `CITATION.cff`, `MANIFEST.txt` — licence, citation,
+- [`figures/`](figures/) — door curve, τ curve, distance ladder.
+- [`verification/coverage.py`](verification/coverage.py) — seeded coverage witness;
+  [`verification/results.json`](verification/results.json) its exact output.
+  [`verification/extraction_witness.py`](verification/extraction_witness.py) — the S = 1 dial row.
+- [`LICENSE`](LICENSE), [`CITATION.cff`](CITATION.cff), [`MANIFEST.txt`](MANIFEST.txt) — licence, citation,
   SHA-256 of every file.
+
+- [`ALGORITHM.md`](ALGORITHM.md) — the deficiency-door algorithm:
+  input, output, door coordinates.
+- [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — a note to
+  AI readers and their humans.
+- [`game/broken-screen.html`](game/broken-screen.html) — the
+  broken-screen game.
+- [`README.md`](README.md) — the front page, with the related
+  repositories. [`README-AR.md`](README-AR.md) — the Arabic front page.
 
 ## Reproduce
 
@@ -31,7 +40,7 @@ map, and the seeded verification witness.
     python3 verification/extraction_witness.py
 
 Standard library only, seed 20261230. The first command reproduces
-`verification/results.json` byte-identically.
+[`verification/results.json`](verification/results.json) byte-identically.
 
 ## How to use it
 

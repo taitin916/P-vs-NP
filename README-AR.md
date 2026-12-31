@@ -10,20 +10,29 @@
 
 ## المحتويات
 
-- `THESIS-EN.md` / `.html` / `.pdf` — الأطروحة الكاملة: الورقة،
+- [`THESIS-EN.md`](THESIS-EN.md) / [`THESIS-EN.html`](THESIS-EN.html) / [`THESIS-EN.pdf`](THESIS-EN.pdf) — الأطروحة الكاملة: الورقة،
   منتهية بالمقال الختامي.
-- `PAPER-EN.md` / `.html` / `.pdf` — الورقة، بالإنجليزية.
-- `PAPER-AR.md` / `.html` / `.pdf` — الورقة، بالعربية.
-- `CLOSING-ESSAY-EN.md` / `.html` / `.pdf` — المقال الختامي
+- [`PAPER-EN.md`](PAPER-EN.md) / [`PAPER-EN.html`](PAPER-EN.html) / [`PAPER-EN.pdf`](PAPER-EN.pdf) — الورقة، بالإنجليزية.
+- [`PAPER-AR.md`](PAPER-AR.md) / [`PAPER-AR.html`](PAPER-AR.html) / [`PAPER-AR.pdf`](PAPER-AR.pdf) — الورقة، بالعربية.
+- [`CLOSING-ESSAY-EN.md`](CLOSING-ESSAY-EN.md) / [`CLOSING-ESSAY-EN.html`](CLOSING-ESSAY-EN.html) / [`CLOSING-ESSAY-EN.pdf`](CLOSING-ESSAY-EN.pdf) — المقال الختامي
   *Neutralizing Infinity Through Deficiency*، كما كُتب.
-- `SUPPLEMENTARY-EN.md` / `SUPPLEMENTARY-AR.md` — خريطة الأدلة،
+- [`SUPPLEMENTARY-EN.md`](SUPPLEMENTARY-EN.md) / [`SUPPLEMENTARY-AR.md`](SUPPLEMENTARY-AR.md) — خريطة الأدلة،
   قاعدة النهر، الأشكال.
-- `figures/` — منحنى الباب، منحنى τ، سلّم المسافة.
-- `verification/coverage.py` — شاهد التغطية ببذرة ثابتة؛
-  `verification/results.json` مخرجاته الدقيقة.
-  `verification/extraction_witness.py` — صف مقبض S = 1.
-- `LICENSE`، `CITATION.cff`، `MANIFEST.txt` — الترخيص،
+- [`figures/`](figures/) — منحنى الباب، منحنى τ، سلّم المسافة.
+- [`verification/coverage.py`](verification/coverage.py) — شاهد التغطية ببذرة ثابتة؛
+  [`verification/results.json`](verification/results.json) مخرجاته الدقيقة.
+  [`verification/extraction_witness.py`](verification/extraction_witness.py) — صف مقبض S = 1.
+- [`LICENSE`](LICENSE)، [`CITATION.cff`](CITATION.cff)، [`MANIFEST.txt`](MANIFEST.txt) — الترخيص،
   الاستشهاد، SHA-256 لكل ملف.
+
+- [`ALGORITHM.md`](ALGORITHM.md) — خوارزمية باب القصور: المدخل
+  والمخرج وإحداثيات الباب.
+- [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — ملحوظة
+  لقرّاء الذكاء الاصطناعي وبشرهم.
+- [`game/broken-screen.html`](game/broken-screen.html) — لعبة
+  الشاشة المكسورة.
+- [`README.md`](README.md) — الصفحة الأمامية، وبها المستودعات
+  المرتبطة. [`README-EN.md`](README-EN.md) — الصفحة الأمامية بالإنجليزية.
 
 ## إعادة الإنتاج
 
@@ -31,7 +40,7 @@
     python3 verification/extraction_witness.py
 
 المكتبة القياسية فقط، البذرة 20261230. الأمر الأول ينتج
-`verification/results.json` مطابقة بالبايت.
+[`verification/results.json`](verification/results.json) مطابقة بالبايت.
 
 ## كيفية الاستعمال
 

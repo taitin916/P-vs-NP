@@ -1,0 +1,168 @@
+{
+  "found": true,
+  "structure": "pigeonhole",
+  "num_components": 1,
+  "detected_components": [
+    {
+      "component_index": 0,
+      "family": "pigeonhole",
+      "num_vars": 90,
+      "num_clauses": 415
+    }
+  ],
+  "certificate": {
+    "type": "counting",
+    "lower_clauses": [
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414
+    ],
+    "upper_groups": [
+      {
+        "literals": [
+          1,
+          10,
+          19,
+          28,
+          37,
+          46,
+          55,
+          64,
+          73,
+          82
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          2,
+          11,
+          20,
+          29,
+          38,
+          47,
+          56,
+          65,
+          74,
+          83
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          3,
+          12,
+          21,
+          30,
+          39,
+          48,
+          57,
+          66,
+          75,
+          84
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          4,
+          13,
+          22,
+          31,
+          40,
+          49,
+          58,
+          67,
+          76,
+          85
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          5,
+          14,
+          23,
+          32,
+          41,
+          50,
+          59,
+          68,
+          77,
+          86
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          6,
+          15,
+          24,
+          33,
+          42,
+          51,
+          60,
+          69,
+          78,
+          87
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          7,
+          16,
+          25,
+          34,
+          43,
+          52,
+          61,
+          70,
+          79,
+          88
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          8,
+          17,
+          26,
+          35,
+          44,
+          53,
+          62,
+          71,
+          80,
+          89
+        ],
+        "weight": 1
+      },
+      {
+        "literals": [
+          9,
+          18,
+          27,
+          36,
+          45,
+          54,
+          63,
+          72,
+          81,
+          90
+        ],
+        "weight": 1
+      }
+    ],
+    "lower_total": 10,
+    "upper_total": 9
+  },
+  "seconds": 0.002151
+}

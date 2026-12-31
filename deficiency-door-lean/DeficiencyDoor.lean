@@ -890,7 +890,7 @@ theorem runDoor_accepted (G : Declaration) (ws : List Nat) (t : Nat) :
 
 /-! ## Growth gates: register, leaf, archive
 
-The canonical specification (`ALGORITHM-EN.md`) names three gates:
+The algorithm page (`../ALGORITHM.md`) names three gates:
 the algorithm is polynomial for all sizes exactly when register
 size, branching leaves, and archive cost are each uniformly
 polynomial in the input length `m`. The gates are formalised here

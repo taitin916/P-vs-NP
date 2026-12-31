@@ -41,6 +41,7 @@ map, and the seeded verification witness.
 - [`thesis-reservations/`](thesis-reservations/) — *Thesis
   Reservations: Repair Sessions*, nine repair sessions working the
   growth coordinate one gate at a time, each with runnable code.
+- [`intermediate-attacks/`](intermediate-attacks/) — *Intermediate Attacks: the scopes between equality and inequality, priced one gate at a time* — uniform growth under Cook, NP = coNP, SAT in BPP, the extended Frege bound, and AC⁰[p]-Frege sessions 1–2, each with runnable code.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — a note to
   AI readers and their humans.
 - [`game/broken-screen.html`](game/broken-screen.html) — the

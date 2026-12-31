@@ -1,0 +1,175 @@
+{
+  "calibration": {
+    "mismatches": 0,
+    "trials": 200,
+    "variables": 12
+  },
+  "e1_php_tree": {
+    "node_growth_factors": [
+      6.0588235294117645,
+      7.271844660194175,
+      8.666221628838452,
+      10.100292712987214
+    ],
+    "rows": [
+      {
+        "clauses": 22,
+        "holes": 3,
+        "k": 3,
+        "pigeons": 4,
+        "tamper_replacements_rejected": 5,
+        "tamper_replacements_tried": 5,
+        "tree_leaves": 9,
+        "tree_nodes": 17,
+        "variables": 12,
+        "verifier_replay_steps": 17
+      },
+      {
+        "clauses": 45,
+        "holes": 4,
+        "k": 4,
+        "pigeons": 5,
+        "tamper_replacements_rejected": 5,
+        "tamper_replacements_tried": 5,
+        "tree_leaves": 52,
+        "tree_nodes": 103,
+        "variables": 20,
+        "verifier_replay_steps": 103
+      },
+      {
+        "clauses": 81,
+        "holes": 5,
+        "k": 5,
+        "pigeons": 6,
+        "tamper_replacements_rejected": 5,
+        "tamper_replacements_tried": 5,
+        "tree_leaves": 375,
+        "tree_nodes": 749,
+        "variables": 30,
+        "verifier_replay_steps": 749
+      },
+      {
+        "clauses": 133,
+        "holes": 6,
+        "k": 6,
+        "pigeons": 7,
+        "tamper_replacements_rejected": 5,
+        "tamper_replacements_tried": 5,
+        "tree_leaves": 3246,
+        "tree_nodes": 6491,
+        "variables": 42,
+        "verifier_replay_steps": 6491
+      },
+      {
+        "clauses": 204,
+        "holes": 7,
+        "k": 7,
+        "pigeons": 8,
+        "tamper_replacements_rejected": 5,
+        "tamper_replacements_tried": 5,
+        "tree_leaves": 32781,
+        "tree_nodes": 65561,
+        "variables": 56,
+        "verifier_replay_steps": 65561
+      }
+    ]
+  },
+  "e2_counting_certificate": {
+    "rows": [
+      {
+        "coefficient_entries": 24,
+        "contradiction": "4 <= 3",
+        "inequalities": 7,
+        "k": 3
+      },
+      {
+        "coefficient_entries": 60,
+        "contradiction": "6 <= 5",
+        "inequalities": 11,
+        "k": 5
+      },
+      {
+        "coefficient_entries": 220,
+        "contradiction": "11 <= 10",
+        "inequalities": 21,
+        "k": 10
+      },
+      {
+        "coefficient_entries": 840,
+        "contradiction": "21 <= 20",
+        "inequalities": 41,
+        "k": 20
+      },
+      {
+        "coefficient_entries": 5100,
+        "contradiction": "51 <= 50",
+        "inequalities": 101,
+        "k": 50
+      }
+    ]
+  },
+  "e3_random_unsat": {
+    "rows": [
+      {
+        "clauses": 85,
+        "sat": 68,
+        "trials": 100,
+        "unsat": 32,
+        "unsat_certificate_nodes_max": 139,
+        "unsat_certificate_nodes_median": 47.0,
+        "variables": 20
+      },
+      {
+        "clauses": 102,
+        "sat": 63,
+        "trials": 100,
+        "unsat": 37,
+        "unsat_certificate_nodes_max": 219,
+        "unsat_certificate_nodes_median": 81,
+        "variables": 24
+      },
+      {
+        "clauses": 119,
+        "sat": 70,
+        "trials": 100,
+        "unsat": 30,
+        "unsat_certificate_nodes_max": 267,
+        "unsat_certificate_nodes_median": 95.0,
+        "variables": 28
+      }
+    ]
+  },
+  "e4_register_vs_greedy": {
+    "rows": [
+      {
+        "encoded_bits": 60,
+        "greedy_remainder": 365,
+        "greedy_trace_steps": 8,
+        "n": 8,
+        "register_entries": 256
+      },
+      {
+        "encoded_bits": 128,
+        "greedy_remainder": 29525,
+        "greedy_trace_steps": 12,
+        "n": 12,
+        "register_entries": 4096
+      },
+      {
+        "encoded_bits": 223,
+        "greedy_remainder": 2391485,
+        "greedy_trace_steps": 16,
+        "n": 16,
+        "register_entries": 65536
+      },
+      {
+        "encoded_bits": 342,
+        "greedy_remainder": 193710245,
+        "greedy_trace_steps": 20,
+        "n": 20,
+        "register_entries": 1048576
+      }
+    ]
+  },
+  "seed": 20261231
+}

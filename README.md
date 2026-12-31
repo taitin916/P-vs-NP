@@ -19,6 +19,7 @@ Here the door appears: one meeting point that rejects the intruder and allows th
 - [deficiency-door-lean/](deficiency-door-lean/) — the code page: the deficiency-door algorithm in Lean 4, proved in both directions, one file anyone can run (`lean --run DeficiencyDoor.lean`).
 - [question-before-the-door/](question-before-the-door/) — *The Question Before the Door*, the companion paper: what stays human when finding is cheap — thirteen principles, one evidence table, one recomputed witness.
 - [thesis-reservations/](thesis-reservations/) — *Thesis Reservations: Repair Sessions*, nine repair sessions working the growth coordinate one gate at a time, each with runnable code, in English and Arabic.
+- [intermediate-attacks/](intermediate-attacks/) — *Intermediate Attacks: the scopes between equality and inequality, priced one gate at a time* — uniform growth under Cook, NP = coNP, SAT in BPP, the extended Frege bound, and AC⁰[p]-Frege sessions 1–2, each with its paper, declaration, witness and reservations, in English and Arabic.
 - [A-NOTE-TO-AI-READERS.md](A-NOTE-TO-AI-READERS.md) — a note to AI readers and their humans.
 - [game/broken-screen.html](game/broken-screen.html) — لغز الشاشة المكسورة, the broken-screen game.
 - [figures/](figures/) — door curve, τ curve, distance ladder.

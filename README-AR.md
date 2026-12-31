@@ -41,6 +41,7 @@
 - [`thesis-reservations/`](thesis-reservations/) — *تحفظات
   الأطروحة: جلسات إصلاح*، تسع جلسات إصلاح بتشتغل إحداثي النمو
   بوابة بوابة، كل واحدة بكود قابل للتشغيل.
+- [`intermediate-attacks/`](intermediate-attacks/) — *هجمات الوسائط: النطاقات بين التساوي وعدم التساوي، مقاسة التمن بوابة بوابة* — النمو الموحد تحت كوك، وNP = coNP، وSAT في BPP، وحدّ فريجه الممتدة، وجلستا AC⁰[p]-Frege، كل واحدة بكود قابل للتشغيل.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — ملحوظة
   لقرّاء الذكاء الاصطناعي وبشرهم.
 - [`game/broken-screen.html`](game/broken-screen.html) — لعبة

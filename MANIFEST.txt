@@ -1263,6 +1263,7 @@ a0eaff46528ba146bb6a4182437f873eb51da0de4222f837fbcdec23638544a8  cnf-parity-cha
 09c9ae50afc974b6aa2cbfa961c472037a465fce66f685ef0f472639ec08d4c9  cnf-parity-chain/try-it/MANIFEST.txt
 9fa8fd0c1b244b1a03a91cf6f8a7ef4db35762f3d46ba48dc15eb9198b14895b  cnf-parity-chain/try-it/README-AR.md
 3fdfcb70ce2cb56c3574539991963148b1ce13f7e58216058c5d243163bdaf20  cnf-parity-chain/try-it/README-EN.md
+62d3857d16468fe9e982da0e0e5b8d590282c3f22e72099d37285b6370b9f76e  cnf-parity-chain/try-it/cnf-parity-try-it-20270101.zip
 ebb23e354a6523b3c42a30b09cda8bf99bd7f911f0829fb58af6f18e1a3aea6e  cnf-parity-chain/try-it/examples/aux_chain_4reg_n12.cert.json
 f83df6b50b4b9277f6fe644144c41638f5194cf6082d64c7c8e72c5bd270d00b  cnf-parity-chain/try-it/examples/aux_chain_4reg_n12.cnf
 55290b13c4f6a180754d933e9c2c17f6aba8b6da3d0ca63389ad65242277c151  cnf-parity-chain/try-it/examples/dubois20.cert.json

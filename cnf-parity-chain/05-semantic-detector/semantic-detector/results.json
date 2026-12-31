@@ -1,0 +1,5016 @@
+{
+  "total_instances": 211,
+  "total_found": 74,
+  "py_all_valid": true,
+  "lean_available": true,
+  "lean_all_valid": true,
+  "neg_all_rejected": true,
+  "false_positives_on_sat": 0,
+  "total_sec": 51.97,
+  "results": [
+    {
+      "name": "hole10.cnf",
+      "group": "real:satlib-hole",
+      "nvars": 110,
+      "nclauses": 561,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0028,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "hole6.cnf",
+      "group": "real:satlib-hole",
+      "nvars": 42,
+      "nclauses": 133,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0066,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "hole7.cnf",
+      "group": "real:satlib-hole",
+      "nvars": 56,
+      "nclauses": 204,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0009,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "pret150_25.cnf",
+      "group": "real:satlib-pret",
+      "nvars": 150,
+      "nclauses": 401,
+      "expected": "unsat",
+      "found": true,
+      "rows": 100,
+      "cert_clauses": 400,
+      "max_row_vars": 3,
+      "detect_sec": 0.0019,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0369,
+      "neg_all_rejected": true,
+      "py_msg": "valid (100 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [3, 2, 1] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "pret150_40.cnf",
+      "group": "real:satlib-pret",
+      "nvars": 150,
+      "nclauses": 401,
+      "expected": "unsat",
+      "found": true,
+      "rows": 100,
+      "cert_clauses": 400,
+      "max_row_vars": 3,
+      "detect_sec": 0.0019,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0351,
+      "neg_all_rejected": true,
+      "py_msg": "valid (100 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [3, 2, 1] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "pret150_60.cnf",
+      "group": "real:satlib-pret",
+      "nvars": 150,
+      "nclauses": 401,
+      "expected": "unsat",
+      "found": true,
+      "rows": 100,
+      "cert_clauses": 400,
+      "max_row_vars": 3,
+      "detect_sec": 0.0018,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0395,
+      "neg_all_rejected": true,
+      "py_msg": "valid (100 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [3, 2, 1] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "pret150_75.cnf",
+      "group": "real:satlib-pret",
+      "nvars": 150,
+      "nclauses": 401,
+      "expected": "unsat",
+      "found": true,
+      "rows": 100,
+      "cert_clauses": 400,
+      "max_row_vars": 3,
+      "detect_sec": 0.0021,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0433,
+      "neg_all_rejected": true,
+      "py_msg": "valid (100 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [3, 2, 1] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "pret60_25.cnf",
+      "group": "real:satlib-pret",
+      "nvars": 60,
+      "nclauses": 161,
+      "expected": "unsat",
+      "found": true,
+      "rows": 40,
+      "cert_clauses": 160,
+      "max_row_vars": 3,
+      "detect_sec": 0.0009,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.034,
+      "neg_all_rejected": true,
+      "py_msg": "valid (40 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 3, 2] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "pret60_40.cnf",
+      "group": "real:satlib-pret",
+      "nvars": 60,
+      "nclauses": 161,
+      "expected": "unsat",
+      "found": true,
+      "rows": 40,
+      "cert_clauses": 160,
+      "max_row_vars": 3,
+      "detect_sec": 0.0009,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0342,
+      "neg_all_rejected": true,
+      "py_msg": "valid (40 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 3, 2] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "pret60_60.cnf",
+      "group": "real:satlib-pret",
+      "nvars": 60,
+      "nclauses": 161,
+      "expected": "unsat",
+      "found": true,
+      "rows": 40,
+      "cert_clauses": 160,
+      "max_row_vars": 3,
+      "detect_sec": 0.0009,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0452,
+      "neg_all_rejected": true,
+      "py_msg": "valid (40 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 3, 2] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "pret60_75.cnf",
+      "group": "real:satlib-pret",
+      "nvars": 60,
+      "nclauses": 161,
+      "expected": "unsat",
+      "found": true,
+      "rows": 40,
+      "cert_clauses": 160,
+      "max_row_vars": 3,
+      "detect_sec": 0.0009,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0369,
+      "neg_all_rejected": true,
+      "py_msg": "valid (40 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 3, 2] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "dubois100.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 300,
+      "nclauses": 598,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0076,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "dubois20.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 60,
+      "nclauses": 160,
+      "expected": "unsat",
+      "found": true,
+      "rows": 40,
+      "cert_clauses": 160,
+      "max_row_vars": 3,
+      "detect_sec": 0.0008,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.038,
+      "neg_all_rejected": true,
+      "py_msg": "valid (40 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 39, 40] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois21.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 63,
+      "nclauses": 168,
+      "expected": "unsat",
+      "found": true,
+      "rows": 42,
+      "cert_clauses": 168,
+      "max_row_vars": 3,
+      "detect_sec": 0.001,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0344,
+      "neg_all_rejected": true,
+      "py_msg": "valid (42 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 41, 42] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois22.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 66,
+      "nclauses": 176,
+      "expected": "unsat",
+      "found": true,
+      "rows": 44,
+      "cert_clauses": 176,
+      "max_row_vars": 3,
+      "detect_sec": 0.0009,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.034,
+      "neg_all_rejected": true,
+      "py_msg": "valid (44 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 43, 44] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois23.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 69,
+      "nclauses": 184,
+      "expected": "unsat",
+      "found": true,
+      "rows": 46,
+      "cert_clauses": 184,
+      "max_row_vars": 3,
+      "detect_sec": 0.0012,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0342,
+      "neg_all_rejected": true,
+      "py_msg": "valid (46 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 45, 46] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois24.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 72,
+      "nclauses": 192,
+      "expected": "unsat",
+      "found": true,
+      "rows": 48,
+      "cert_clauses": 192,
+      "max_row_vars": 3,
+      "detect_sec": 0.001,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0353,
+      "neg_all_rejected": true,
+      "py_msg": "valid (48 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 47, 48] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois25.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 75,
+      "nclauses": 200,
+      "expected": "unsat",
+      "found": true,
+      "rows": 50,
+      "cert_clauses": 200,
+      "max_row_vars": 3,
+      "detect_sec": 0.0011,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0353,
+      "neg_all_rejected": true,
+      "py_msg": "valid (50 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 49, 50] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois26.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 78,
+      "nclauses": 208,
+      "expected": "unsat",
+      "found": true,
+      "rows": 52,
+      "cert_clauses": 208,
+      "max_row_vars": 3,
+      "detect_sec": 0.0011,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0358,
+      "neg_all_rejected": true,
+      "py_msg": "valid (52 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 51, 52] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois27.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 81,
+      "nclauses": 216,
+      "expected": "unsat",
+      "found": true,
+      "rows": 54,
+      "cert_clauses": 216,
+      "max_row_vars": 3,
+      "detect_sec": 0.0011,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.034,
+      "neg_all_rejected": true,
+      "py_msg": "valid (54 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 53, 54] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois28.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 84,
+      "nclauses": 224,
+      "expected": "unsat",
+      "found": true,
+      "rows": 56,
+      "cert_clauses": 224,
+      "max_row_vars": 3,
+      "detect_sec": 0.0011,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0372,
+      "neg_all_rejected": true,
+      "py_msg": "valid (56 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 55, 56] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois29.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 87,
+      "nclauses": 232,
+      "expected": "unsat",
+      "found": true,
+      "rows": 58,
+      "cert_clauses": 232,
+      "max_row_vars": 3,
+      "detect_sec": 0.0012,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0354,
+      "neg_all_rejected": true,
+      "py_msg": "valid (58 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 57, 58] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois30.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 90,
+      "nclauses": 240,
+      "expected": "unsat",
+      "found": true,
+      "rows": 60,
+      "cert_clauses": 240,
+      "max_row_vars": 3,
+      "detect_sec": 0.0012,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0372,
+      "neg_all_rejected": true,
+      "py_msg": "valid (60 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 59, 60] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "dubois50.cnf",
+      "group": "real:satlib-dubois",
+      "nvars": 150,
+      "nclauses": 400,
+      "expected": "unsat",
+      "found": true,
+      "rows": 100,
+      "cert_clauses": 400,
+      "max_row_vars": 3,
+      "detect_sec": 0.0041,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0346,
+      "neg_all_rejected": true,
+      "py_msg": "valid (100 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 99, 100] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "par16-1-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 317,
+      "nclauses": 1264,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0124,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-1.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1015,
+      "nclauses": 3310,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0533,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-2-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 349,
+      "nclauses": 1392,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0123,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-2.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1015,
+      "nclauses": 3374,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.046,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-3-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 334,
+      "nclauses": 1332,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0112,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-3.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1015,
+      "nclauses": 3344,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.046,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-4-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 324,
+      "nclauses": 1292,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0104,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-4.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1015,
+      "nclauses": 3324,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0463,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-5-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 341,
+      "nclauses": 1360,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0111,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par16-5.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1015,
+      "nclauses": 3358,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0482,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-1-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1315,
+      "nclauses": 5254,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0483,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-1.cnf",
+      "group": "real:satlib-par",
+      "nvars": 3176,
+      "nclauses": 10277,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1741,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-2-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1303,
+      "nclauses": 5206,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0546,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-2.cnf",
+      "group": "real:satlib-par",
+      "nvars": 3176,
+      "nclauses": 10253,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1725,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-3-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1325,
+      "nclauses": 5294,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0518,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-3.cnf",
+      "group": "real:satlib-par",
+      "nvars": 3176,
+      "nclauses": 10297,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1697,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-4-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1333,
+      "nclauses": 5326,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.077,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-4.cnf",
+      "group": "real:satlib-par",
+      "nvars": 3176,
+      "nclauses": 10313,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1813,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-5-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 1339,
+      "nclauses": 5350,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.048,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par32-5.cnf",
+      "group": "real:satlib-par",
+      "nvars": 3176,
+      "nclauses": 10325,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1626,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-1-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 64,
+      "nclauses": 254,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0019,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-1.cnf",
+      "group": "real:satlib-par",
+      "nvars": 350,
+      "nclauses": 1149,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0153,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-2-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 68,
+      "nclauses": 270,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.002,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-2.cnf",
+      "group": "real:satlib-par",
+      "nvars": 350,
+      "nclauses": 1157,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0153,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-3-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 75,
+      "nclauses": 298,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0023,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-3.cnf",
+      "group": "real:satlib-par",
+      "nvars": 350,
+      "nclauses": 1171,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0151,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-4-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 67,
+      "nclauses": 266,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0019,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-4.cnf",
+      "group": "real:satlib-par",
+      "nvars": 350,
+      "nclauses": 1155,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0151,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-5-c.cnf",
+      "group": "real:satlib-par",
+      "nvars": 75,
+      "nclauses": 298,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0023,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "par8-5.cnf",
+      "group": "real:satlib-par",
+      "nvars": 350,
+      "nclauses": 1171,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0152,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "aim-100-1_6-no-2.cnf",
+      "group": "real:satlib-aim",
+      "nvars": 100,
+      "nclauses": 160,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.062,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "aim-100-1_6-yes1-1.cnf",
+      "group": "real:satlib-aim",
+      "nvars": 100,
+      "nclauses": 160,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0517,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "aim-200-1_6-no-1.cnf",
+      "group": "real:satlib-aim",
+      "nvars": 200,
+      "nclauses": 320,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0992,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "aim-200-1_6-yes1-2.cnf",
+      "group": "real:satlib-aim",
+      "nvars": 200,
+      "nclauses": 320,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1015,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "uf50-0389.cnf",
+      "group": "real:satlib-random3sat",
+      "nvars": 50,
+      "nclauses": 218,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0027,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "uf50-0431.cnf",
+      "group": "real:satlib-random3sat",
+      "nvars": 50,
+      "nclauses": 218,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0022,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "uf50-0443.cnf",
+      "group": "real:satlib-random3sat",
+      "nvars": 50,
+      "nclauses": 218,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0024,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "uf50-0977.cnf",
+      "group": "real:satlib-random3sat",
+      "nvars": 50,
+      "nclauses": 218,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0009,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "uf100-0116.cnf",
+      "group": "real:satlib-random3sat",
+      "nvars": 100,
+      "nclauses": 430,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0037,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "uf100-0367.cnf",
+      "group": "real:satlib-random3sat",
+      "nvars": 100,
+      "nclauses": 430,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0062,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "uf100-0617.cnf",
+      "group": "real:satlib-random3sat",
+      "nvars": 100,
+      "nclauses": 430,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0015,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "uf100-0916.cnf",
+      "group": "real:satlib-random3sat",
+      "nvars": 100,
+      "nclauses": 430,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0049,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "battleship-14-26-sat.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 364,
+      "nclauses": 2562,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0113,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "arles_thres20_p10_r7532.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 2320,
+      "nclauses": 8620,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.3129,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "intervals327.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 2604,
+      "nclauses": 64331,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.3697,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "puzzle30_sat.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 23029,
+      "nclauses": 86273,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 1.8928,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "gto_p60c238-sc2018.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 1043,
+      "nclauses": 3649,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.083,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "myciel6-cn.used-as.sat04-319.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 2550,
+      "nclauses": 9915,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1079,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "SGI_30_80_26_70_4-log.shuffled-as.sat03-208.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 130,
+      "nclauses": 53458,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 2.0584,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "size_5_5_5_i198_r12.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 3220,
+      "nclauses": 12439,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1844,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "pmg-12-UNSAT.sat05-3940.reshuffled-07.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 190,
+      "nclauses": 632,
+      "expected": "unsat",
+      "found": true,
+      "rows": 127,
+      "cert_clauses": 506,
+      "max_row_vars": 3,
+      "detect_sec": 0.0047,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0443,
+      "neg_all_rejected": true,
+      "py_msg": "valid (127 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [31, 185] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "jkkk-one-one-10-34-sat.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 11607,
+      "nclauses": 73804,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 11.6914,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "lec_mult_DvK_11x10.sanitized.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 4538,
+      "nclauses": 13573,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1404,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "mdp-36-11-sat.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 1302,
+      "nclauses": 7382,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0446,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "div-mitern171.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 3221,
+      "nclauses": 13721,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.3422,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "2013113162201nw.shuffled-as.sat03-1668.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 5029,
+      "nclauses": 19934,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.2633,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "ramsey_3_6_18.normalised.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 153,
+      "nclauses": 19380,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1343,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "jgiraldezlevy.2200.9086.08.40.41.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 2200,
+      "nclauses": 9086,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.124,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "mp1-ps_5000_21250_3_0_0.8_0_1.50_6.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 5000,
+      "nclauses": 21250,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 1.1735,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "simon-r24-1.sanitized.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 3968,
+      "nclauses": 13248,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.182,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "gensys-icl002.shuffled-as.sat05-2714.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 1444,
+      "nclauses": 7479,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 2.5397,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rubikcube701-sc2017.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 3066,
+      "nclauses": 62609,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 2.2459,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "Schur_161_5_d38.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 757,
+      "nclauses": 27689,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1649,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "instance_n6_i6_pp_ci_ce.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 7278,
+      "nclauses": 63935,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 3.8741,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "case11.normalised.cnf",
+      "group": "real:gbd-main-sample",
+      "nvars": 760,
+      "nclauses": 43648,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1828,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "urquhart3_25bis.shuffled.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 99,
+      "nclauses": 264,
+      "expected": "unsat",
+      "found": true,
+      "rows": 66,
+      "cert_clauses": 264,
+      "max_row_vars": 3,
+      "detect_sec": 0.0015,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0354,
+      "neg_all_rejected": true,
+      "py_msg": "valid (66 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [74, 14, 1] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "tseitin_grid_n14_m14.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 364,
+      "nclauses": 1352,
+      "expected": "unsat",
+      "found": true,
+      "rows": 196,
+      "cert_clauses": 1352,
+      "max_row_vars": 4,
+      "detect_sec": 0.007,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0379,
+      "neg_all_rejected": true,
+      "py_msg": "valid (196 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [326, 352] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_n196_d3.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 294,
+      "nclauses": 784,
+      "expected": "unsat",
+      "found": true,
+      "rows": 196,
+      "cert_clauses": 784,
+      "max_row_vars": 3,
+      "detect_sec": 0.0043,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0356,
+      "neg_all_rejected": true,
+      "py_msg": "valid (196 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_grid_n16_m16.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 480,
+      "nclauses": 1800,
+      "expected": "unsat",
+      "found": true,
+      "rows": 256,
+      "cert_clauses": 1800,
+      "max_row_vars": 4,
+      "detect_sec": 0.0156,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0434,
+      "neg_all_rejected": true,
+      "py_msg": "valid (256 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [465, 480] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 465 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "tseitin_n192_d3.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 288,
+      "nclauses": 768,
+      "expected": "unsat",
+      "found": true,
+      "rows": 192,
+      "cert_clauses": 768,
+      "max_row_vars": 3,
+      "detect_sec": 0.0061,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0372,
+      "neg_all_rejected": true,
+      "py_msg": "valid (192 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "tseitin_n200_d3.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 300,
+      "nclauses": 800,
+      "expected": "unsat",
+      "found": true,
+      "rows": 200,
+      "cert_clauses": 800,
+      "max_row_vars": 3,
+      "detect_sec": 0.0042,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0352,
+      "neg_all_rejected": true,
+      "py_msg": "valid (200 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "mod2c-rand3bip-sat-240-2.shuffled-as.sat05-2519.cnf",
+      "group": "real:gbd-random-graph-xorsat",
+      "nvars": 338,
+      "nclauses": 2376,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.063,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "Urquhart-s3-b3.shuffled-as.sat03-1556.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 45,
+      "nclauses": 376,
+      "expected": "unsat",
+      "found": true,
+      "rows": 18,
+      "cert_clauses": 376,
+      "max_row_vars": 7,
+      "detect_sec": 0.0025,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.04,
+      "neg_all_rejected": true,
+      "py_msg": "valid (18 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 6, 30] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "php15-mixed-15percent-blocked.cnf",
+      "group": "real:gbd-pigeon-hole",
+      "nvars": 354,
+      "nclauses": 2938,
+      "expected": "unknown",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0165,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "or_randxor_k3_n600_m600.cnf",
+      "group": "real:gbd-or_randxor",
+      "nvars": 1200,
+      "nclauses": 8093,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0672,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "mchess16-mixed-35percent-blocked.cnf",
+      "group": "real:gbd-mutilated-chessboard",
+      "nvars": 16278,
+      "nclauses": 988,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1258,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_d3_n10000.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 15000,
+      "nclauses": 40000,
+      "expected": "unsat",
+      "found": true,
+      "rows": 10000,
+      "cert_clauses": 40000,
+      "max_row_vars": 3,
+      "detect_sec": 0.2806,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.1662,
+      "neg_all_rejected": true,
+      "py_msg": "valid (10000 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_grid_n100_m100.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 19800,
+      "nclauses": 78408,
+      "expected": "unsat",
+      "found": true,
+      "rows": 10000,
+      "cert_clauses": 78408,
+      "max_row_vars": 4,
+      "detect_sec": 0.5123,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.3511,
+      "neg_all_rejected": true,
+      "py_msg": "valid (10000 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "tseitin_d3_n200.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 300,
+      "nclauses": 800,
+      "expected": "unsat",
+      "found": true,
+      "rows": 200,
+      "cert_clauses": 800,
+      "max_row_vars": 3,
+      "detect_sec": 0.0042,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0376,
+      "neg_all_rejected": true,
+      "py_msg": "valid (200 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "mchess18-mixed-45percent-blocked.cnf",
+      "group": "real:gbd-mutilated-chessboard",
+      "nvars": 26095,
+      "nclauses": 1281,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1696,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "php-010-009.shuffled-as.sat05-1185.cnf",
+      "group": "real:gbd-pigeon-hole",
+      "nvars": 90,
+      "nclauses": 415,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.002,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitingrid7x160_shuffled-sc2016.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 2240,
+      "nclauses": 8960,
+      "expected": "unsat",
+      "found": true,
+      "rows": 1120,
+      "cert_clauses": 8960,
+      "max_row_vars": 4,
+      "detect_sec": 0.0525,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0695,
+      "neg_all_rejected": true,
+      "py_msg": "valid (1120 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [974, 330, 2189, 800] (total 4)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "or_randxor_k3_n520_m520.cnf",
+      "group": "real:gbd-or_randxor",
+      "nvars": 1040,
+      "nclauses": 6991,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0612,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "php18-mixed-35percent-blocked.cnf",
+      "group": "real:gbd-pigeon-hole",
+      "nvars": 526,
+      "nclauses": 10710,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0553,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "mchess18-mixed-25percent-blocked.cnf",
+      "group": "real:gbd-mutilated-chessboard",
+      "nvars": 26095,
+      "nclauses": 1223,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.1612,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "mod2c-rand3bip-sat-250-2.shuffled-as.sat05-2534.cnf",
+      "group": "real:gbd-random-graph-xorsat",
+      "nvars": 354,
+      "nclauses": 2596,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0658,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "or_randxor_k3_n640_m640.cnf",
+      "group": "real:gbd-or_randxor",
+      "nvars": 1280,
+      "nclauses": 8636,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0704,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "or_randxor_k3_n560_m560.cnf",
+      "group": "real:gbd-or_randxor",
+      "nvars": 1120,
+      "nclauses": 7559,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.06,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_d3_n160.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 240,
+      "nclauses": 640,
+      "expected": "unsat",
+      "found": true,
+      "rows": 160,
+      "cert_clauses": 640,
+      "max_row_vars": 3,
+      "detect_sec": 0.003,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.037,
+      "neg_all_rejected": true,
+      "py_msg": "valid (160 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "or_randxor_k3_n540_m540.cnf",
+      "group": "real:gbd-or_randxor",
+      "nvars": 1080,
+      "nclauses": 7287,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0615,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "Urquhart-s5-b4.shuffled.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 114,
+      "nclauses": 888,
+      "expected": "unsat",
+      "found": true,
+      "rows": 50,
+      "cert_clauses": 888,
+      "max_row_vars": 7,
+      "detect_sec": 0.0055,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0459,
+      "neg_all_rejected": true,
+      "py_msg": "valid (50 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [98, 49, 103] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 49 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "marg5x5.shuffled-as.sat03-1455.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 105,
+      "nclauses": 512,
+      "expected": "unsat",
+      "found": true,
+      "rows": 50,
+      "cert_clauses": 512,
+      "max_row_vars": 5,
+      "detect_sec": 0.0029,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0353,
+      "neg_all_rejected": true,
+      "py_msg": "valid (50 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [36, 76, 11] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "or_randxor_k3_n510_m510.sanitized.cnf",
+      "group": "real:gbd-or_randxor",
+      "nvars": 1020,
+      "nclauses": 6888,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0675,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "urqh1c5x5.shuffled-as.sat03-1468.cnf.mis-103.debugged.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 13313,
+      "nclauses": 26968,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 3.0476,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "two-trees-511v.sanitized.cnf",
+      "group": "real:gbd-binary-tree-parity",
+      "nvars": 511,
+      "nclauses": 2039,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0153,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_d3_n158.sanitized.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 237,
+      "nclauses": 632,
+      "expected": "unsat",
+      "found": true,
+      "rows": 158,
+      "cert_clauses": 632,
+      "max_row_vars": 3,
+      "detect_sec": 0.0028,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0366,
+      "neg_all_rejected": true,
+      "py_msg": "valid (158 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "tseitingrid6x200_shuffled.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 2400,
+      "nclauses": 9600,
+      "expected": "unsat",
+      "found": true,
+      "rows": 1200,
+      "cert_clauses": 9600,
+      "max_row_vars": 4,
+      "detect_sec": 0.0618,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0746,
+      "neg_all_rejected": true,
+      "py_msg": "valid (1200 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [2165, 1408, 86, 2377] (total 4)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_grid_n11_m20.sanitized.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 409,
+      "nclauses": 1520,
+      "expected": "unsat",
+      "found": true,
+      "rows": 220,
+      "cert_clauses": 1520,
+      "max_row_vars": 4,
+      "detect_sec": 0.0074,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0396,
+      "neg_all_rejected": true,
+      "py_msg": "valid (220 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 1 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "tseitin_d3_n174.sanitized.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 261,
+      "nclauses": 696,
+      "expected": "unsat",
+      "found": true,
+      "rows": 174,
+      "cert_clauses": 696,
+      "max_row_vars": 3,
+      "detect_sec": 0.0033,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0351,
+      "neg_all_rejected": true,
+      "py_msg": "valid (174 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "two-trees-1023v.sanitized.cnf",
+      "group": "real:gbd-binary-tree-parity",
+      "nvars": 1023,
+      "nclauses": 4088,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0344,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "FmlaImplyChain_3_7_8.sanitized.cnf",
+      "group": "real:gbd-equivalence-chain-principle",
+      "nvars": 18718,
+      "nclauses": 111923,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 1.0655,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "urq45.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 74,
+      "nclauses": 694,
+      "expected": "unsat",
+      "found": true,
+      "rows": 32,
+      "cert_clauses": 694,
+      "max_row_vars": 7,
+      "detect_sec": 0.0042,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0407,
+      "neg_all_rejected": true,
+      "py_msg": "valid (32 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [22, 8] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_d3_n162.sanitized.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 243,
+      "nclauses": 648,
+      "expected": "unsat",
+      "found": true,
+      "rows": 162,
+      "cert_clauses": 648,
+      "max_row_vars": 3,
+      "detect_sec": 0.004,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0417,
+      "neg_all_rejected": true,
+      "py_msg": "valid (162 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "FmlaImplyChain_3_7_7.sanitized.cnf",
+      "group": "real:gbd-equivalence-chain-principle",
+      "nvars": 16093,
+      "nclauses": 95942,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.8425,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_n188_d3.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 282,
+      "nclauses": 752,
+      "expected": "unknown",
+      "found": true,
+      "rows": 188,
+      "cert_clauses": 752,
+      "max_row_vars": 3,
+      "detect_sec": 0.0038,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0368,
+      "neg_all_rejected": true,
+      "py_msg": "valid (188 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_grid_n12_m12.cnf",
+      "group": "real:gbd-tseitin-formulas",
+      "nvars": 264,
+      "nclauses": 968,
+      "expected": "unsat",
+      "found": true,
+      "rows": 144,
+      "cert_clauses": 968,
+      "max_row_vars": 4,
+      "detect_sec": 0.0049,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0362,
+      "neg_all_rejected": true,
+      "py_msg": "valid (144 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 2] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "mod2c-rand3bip-sat-250-3.shuffled-as.sat05-2535.cnf",
+      "group": "real:gbd-random-graph-xorsat",
+      "nvars": 352,
+      "nclauses": 2492,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0633,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_3reg_n10",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 15,
+      "nclauses": 40,
+      "expected": "unsat",
+      "found": true,
+      "rows": 10,
+      "cert_clauses": 40,
+      "max_row_vars": 3,
+      "detect_sec": 0.0003,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0374,
+      "neg_all_rejected": true,
+      "py_msg": "valid (10 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [7, 6, 3] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_3reg_n10_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 15,
+      "nclauses": 40,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0007,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_3reg_n20",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 30,
+      "nclauses": 80,
+      "expected": "unsat",
+      "found": true,
+      "rows": 20,
+      "cert_clauses": 80,
+      "max_row_vars": 3,
+      "detect_sec": 0.0007,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0334,
+      "neg_all_rejected": true,
+      "py_msg": "valid (20 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [22, 21, 14] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_3reg_n20_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 30,
+      "nclauses": 80,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0015,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_3reg_n40",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 60,
+      "nclauses": 160,
+      "expected": "unsat",
+      "found": true,
+      "rows": 40,
+      "cert_clauses": 160,
+      "max_row_vars": 3,
+      "detect_sec": 0.0009,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0342,
+      "neg_all_rejected": true,
+      "py_msg": "valid (40 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [59, 54, 39] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_3reg_n40_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 60,
+      "nclauses": 160,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0022,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_3reg_n80",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 120,
+      "nclauses": 320,
+      "expected": "unsat",
+      "found": true,
+      "rows": 80,
+      "cert_clauses": 320,
+      "max_row_vars": 3,
+      "detect_sec": 0.0016,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0336,
+      "neg_all_rejected": true,
+      "py_msg": "valid (80 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [97, 54, 84] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 54 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "tseitin_3reg_n80_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 120,
+      "nclauses": 320,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0044,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_3reg_n150",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 225,
+      "nclauses": 600,
+      "expected": "unsat",
+      "found": true,
+      "rows": 150,
+      "cert_clauses": 600,
+      "max_row_vars": 3,
+      "detect_sec": 0.0032,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0362,
+      "neg_all_rejected": true,
+      "py_msg": "valid (150 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [23, 123, 217] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 23 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "tseitin_3reg_n150_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 225,
+      "nclauses": 600,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0076,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_4reg_n12",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 24,
+      "nclauses": 96,
+      "expected": "unsat",
+      "found": true,
+      "rows": 12,
+      "cert_clauses": 96,
+      "max_row_vars": 4,
+      "detect_sec": 0.0006,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0337,
+      "neg_all_rejected": true,
+      "py_msg": "valid (12 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [2, 16, 13, 23] (total 4)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_4reg_n12_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 24,
+      "nclauses": 96,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0006,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_4reg_n30",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 60,
+      "nclauses": 240,
+      "expected": "unsat",
+      "found": true,
+      "rows": 30,
+      "cert_clauses": 240,
+      "max_row_vars": 4,
+      "detect_sec": 0.0012,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0332,
+      "neg_all_rejected": true,
+      "py_msg": "valid (30 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [14, 52, 9, 49] (total 4)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 9 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: row uses 29 variables, exceeding bound K=22",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: distinct variables in row clauses/vars exceed bound K=22"
+        }
+      }
+    },
+    {
+      "name": "tseitin_4reg_n30_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 60,
+      "nclauses": 240,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0017,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_4reg_n60",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 120,
+      "nclauses": 480,
+      "expected": "unsat",
+      "found": true,
+      "rows": 60,
+      "cert_clauses": 480,
+      "max_row_vars": 4,
+      "detect_sec": 0.0026,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0357,
+      "neg_all_rejected": true,
+      "py_msg": "valid (60 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [74, 36, 68, 6] (total 4)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 6 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: row uses 30 variables, exceeding bound K=22",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: distinct variables in row clauses/vars exceed bound K=22"
+        }
+      }
+    },
+    {
+      "name": "tseitin_4reg_n60_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 120,
+      "nclauses": 480,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0022,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_grid_3x4",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 17,
+      "nclauses": 48,
+      "expected": "unsat",
+      "found": true,
+      "rows": 12,
+      "cert_clauses": 48,
+      "max_row_vars": 4,
+      "detect_sec": 0.0004,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0337,
+      "neg_all_rejected": true,
+      "py_msg": "valid (12 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [10, 2] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_grid_3x4_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 17,
+      "nclauses": 48,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0008,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_grid_5x5",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 40,
+      "nclauses": 128,
+      "expected": "unsat",
+      "found": true,
+      "rows": 25,
+      "cert_clauses": 128,
+      "max_row_vars": 4,
+      "detect_sec": 0.0009,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0339,
+      "neg_all_rejected": true,
+      "py_msg": "valid (25 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [22, 2] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_grid_5x5_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 40,
+      "nclauses": 128,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0016,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "tseitin_grid_8x8",
+      "group": "gen:obfuscated-tseitin",
+      "nvars": 112,
+      "nclauses": 392,
+      "expected": "unsat",
+      "found": true,
+      "rows": 64,
+      "cert_clauses": 392,
+      "max_row_vars": 4,
+      "detect_sec": 0.003,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0351,
+      "neg_all_rejected": true,
+      "py_msg": "valid (64 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [98, 59] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "tseitin_grid_8x8_sat",
+      "group": "gen:obfuscated-tseitin-sat",
+      "nvars": 112,
+      "nclauses": 392,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0038,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "chain_4reg_n12",
+      "group": "gen:xor-chains",
+      "nvars": 36,
+      "nclauses": 96,
+      "expected": "unsat",
+      "found": true,
+      "rows": 24,
+      "cert_clauses": 96,
+      "max_row_vars": 3,
+      "detect_sec": 0.0005,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0345,
+      "neg_all_rejected": true,
+      "py_msg": "valid (24 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [16, 35, 1] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "chain_4reg_n12_sat",
+      "group": "gen:xor-chains-sat",
+      "nvars": 36,
+      "nclauses": 96,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0013,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "chain_4reg_n30",
+      "group": "gen:xor-chains",
+      "nvars": 90,
+      "nclauses": 240,
+      "expected": "unsat",
+      "found": true,
+      "rows": 60,
+      "cert_clauses": 240,
+      "max_row_vars": 3,
+      "detect_sec": 0.0012,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0344,
+      "neg_all_rejected": true,
+      "py_msg": "valid (60 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [22, 10, 24] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 10 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "chain_4reg_n30_sat",
+      "group": "gen:xor-chains-sat",
+      "nvars": 90,
+      "nclauses": 240,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0036,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "chain_5reg_n16",
+      "group": "gen:xor-chains",
+      "nvars": 72,
+      "nclauses": 192,
+      "expected": "unsat",
+      "found": true,
+      "rows": 48,
+      "cert_clauses": 192,
+      "max_row_vars": 3,
+      "detect_sec": 0.001,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0439,
+      "neg_all_rejected": true,
+      "py_msg": "valid (48 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [11, 7, 45] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "chain_5reg_n16_sat",
+      "group": "gen:xor-chains-sat",
+      "nvars": 72,
+      "nclauses": 192,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0025,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "chain_5reg_n30",
+      "group": "gen:xor-chains",
+      "nvars": 135,
+      "nclauses": 360,
+      "expected": "unsat",
+      "found": true,
+      "rows": 90,
+      "cert_clauses": 360,
+      "max_row_vars": 3,
+      "detect_sec": 0.002,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0367,
+      "neg_all_rejected": true,
+      "py_msg": "valid (90 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [75, 14, 77] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "chain_5reg_n30_sat",
+      "group": "gen:xor-chains-sat",
+      "nvars": 135,
+      "nclauses": 360,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.005,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "chain_6reg_n16",
+      "group": "gen:xor-chains",
+      "nvars": 96,
+      "nclauses": 256,
+      "expected": "unsat",
+      "found": true,
+      "rows": 64,
+      "cert_clauses": 256,
+      "max_row_vars": 3,
+      "detect_sec": 0.0013,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0345,
+      "neg_all_rejected": true,
+      "py_msg": "valid (64 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [65, 52, 26] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "chain_6reg_n16_sat",
+      "group": "gen:xor-chains-sat",
+      "nvars": 96,
+      "nclauses": 256,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.004,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "chain_6reg_n30",
+      "group": "gen:xor-chains",
+      "nvars": 180,
+      "nclauses": 480,
+      "expected": "unsat",
+      "found": true,
+      "rows": 120,
+      "cert_clauses": 480,
+      "max_row_vars": 3,
+      "detect_sec": 0.0024,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0371,
+      "neg_all_rejected": true,
+      "py_msg": "valid (120 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [170, 176, 57] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "chain_6reg_n30_sat",
+      "group": "gen:xor-chains-sat",
+      "nvars": 180,
+      "nclauses": 480,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0064,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "chain_8reg_n14",
+      "group": "gen:xor-chains",
+      "nvars": 126,
+      "nclauses": 336,
+      "expected": "unsat",
+      "found": true,
+      "rows": 84,
+      "cert_clauses": 336,
+      "max_row_vars": 3,
+      "detect_sec": 0.0017,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0348,
+      "neg_all_rejected": true,
+      "py_msg": "valid (84 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [105, 53, 1] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "chain_8reg_n14_sat",
+      "group": "gen:xor-chains-sat",
+      "nvars": 126,
+      "nclauses": 336,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0043,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "chain_8reg_n24",
+      "group": "gen:xor-chains",
+      "nvars": 216,
+      "nclauses": 576,
+      "expected": "unsat",
+      "found": true,
+      "rows": 144,
+      "cert_clauses": 576,
+      "max_row_vars": 3,
+      "detect_sec": 0.0031,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0347,
+      "neg_all_rejected": true,
+      "py_msg": "valid (144 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [166, 63, 159] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 63 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "chain_8reg_n24_sat",
+      "group": "gen:xor-chains-sat",
+      "nvars": 216,
+      "nclauses": 576,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0073,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "res_weaken_3reg_n20",
+      "group": "gen:resolvent_weaken",
+      "nvars": 30,
+      "nclauses": 85,
+      "expected": "unsat",
+      "found": true,
+      "rows": 20,
+      "cert_clauses": 85,
+      "max_row_vars": 4,
+      "detect_sec": 0.0006,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0348,
+      "neg_all_rejected": true,
+      "py_msg": "valid (20 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [2, 5, 23] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 2 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "res_weaken_3reg_n60",
+      "group": "gen:resolvent_weaken",
+      "nvars": 90,
+      "nclauses": 255,
+      "expected": "unsat",
+      "found": true,
+      "rows": 60,
+      "cert_clauses": 255,
+      "max_row_vars": 4,
+      "detect_sec": 0.0025,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.035,
+      "neg_all_rejected": true,
+      "py_msg": "valid (60 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [40, 3, 8] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "res_weaken_4reg_n20",
+      "group": "gen:resolvent_weaken",
+      "nvars": 40,
+      "nclauses": 165,
+      "expected": "unsat",
+      "found": true,
+      "rows": 20,
+      "cert_clauses": 165,
+      "max_row_vars": 5,
+      "detect_sec": 0.0013,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.036,
+      "neg_all_rejected": true,
+      "py_msg": "valid (20 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [13, 11, 18, 17] (total 4)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 11 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: row uses 28 variables, exceeding bound K=22",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: distinct variables in row clauses/vars exceed bound K=22"
+        }
+      }
+    },
+    {
+      "name": "res_subsume_3reg_n20",
+      "group": "gen:resolvent_subsume",
+      "nvars": 30,
+      "nclauses": 80,
+      "expected": "unsat",
+      "found": true,
+      "rows": 20,
+      "cert_clauses": 80,
+      "max_row_vars": 3,
+      "detect_sec": 0.0006,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0341,
+      "neg_all_rejected": true,
+      "py_msg": "valid (20 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [17, 11, 26] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 11 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "res_subsume_3reg_n60",
+      "group": "gen:resolvent_subsume",
+      "nvars": 90,
+      "nclauses": 240,
+      "expected": "unsat",
+      "found": true,
+      "rows": 60,
+      "cert_clauses": 240,
+      "max_row_vars": 3,
+      "detect_sec": 0.0016,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.038,
+      "neg_all_rejected": true,
+      "py_msg": "valid (60 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [48, 88, 16] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "res_subsume_4reg_n20",
+      "group": "gen:resolvent_subsume",
+      "nvars": 40,
+      "nclauses": 160,
+      "expected": "unsat",
+      "found": true,
+      "rows": 20,
+      "cert_clauses": 155,
+      "max_row_vars": 4,
+      "detect_sec": 0.0012,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0351,
+      "neg_all_rejected": true,
+      "py_msg": "valid (20 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [28, 34, 23, 15] (total 4)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: row uses 25 variables, exceeding bound K=22",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: distinct variables in row clauses/vars exceed bound K=22"
+        }
+      }
+    },
+    {
+      "name": "res_auxsplit_3reg_n20",
+      "group": "gen:resolvent_auxsplit",
+      "nvars": 35,
+      "nclauses": 85,
+      "expected": "unsat",
+      "found": true,
+      "rows": 16,
+      "cert_clauses": 85,
+      "max_row_vars": 7,
+      "detect_sec": 0.0014,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0334,
+      "neg_all_rejected": true,
+      "py_msg": "valid (16 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [1, 22, 18] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "res_auxsplit_3reg_n60",
+      "group": "gen:resolvent_auxsplit",
+      "nvars": 105,
+      "nclauses": 255,
+      "expected": "unsat",
+      "found": true,
+      "rows": 50,
+      "cert_clauses": 263,
+      "max_row_vars": 7,
+      "detect_sec": 0.0058,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0355,
+      "neg_all_rejected": true,
+      "py_msg": "valid (50 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [48, 4, 35] (total 3)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 4 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "res_auxsplit_4reg_n20",
+      "group": "gen:resolvent_auxsplit",
+      "nvars": 45,
+      "nclauses": 165,
+      "expected": "unsat",
+      "found": true,
+      "rows": 20,
+      "cert_clauses": 165,
+      "max_row_vars": 5,
+      "detect_sec": 0.0013,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0347,
+      "neg_all_rejected": true,
+      "py_msg": "valid (20 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [15, 6, 14, 27] (total 4)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 6 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: invalid clause index 162",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: clause index out of bounds (formula has 160 clauses)"
+        }
+      }
+    },
+    {
+      "name": "equiv_alias_3reg_n20",
+      "group": "gen:equiv_alias",
+      "nvars": 35,
+      "nclauses": 90,
+      "expected": "unsat",
+      "found": true,
+      "rows": 21,
+      "cert_clauses": 94,
+      "max_row_vars": 5,
+      "detect_sec": 0.001,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0338,
+      "neg_all_rejected": true,
+      "py_msg": "valid (21 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [29, 12] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "equiv_alias_3reg_n50",
+      "group": "gen:equiv_alias",
+      "nvars": 87,
+      "nclauses": 224,
+      "expected": "unsat",
+      "found": true,
+      "rows": 55,
+      "cert_clauses": 240,
+      "max_row_vars": 5,
+      "detect_sec": 0.0022,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0348,
+      "neg_all_rejected": true,
+      "py_msg": "valid (55 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [67, 19] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: variable 19 appears an odd number of times across rows"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        }
+      }
+    },
+    {
+      "name": "equiv_alias_4reg_n20",
+      "group": "gen:equiv_alias",
+      "nvars": 45,
+      "nclauses": 170,
+      "expected": "unsat",
+      "found": true,
+      "rows": 24,
+      "cert_clauses": 178,
+      "max_row_vars": 5,
+      "detect_sec": 0.0017,
+      "py_valid": true,
+      "lean_valid": true,
+      "lean_sec": 0.0355,
+      "neg_all_rejected": true,
+      "py_msg": "valid (24 rows)",
+      "lean_msg": "ACCEPT",
+      "neg_checks": {
+        "drop_row": {
+          "py_rejected": true,
+          "py_msg": "variables with odd row count: [26, 2] (total 2)",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: F2 sum of row parities is 0 (expected 1)"
+        },
+        "flip_parity": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 0"
+        },
+        "sat_variant": {
+          "py_rejected": true,
+          "py_msg": "row 0: counterexample assignment satisfies clauses but violates XOR",
+          "lean_rejected": true,
+          "lean_msg": "REJECT: row 0: listed clauses do not logically imply XOR(vars) = 1"
+        }
+      }
+    },
+    {
+      "name": "rand3sat_sat_01",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0026,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_02",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0025,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_03",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.002,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_01",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0009,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_02",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0032,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_03",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0025,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_04",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0008,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_05",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0023,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_06",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0051,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_07",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0026,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_04",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0034,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_08",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0009,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_09",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.002,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_10",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0011,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_05",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0009,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_06",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0033,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_07",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0076,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_11",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0044,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_12",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0011,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_13",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0037,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_08",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0025,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_09",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0055,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_10",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0011,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_14",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0039,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_sat_15",
+      "group": "gen:random-3sat-sat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "sat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0023,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_11",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0045,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_12",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0046,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_13",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0062,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_14",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0019,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    },
+    {
+      "name": "rand3sat_unsat_15",
+      "group": "gen:random-3sat-unsat",
+      "nvars": 50,
+      "nclauses": 215,
+      "expected": "unsat",
+      "found": false,
+      "rows": 0,
+      "cert_clauses": 0,
+      "max_row_vars": 0,
+      "detect_sec": 0.0008,
+      "py_valid": null,
+      "lean_valid": null,
+      "lean_sec": null,
+      "neg_all_rejected": null
+    }
+  ]
+}

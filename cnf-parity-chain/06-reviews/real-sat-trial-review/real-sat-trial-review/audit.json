@@ -1,0 +1,45 @@
+{
+ "problems": [],
+ "notes": {
+  "header clause count != parsed (('satlib-pret', 'pret150_25.cnf'))": 1,
+  "header clause count != parsed (('satlib-pret', 'pret150_40.cnf'))": 1,
+  "header clause count != parsed (('satlib-pret', 'pret150_60.cnf'))": 1,
+  "header clause count != parsed (('satlib-pret', 'pret150_75.cnf'))": 1,
+  "header clause count != parsed (('satlib-pret', 'pret60_25.cnf'))": 1,
+  "header clause count != parsed (('satlib-pret', 'pret60_40.cnf'))": 1,
+  "header clause count != parsed (('satlib-pret', 'pret60_60.cnf'))": 1,
+  "header clause count != parsed (('satlib-pret', 'pret60_75.cnf'))": 1,
+  "header clause count != parsed (('satlib-dubois', 'dubois100.cnf'))": 1,
+  "theirs status timeout ('gbd-fpga-routing', 'alu2_gr_rcs_w7.shuffled.cnf')": 1,
+  "theirs status timeout ('gbd-fpga-routing', 'vda_gr_rcs_w9.shuffled.cnf')": 1,
+  "theirs status timeout ('gbd-fpga-routing', 'vda_gr_rcs_w8.shuffled.cnf')": 1
+ },
+ "mine_cert_checks": {
+  "type:counting": 17,
+  "counting_contradictory": 17,
+  "counting_group_occ_pattern:[11]": 3,
+  "counting_group_occ_pattern:[7]": 1,
+  "counting_group_occ_pattern:[8]": 1,
+  "counting_group_occ_pattern:[9]": 1,
+  "counting_group_occ_pattern:[10]": 4,
+  "type:parity": 42,
+  "parity_inconsistent": 42,
+  "counting_group_occ_pattern:[16]": 1,
+  "counting_group_occ_pattern:[13]": 4,
+  "counting_group_occ_pattern:[6]": 2
+ },
+ "theirs_cert_checks": {
+  "type:pigeonhole": 29,
+  "php_rows_minus_holes:1": 29,
+  "php_incidence_exact": 29,
+  "type:tseitin": 41,
+  "tseitin_inconsistent": 41
+ },
+ "cnf_hash_dupes": [],
+ "share_mismatches": [],
+ "entries_mismatches": [],
+ "instances_csv": 259,
+ "results": 259,
+ "raw_results": 259,
+ "excluded_rows": 19
+}

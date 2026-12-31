@@ -1,0 +1,580 @@
+{
+ "format": "structure-certificate/1",
+ "structures": [
+  {
+   "type": "tseitin",
+   "entries": [
+    {
+     "kind": "vertex",
+     "vars": [
+      1,
+      66,
+      75
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      1,
+      88
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      5,
+      20,
+      41,
+      104
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      5,
+      33,
+      85,
+      106
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      6,
+      37,
+      122
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      6,
+      58,
+      132
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      8,
+      15,
+      31,
+      117
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      8,
+      22,
+      42,
+      61
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      11,
+      81,
+      103
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      11,
+      93
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      15,
+      47,
+      67,
+      109
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      18,
+      20,
+      37,
+      53
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      18,
+      34,
+      60,
+      106
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      21,
+      72,
+      105,
+      110
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      21,
+      73,
+      90
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      22,
+      26,
+      123
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      26,
+      44,
+      48
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      31,
+      60,
+      65,
+      120
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      33,
+      65,
+      105,
+      109
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      34,
+      39,
+      56,
+      95
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      39,
+      48,
+      61,
+      120
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      41,
+      76,
+      122
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      42,
+      43,
+      70
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      43,
+      68,
+      117
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      44,
+      56,
+      77
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      47,
+      68,
+      75
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      53,
+      95,
+      128,
+      132
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      58,
+      121
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      66,
+      67,
+      110,
+      113
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      70,
+      123
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      72,
+      79,
+      85,
+      108
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      73,
+      88,
+      113
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      76,
+      92,
+      93
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      77,
+      121,
+      128
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      79,
+      81,
+      92,
+      104
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      90,
+      103,
+      108
+     ],
+     "forbidden_parity": 1
+    }
+   ]
+  },
+  {
+   "type": "pigeonhole",
+   "entries": [
+    {
+     "kind": "row",
+     "atoms": [
+      -29,
+      -52,
+      50,
+      -3,
+      63,
+      62,
+      64,
+      38
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      51,
+      -59,
+      -83,
+      45,
+      49,
+      99,
+      107,
+      -89
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -46,
+      -35,
+      54,
+      -94,
+      57,
+      32,
+      10,
+      23
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -14,
+      -30,
+      -112,
+      -25,
+      -111,
+      -100,
+      -98,
+      -91
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -126,
+      119,
+      -130,
+      -87,
+      13,
+      -27,
+      -101,
+      116
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -7,
+      -4,
+      74,
+      36,
+      -16,
+      115,
+      -129,
+      -86
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      127,
+      -96,
+      84,
+      12,
+      124,
+      80,
+      -55,
+      131
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      19,
+      78,
+      -17,
+      -82,
+      -71,
+      -28,
+      40,
+      -9
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -102,
+      118,
+      -125,
+      97,
+      -2,
+      114,
+      -24,
+      69
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -29,
+      51,
+      -46,
+      -14,
+      -126,
+      -7,
+      127,
+      19,
+      -102
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -52,
+      -59,
+      -35,
+      -30,
+      119,
+      -4,
+      -96,
+      78,
+      118
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      50,
+      -83,
+      54,
+      -112,
+      -130,
+      74,
+      84,
+      -17,
+      -125
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -3,
+      45,
+      -94,
+      -25,
+      -87,
+      36,
+      12,
+      -82,
+      97
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      63,
+      49,
+      57,
+      -111,
+      13,
+      -16,
+      124,
+      -71,
+      -2
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      62,
+      99,
+      32,
+      -100,
+      -27,
+      115,
+      80,
+      -28,
+      114
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      64,
+      107,
+      10,
+      -98,
+      -101,
+      -129,
+      -55,
+      40,
+      -24
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      38,
+      -89,
+      23,
+      -91,
+      116,
+      -86,
+      131,
+      -9,
+      69
+     ]
+    }
+   ]
+  }
+ ]
+}

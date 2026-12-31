@@ -1,0 +1,280 @@
+{
+ "format": "structure-certificate/1",
+ "structures": [
+  {
+   "type": "ordering",
+   "entries": [
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 1,
+       "atom": 42
+      },
+      {
+       "from": 2,
+       "atom": -7
+      },
+      {
+       "from": 3,
+       "atom": -24
+      },
+      {
+       "from": 4,
+       "atom": 50
+      },
+      {
+       "from": 5,
+       "atom": -31
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 19
+      },
+      {
+       "from": 2,
+       "atom": -34
+      },
+      {
+       "from": 3,
+       "atom": 54
+      },
+      {
+       "from": 4,
+       "atom": -58
+      },
+      {
+       "from": 5,
+       "atom": -22
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": -48
+      },
+      {
+       "from": 1,
+       "atom": 52
+      },
+      {
+       "from": 3,
+       "atom": 60
+      },
+      {
+       "from": 4,
+       "atom": 28
+      },
+      {
+       "from": 5,
+       "atom": -11
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": -55
+      },
+      {
+       "from": 1,
+       "atom": 59
+      },
+      {
+       "from": 2,
+       "atom": 5
+      },
+      {
+       "from": 4,
+       "atom": -8
+      },
+      {
+       "from": 5,
+       "atom": -56
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 29
+      },
+      {
+       "from": 1,
+       "atom": 6
+      },
+      {
+       "from": 2,
+       "atom": 23
+      },
+      {
+       "from": 3,
+       "atom": 25
+      },
+      {
+       "from": 5,
+       "atom": 53
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 20
+      },
+      {
+       "from": 1,
+       "atom": 38
+      },
+      {
+       "from": 2,
+       "atom": -12
+      },
+      {
+       "from": 3,
+       "atom": 9
+      },
+      {
+       "from": 4,
+       "atom": 26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pigeonhole",
+   "entries": [
+    {
+     "kind": "row",
+     "atoms": [
+      -2,
+      47,
+      -49,
+      -44,
+      -21
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -13,
+      -51,
+      41,
+      35,
+      -10
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -32,
+      -3,
+      -18,
+      14,
+      -27
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      57,
+      15,
+      37,
+      -17,
+      -46
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      -1,
+      16,
+      45,
+      36,
+      -33
+     ]
+    },
+    {
+     "kind": "row",
+     "atoms": [
+      43,
+      -30,
+      39,
+      4,
+      40
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -2,
+      -13,
+      -32,
+      57,
+      -1,
+      43
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      47,
+      -51,
+      -3,
+      15,
+      16,
+      -30
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -49,
+      41,
+      -18,
+      37,
+      45,
+      39
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -44,
+      35,
+      14,
+      -17,
+      36,
+      4
+     ]
+    },
+    {
+     "kind": "hole",
+     "atoms": [
+      -21,
+      -10,
+      -27,
+      -46,
+      -33,
+      40
+     ]
+    }
+   ]
+  }
+ ]
+}

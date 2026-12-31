@@ -1,0 +1,346 @@
+{
+ "format": "structure-certificate/1",
+ "structures": [
+  {
+   "type": "tseitin",
+   "entries": [
+    {
+     "kind": "vertex",
+     "vars": [
+      1,
+      14,
+      49
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      1,
+      53,
+      59
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      2,
+      3
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      2,
+      7,
+      46
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      3,
+      29,
+      38
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      4,
+      12,
+      18,
+      39
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      4,
+      25,
+      49
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      5,
+      27,
+      47
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      5,
+      59
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      6,
+      9,
+      54,
+      57
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      6,
+      17,
+      50
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      7,
+      22,
+      48
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      8,
+      20,
+      25
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      8,
+      52
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      9,
+      10,
+      19,
+      30
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      10,
+      22,
+      28,
+      43
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      11,
+      13,
+      30,
+      41
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      11,
+      42,
+      43,
+      55
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      12,
+      20,
+      32,
+      36
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      13,
+      21,
+      34,
+      37
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      14,
+      23,
+      37,
+      39
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      15,
+      21,
+      31,
+      60
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      15,
+      27,
+      45
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      16,
+      33,
+      58
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      16,
+      36,
+      52
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      17,
+      19,
+      48
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      18,
+      34,
+      42,
+      44
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      23,
+      31,
+      47,
+      53
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      24,
+      26,
+      51,
+      55
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      24,
+      33,
+      38
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      26,
+      28,
+      29,
+      46
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      32,
+      44,
+      51,
+      58
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      35,
+      40,
+      45
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      35,
+      41,
+      54,
+      60
+     ],
+     "forbidden_parity": 1
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      40,
+      56,
+      57
+     ],
+     "forbidden_parity": 0
+    },
+    {
+     "kind": "vertex",
+     "vars": [
+      50,
+      56
+     ],
+     "forbidden_parity": 1
+    }
+   ]
+  }
+ ]
+}

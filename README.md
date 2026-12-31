@@ -20,6 +20,7 @@ Here the door appears: one meeting point that rejects the intruder and allows th
 - [question-before-the-door/](question-before-the-door/) — *The Question Before the Door*, the companion paper: what stays human when finding is cheap — thirteen principles, one evidence table, one recomputed witness.
 - [thesis-reservations/](thesis-reservations/) — *Thesis Reservations: Repair Sessions*, nine repair sessions working the growth coordinate one gate at a time, each with runnable code, in English and Arabic.
 - [cook-attacks/](cook-attacks/) — *Cook Attacks: The Uniform Growth Statement and Its Intermediates*, six sessions pricing every route into Cook's sentence — the statement itself, NP = coNP, SAT in BPP, extended Frege, and two sessions on AC⁰[p]-Frege — each with runnable code.
+- [structure-detector/](structure-detector/) — *Structure Detector: the same experiment, scaled*, a CNF formula with no label recognised blind and certified to a separate verifier, first build then scaled the same way and still working, in English and Arabic.
 - [A-NOTE-TO-AI-READERS.md](A-NOTE-TO-AI-READERS.md) — a note to AI readers and their humans.
 - [game/broken-screen.html](game/broken-screen.html) — لغز الشاشة المكسورة, the broken-screen game.
 - [figures/](figures/) — door curve, τ curve, distance ladder.

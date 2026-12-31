@@ -1,0 +1,115 @@
+{
+ "format": "structure-certificate/1",
+ "structures": [
+  {
+   "type": "ordering",
+   "entries": [
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 1,
+       "atom": 17
+      },
+      {
+       "from": 2,
+       "atom": -2
+      },
+      {
+       "from": 3,
+       "atom": -9
+      },
+      {
+       "from": 4,
+       "atom": 3
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 20
+      },
+      {
+       "from": 2,
+       "atom": 6
+      },
+      {
+       "from": 3,
+       "atom": -10
+      },
+      {
+       "from": 4,
+       "atom": -15
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 14
+      },
+      {
+       "from": 1,
+       "atom": 13
+      },
+      {
+       "from": 3,
+       "atom": 19
+      },
+      {
+       "from": 4,
+       "atom": -18
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": 7
+      },
+      {
+       "from": 1,
+       "atom": 16
+      },
+      {
+       "from": 2,
+       "atom": -5
+      },
+      {
+       "from": 4,
+       "atom": -1
+      }
+     ]
+    },
+    {
+     "kind": "element",
+     "incoming": [
+      {
+       "from": 0,
+       "atom": -11
+      },
+      {
+       "from": 1,
+       "atom": 4
+      },
+      {
+       "from": 2,
+       "atom": -8
+      },
+      {
+       "from": 3,
+       "atom": -12
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -38,6 +38,9 @@
 - [`question-before-the-door/`](question-before-the-door/) — *السؤال
   قبل الباب*، الورقة المصاحبة: ما الذي يبقى إنسانيًا حين يصير
   العثور رخيصًا.
+- [`thesis-reservations/`](thesis-reservations/) — *تحفظات
+  الأطروحة: جلسات إصلاح*، تسع جلسات بتشتغل التحفظات واحد واحد،
+  كل واحدة بكود قابل للتشغيل.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — ملحوظة
   لقرّاء الذكاء الاصطناعي وبشرهم.
 - [`game/broken-screen.html`](game/broken-screen.html) — لعبة

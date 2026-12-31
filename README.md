@@ -18,6 +18,7 @@ Here the door appears: one meeting point that rejects the intruder and allows th
 - [p-vs-np-solved/](p-vs-np-solved/) — *P vs NP Solved: Equality, Inequality, and the Scopes Between Them*, the complete thesis in one file (PDF, Markdown, HTML), with its report, try-and-avoid, and reservations.
 - [deficiency-door-lean/](deficiency-door-lean/) — the code page: the deficiency-door algorithm in Lean 4, proved in both directions, one file anyone can run (`lean --run DeficiencyDoor.lean`).
 - [question-before-the-door/](question-before-the-door/) — *The Question Before the Door*, the companion paper: what stays human when finding is cheap — thirteen principles, one evidence table, one recomputed witness.
+- [thesis-reservations/](thesis-reservations/) — *Thesis Reservations: Repair Sessions*, nine sessions working the reservations one by one, each with runnable code, in English and Arabic.
 - [A-NOTE-TO-AI-READERS.md](A-NOTE-TO-AI-READERS.md) — a note to AI readers and their humans.
 - [game/broken-screen.html](game/broken-screen.html) — لغز الشاشة المكسورة, the broken-screen game.
 - [figures/](figures/) — door curve, τ curve, distance ladder.

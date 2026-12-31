@@ -1,0 +1,353 @@
+{
+  "mitm_subset_count": [
+    {
+      "n": 16,
+      "W": 1638,
+      "S": 16,
+      "entries_left": 256,
+      "distinct_right": 224,
+      "lookups": 256,
+      "ops": 512,
+      "naive_ops": 65536,
+      "log2_ops": 9.0
+    },
+    {
+      "n": 20,
+      "W": 23446,
+      "S": 3,
+      "entries_left": 1024,
+      "distinct_right": 1024,
+      "lookups": 1024,
+      "ops": 2048,
+      "naive_ops": 1048576,
+      "log2_ops": 11.0
+    },
+    {
+      "n": 24,
+      "W": 342463,
+      "S": 9,
+      "entries_left": 4096,
+      "distinct_right": 4096,
+      "lookups": 4096,
+      "ops": 8192,
+      "naive_ops": 16777216,
+      "log2_ops": 13.0
+    },
+    {
+      "n": 28,
+      "W": 5072953,
+      "S": 19,
+      "entries_left": 16384,
+      "distinct_right": 16384,
+      "lookups": 16384,
+      "ops": 32768,
+      "naive_ops": 268435456,
+      "log2_ops": 15.0
+    },
+    {
+      "n": 32,
+      "W": 75925012,
+      "S": 10,
+      "entries_left": 65536,
+      "distinct_right": 65536,
+      "lookups": 65536,
+      "ops": 131072,
+      "naive_ops": 4294967296,
+      "log2_ops": 17.0
+    },
+    {
+      "n": 36,
+      "W": 1145324612,
+      "S": 5,
+      "entries_left": 262144,
+      "distinct_right": 262144,
+      "lookups": 262144,
+      "ops": 524288,
+      "naive_ops": 68719476736,
+      "log2_ops": 19.0
+    },
+    {
+      "n": 40,
+      "W": 17384805288,
+      "S": 20,
+      "entries_left": 1048576,
+      "distinct_right": 1048576,
+      "lookups": 1048576,
+      "ops": 2097152,
+      "naive_ops": 1099511627776,
+      "log2_ops": 21.0
+    }
+  ],
+  "mitm_fit": {
+    "slope_log2_ops_per_n": 0.5,
+    "note": "entries are exactly 2^(n/2) per half; slope is arithmetic, fit only checks it"
+  },
+  "mitm_crosschecks_vs_naive": 200,
+  "register_split_compression": [
+    {
+      "family": "superincreasing",
+      "n": 12,
+      "encoded_bits": 78,
+      "full_register": 4096,
+      "half_register": 64,
+      "ratio": 64
+    },
+    {
+      "family": "superincreasing",
+      "n": 16,
+      "encoded_bits": 136,
+      "full_register": 65536,
+      "half_register": 256,
+      "ratio": 256
+    },
+    {
+      "family": "superincreasing",
+      "n": 20,
+      "encoded_bits": 210,
+      "full_register": 1048576,
+      "half_register": 1024,
+      "ratio": 1024
+    },
+    {
+      "family": "door_random",
+      "n": 16,
+      "encoded_bits": 172,
+      "full_register": 8673,
+      "half_register": 256,
+      "ratio": 33.88
+    },
+    {
+      "family": "door_random",
+      "n": 20,
+      "encoded_bits": 291,
+      "full_register": 139254,
+      "half_register": 1024,
+      "ratio": 135.99
+    }
+  ],
+  "branching_random_3sat": [
+    {
+      "n": 20,
+      "trials": 15,
+      "alpha": 4.26,
+      "sat_of_15": 10,
+      "clause_branch_leaves_median": 8,
+      "clause_branch_nodes_median": 18,
+      "clause_branch_leaves_max": 29,
+      "var_branch_leaves_median": 8,
+      "var_branch_nodes_median": 18
+    },
+    {
+      "n": 30,
+      "trials": 15,
+      "alpha": 4.26,
+      "sat_of_15": 7,
+      "clause_branch_leaves_median": 26,
+      "clause_branch_nodes_median": 40,
+      "clause_branch_leaves_max": 68,
+      "var_branch_leaves_median": 25,
+      "var_branch_nodes_median": 49
+    },
+    {
+      "n": 40,
+      "trials": 15,
+      "alpha": 4.26,
+      "sat_of_15": 9,
+      "clause_branch_leaves_median": 87,
+      "clause_branch_nodes_median": 140,
+      "clause_branch_leaves_max": 190,
+      "var_branch_leaves_median": 29,
+      "var_branch_nodes_median": 63
+    },
+    {
+      "n": 50,
+      "trials": 15,
+      "alpha": 4.26,
+      "sat_of_15": 9,
+      "clause_branch_leaves_median": 107,
+      "clause_branch_nodes_median": 181,
+      "clause_branch_leaves_max": 502,
+      "var_branch_leaves_median": 160,
+      "var_branch_nodes_median": 319
+    }
+  ],
+  "fit_clause_branch_nodes_median": {
+    "slope_log2_per_var": 0.118,
+    "implied_base": 1.0852,
+    "note": "diagnostic only: 15 trials/size, median, alpha=4.26"
+  },
+  "fit_var_branch_nodes_median": {
+    "slope_log2_per_var": 0.1281,
+    "implied_base": 1.0928,
+    "note": "diagnostic only: 15 trials/size, median, alpha=4.26"
+  },
+  "branching_pigeonhole": [
+    {
+      "k": 3,
+      "variables": 12,
+      "clauses": 22,
+      "clause_branch_leaves": 6,
+      "clause_branch_nodes": 10,
+      "var_branch_leaves": 6,
+      "var_branch_nodes": 11
+    },
+    {
+      "k": 4,
+      "variables": 20,
+      "clauses": 45,
+      "clause_branch_leaves": 24,
+      "clause_branch_nodes": 41,
+      "var_branch_leaves": 24,
+      "var_branch_nodes": 47
+    },
+    {
+      "k": 5,
+      "variables": 30,
+      "clauses": 81,
+      "clause_branch_leaves": 120,
+      "clause_branch_nodes": 206,
+      "var_branch_leaves": 120,
+      "var_branch_nodes": 239
+    },
+    {
+      "k": 6,
+      "variables": 42,
+      "clauses": 133,
+      "clause_branch_leaves": 720,
+      "clause_branch_nodes": 1237,
+      "var_branch_leaves": 720,
+      "var_branch_nodes": 1439
+    }
+  ],
+  "clause_branch_recurrence_root": 1.839287,
+  "schoning_planted": [
+    {
+      "n": 30,
+      "alpha": 4.26,
+      "walks": 300,
+      "max_flips_per_walk": 90,
+      "successes": 73,
+      "success_rate": 0.2433,
+      "mean_steps_per_walk": 80.35,
+      "implied_trials_per_success": 4.11,
+      "implied_base": 1.0482
+    },
+    {
+      "n": 40,
+      "alpha": 4.26,
+      "walks": 300,
+      "max_flips_per_walk": 120,
+      "successes": 64,
+      "success_rate": 0.2133,
+      "mean_steps_per_walk": 110.01,
+      "implied_trials_per_success": 4.69,
+      "implied_base": 1.0394
+    },
+    {
+      "n": 50,
+      "alpha": 4.26,
+      "walks": 300,
+      "max_flips_per_walk": 150,
+      "successes": 37,
+      "success_rate": 0.1233,
+      "mean_steps_per_walk": 144.4,
+      "implied_trials_per_success": 8.11,
+      "implied_base": 1.0427
+    }
+  ],
+  "archive_half_sum_lookup": [
+    {
+      "n": 24,
+      "archive_entries": 4096,
+      "queries": 1000,
+      "hits": 1000,
+      "comparisons_total": 10968,
+      "comparisons_per_query": 10.97,
+      "amortised_ops_per_query": 15.06,
+      "rebuild_mitm_ops_per_query": 8192
+    },
+    {
+      "n": 32,
+      "archive_entries": 65536,
+      "queries": 1000,
+      "hits": 1000,
+      "comparisons_total": 14941,
+      "comparisons_per_query": 14.94,
+      "amortised_ops_per_query": 80.48,
+      "rebuild_mitm_ops_per_query": 131072
+    },
+    {
+      "n": 40,
+      "archive_entries": 1048576,
+      "queries": 1000,
+      "hits": 1000,
+      "comparisons_total": 18972,
+      "comparisons_per_query": 18.97,
+      "amortised_ops_per_query": 1067.55,
+      "rebuild_mitm_ops_per_query": 2097152
+    }
+  ],
+  "archive_coverage": [
+    {
+      "m": 40,
+      "table_entries_log2": 20.0,
+      "instances_log2": 40,
+      "coverage_log2": -20.0
+    },
+    {
+      "m": 100,
+      "table_entries_log2": 50.0,
+      "instances_log2": 100,
+      "coverage_log2": -50.0
+    },
+    {
+      "m": 200,
+      "table_entries_log2": 100.0,
+      "instances_log2": 200,
+      "coverage_log2": -100.0
+    }
+  ],
+  "ladder_log2_cost": [
+    {
+      "n": 100,
+      "log2_poly_n3": 19.93,
+      "log2_quasipoly_n_log_n": 44.14,
+      "log2_2_sqrt_n": 10.0,
+      "log2_2_n_over_log_n": 15.05,
+      "log2_mitm_2_half_n": 50.0,
+      "log2_clause_branch": 87.91,
+      "log2_schoning_4_3": 41.5,
+      "log2_ppsz_cited_1_308": 38.74,
+      "log2_bruteforce": 100
+    },
+    {
+      "n": 1000,
+      "log2_poly_n3": 29.9,
+      "log2_quasipoly_n_log_n": 99.32,
+      "log2_2_sqrt_n": 31.62,
+      "log2_2_n_over_log_n": 100.34,
+      "log2_mitm_2_half_n": 500.0,
+      "log2_clause_branch": 879.15,
+      "log2_schoning_4_3": 415.04,
+      "log2_ppsz_cited_1_308": 387.36,
+      "log2_bruteforce": 1000
+    },
+    {
+      "n": 10000,
+      "log2_poly_n3": 39.86,
+      "log2_quasipoly_n_log_n": 176.56,
+      "log2_2_sqrt_n": 100.0,
+      "log2_2_n_over_log_n": 752.57,
+      "log2_mitm_2_half_n": 5000.0,
+      "log2_clause_branch": 8791.47,
+      "log2_schoning_4_3": 4150.37,
+      "log2_ppsz_cited_1_308": 3873.63,
+      "log2_bruteforce": 10000
+    }
+  ],
+  "meta": {
+    "seed": 20261231,
+    "units": "operation counts only, no wall-clock",
+    "caps": "Schöning walks capped at 3n flips; branching uncapped on stated families"
+  }
+}

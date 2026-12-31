@@ -1,0 +1,186 @@
+{
+  "seed": 20261231,
+  "superincreasing": [
+    {
+      "n": 8,
+      "register_states": 256,
+      "encoded_bits": 36,
+      "S_planted": 1
+    },
+    {
+      "n": 12,
+      "register_states": 4096,
+      "encoded_bits": 78,
+      "S_planted": 1
+    },
+    {
+      "n": 16,
+      "register_states": 65536,
+      "encoded_bits": 136,
+      "S_planted": 1
+    },
+    {
+      "n": 20,
+      "register_states": 1048576,
+      "encoded_bits": 210,
+      "S_planted": 1
+    }
+  ],
+  "pigeonhole_dpll": [
+    {
+      "k": 3,
+      "vars": 12,
+      "clauses": 22,
+      "sat": false,
+      "nodes": 11,
+      "leaves": 6
+    },
+    {
+      "k": 4,
+      "vars": 20,
+      "clauses": 45,
+      "sat": false,
+      "nodes": 47,
+      "leaves": 24
+    },
+    {
+      "k": 5,
+      "vars": 30,
+      "clauses": 81,
+      "sat": false,
+      "nodes": 239,
+      "leaves": 120
+    },
+    {
+      "k": 6,
+      "vars": 42,
+      "clauses": 133,
+      "sat": false,
+      "nodes": 1439,
+      "leaves": 720
+    },
+    {
+      "k": 7,
+      "vars": 56,
+      "clauses": 204,
+      "sat": false,
+      "nodes": 10079,
+      "leaves": 5040
+    }
+  ],
+  "random_3sat_alpha_4.26": [
+    {
+      "n": 20,
+      "trials": 15,
+      "sat_count": 12,
+      "median_nodes": 18,
+      "max_nodes": 53
+    },
+    {
+      "n": 30,
+      "trials": 15,
+      "sat_count": 11,
+      "median_nodes": 38,
+      "max_nodes": 103
+    },
+    {
+      "n": 40,
+      "trials": 15,
+      "sat_count": 8,
+      "median_nodes": 155,
+      "max_nodes": 412
+    }
+  ],
+  "planted_door": [
+    {
+      "n": 16,
+      "W": 1638,
+      "register_states": 9021,
+      "exact_S": 3,
+      "input_bits": 159
+    },
+    {
+      "n": 20,
+      "W": 23447,
+      "register_states": 162004,
+      "exact_S": 14,
+      "input_bits": 277
+    },
+    {
+      "n": 24,
+      "W": 342463,
+      "register_states": 2383113,
+      "exact_S": 15,
+      "input_bits": 414
+    }
+  ],
+  "reduced_instances": [
+    {
+      "v": 12,
+      "clauses": 51,
+      "N_numbers": 126,
+      "log2_W": 175.06,
+      "S_equals_nSAT": 3
+    },
+    {
+      "v": 16,
+      "clauses": 68,
+      "N_numbers": 168,
+      "log2_W": 234.01,
+      "S_equals_nSAT": 3
+    },
+    {
+      "v": 20,
+      "clauses": 85,
+      "N_numbers": 210,
+      "log2_W": 292.96,
+      "S_equals_nSAT": 4
+    }
+  ],
+  "zero_detection": {
+    "n": 20,
+    "W": 23447,
+    "trials": 200,
+    "z_offset": 2.34,
+    "S_hat_centre": 12.36,
+    "S_hat_at_z": 0.8,
+    "exact_S_zero_count": 76,
+    "exact_S_median": 1.0,
+    "exact_S_mean": 0.93,
+    "note": "estimator > 0.5 on every trial incl. all S=0 trials: smooth estimator cannot detect zero; zero-detection is decision"
+  },
+  "s_oracle_extraction": {
+    "n": 24,
+    "oracle_calls": 24,
+    "recovered_sum_ok": true,
+    "exact_S": 13,
+    "note": "decision oracle on residuals extracts a witness in n calls; the oracle is the whole cost"
+  },
+  "archive_coverage": [
+    {
+      "m": 50,
+      "log10_coverage_m3_table": -9.95
+    },
+    {
+      "m": 100,
+      "log10_coverage_m3_table": -24.1
+    },
+    {
+      "m": 200,
+      "log10_coverage_m3_table": -53.3
+    }
+  ],
+  "growth_ratios": {
+    "php_leaf_ratio_per_k": [
+      4.0,
+      5.0,
+      6.0,
+      7.0
+    ],
+    "door_register_ratio_per_4n": [
+      17.96,
+      14.71
+    ],
+    "superincreasing_register_per_bit": "2^n states at Theta(n^2) encoded bits"
+  }
+}

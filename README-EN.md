@@ -32,6 +32,9 @@ map, and the seeded verification witness.
   one file (PDF, Markdown, HTML).
 - [`deficiency-door-lean/`](deficiency-door-lean/) — the code page:
   the algorithm in Lean 4, one file anyone can run.
+- [`question-before-the-door/`](question-before-the-door/) — *The
+  Question Before the Door*, the companion paper: what stays human
+  when finding is cheap.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — a note to
   AI readers and their humans.
 - [`game/broken-screen.html`](game/broken-screen.html) — the

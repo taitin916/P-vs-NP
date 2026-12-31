@@ -32,6 +32,9 @@
   واحد (PDF وMarkdown وHTML).
 - [`deficiency-door-lean/`](deficiency-door-lean/) — صفحة الكود:
   الخوارزمية بلغة Lean 4، ملف واحد أي حد يقدر يشغّله.
+- [`question-before-the-door/`](question-before-the-door/) — *السؤال
+  قبل الباب*، الورقة المصاحبة: ما الذي يبقى إنسانيًا حين يصير
+  العثور رخيصًا.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — ملحوظة
   لقرّاء الذكاء الاصطناعي وبشرهم.
 - [`game/broken-screen.html`](game/broken-screen.html) — لعبة

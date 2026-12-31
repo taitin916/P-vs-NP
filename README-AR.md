@@ -27,6 +27,9 @@
 
 - [`ALGORITHM.md`](ALGORITHM.md) — خوارزمية باب القصور: المدخل
   والمخرج وإحداثيات الباب.
+- [`starting-paper/`](starting-paper/) — *ورقة البداية:
+  خوارزمية بتتظبط على مقاس الإنسان*، ابدأ من هنا: أعلن نطاقك،
+  وشوف الثمن قبل ما تشغّل.
 - [`p-vs-np-solved/`](p-vs-np-solved/) — *P vs NP Solved: Equality,
   Inequality, and the Scopes Between Them*، الأطروحة كاملة في ملف
   واحد (PDF وMarkdown وHTML).

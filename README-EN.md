@@ -27,6 +27,9 @@ map, and the seeded verification witness.
 
 - [`ALGORITHM.md`](ALGORITHM.md) — the deficiency-door algorithm:
   input, output, door coordinates.
+- [`starting-paper/`](starting-paper/) — *The Starting Paper:
+  An Algorithm Fitted to the Human*, start here: declare your
+  scope, see the price before you run.
 - [`p-vs-np-solved/`](p-vs-np-solved/) — *P vs NP Solved: Equality,
   Inequality, and the Scopes Between Them*, the complete thesis in
   one file (PDF, Markdown, HTML).

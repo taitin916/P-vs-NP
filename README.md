@@ -14,6 +14,7 @@ Here the door appears: one meeting point that rejects the intruder and allows th
 - [CLOSING-ESSAY-EN.md](CLOSING-ESSAY-EN.md) ([HTML](CLOSING-ESSAY-EN.html), [PDF](CLOSING-ESSAY-EN.pdf)) — the closing essay, *Neutralizing Infinity Through Deficiency*, as written.
 - [SUPPLEMENTARY-EN.md](SUPPLEMENTARY-EN.md) / [SUPPLEMENTARY-AR.md](SUPPLEMENTARY-AR.md) — evidence map, river rule, figures.
 - [ALGORITHM.md](ALGORITHM.md) — the deficiency-door algorithm: input, output, door coordinates.
+- [starting-paper/](starting-paper/) — *The Starting Paper: An Algorithm Fitted to the Human*, start here: declare your scope, see the price before you run, in English and Arabic.
 - [p-vs-np-solved/](p-vs-np-solved/) — *P vs NP Solved: Equality, Inequality, and the Scopes Between Them*, the complete thesis in one file (PDF, Markdown, HTML), with its report, try-and-avoid, and reservations.
 - [deficiency-door-lean/](deficiency-door-lean/) — the code page: the deficiency-door algorithm in Lean 4, proved in both directions, one file anyone can run (`lean --run DeficiencyDoor.lean`).
 - [question-before-the-door/](question-before-the-door/) — *The Question Before the Door*, the companion paper: what stays human when finding is cheap — thirteen principles, one evidence table, one recomputed witness.

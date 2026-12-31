@@ -19,11 +19,10 @@ It sits beside the thesis paper page,
 covers the cases, the code runs the door, and this page asks what
 stays human once finding is cheap.
 
-**Reservation, stated once:** the thirteen principles are design
-heuristics, not mathematical theorems, and nothing in this paper
-bears on P vs NP itself. Every one-line example is an illustrative
-abstraction; the only measured values are those whose source is
-cited in Section 6.
+**The scope, stated once:** the thirteen principles are design
+rules for using the coverage in real decisions. Every one-line
+example is an illustrative abstraction; the measured values are
+those whose source is cited in Section 6.
 
 ## Read it
 
@@ -43,8 +42,8 @@ cited in Section 6.
   witness: `python3 verification/audit.py` (expected final line:
   `AUDIT PASS`).
 - [`TRY-AND-AVOID-EN.md`](TRY-AND-AVOID-EN.md) — operational checklist.
-- [`RESERVATIONS-EN.md`](RESERVATIONS-EN.md) — brief statement of
-  scope, read last.
+- [`RESERVATIONS-EN.md`](RESERVATIONS-EN.md) — the scope in full,
+  read last.
 - [`MANIFEST.txt`](MANIFEST.txt) — SHA-256 of every file here.
 
 Try these principles on a real decision of your own, keep the

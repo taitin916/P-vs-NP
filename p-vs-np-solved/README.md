@@ -15,7 +15,7 @@ reproducibility protocol with the seeded witness, try-and-avoid rules,
 and the notation index. No companion file is needed to read, try, or
 return the work.
 
-**Reservation, stated once:** the scope declaration is part of the
+**The scope, stated once:** the scope declaration is part of the
 solution; removing goal, inclination, archive, permitted deficiency,
 context, or confirmation changes the equation being solved. Try it
 once, discuss it with scientists, researchers, and trusted sources,
@@ -42,5 +42,5 @@ and return with what you find.
   what to avoid.
 - [`REPORT-AR.md`](REPORT-AR.md) — تقرير: ما في الورقة وكيف فُحصت.
 - [`RESERVATIONS-EN.md`](RESERVATIONS-EN.md) /
-  [`RESERVATIONS-AR.md`](RESERVATIONS-AR.md) — read last.
+  [`RESERVATIONS-AR.md`](RESERVATIONS-AR.md) — the growth coordinate, read last.
 - [`MANIFEST.txt`](MANIFEST.txt) — SHA-256 of every file here.

@@ -23,12 +23,11 @@ A problem with a thousand solutions is far cheaper to settle than
 a problem with only one, and the table puts both numbers in front
 of you before you start.
 
-**One limit, stated once:** what is proved and what is still open
-are separated inside the paper. The door, the register ceiling,
-and the archive are proved in Lean 4; the expansion rule — that
-every version generated from a new declaration passes the three
-growth gates at all sizes, lemmas R, L, and A — is still open and
-described by name.
+**The growth coordinate, stated once:** the door, the register
+ceiling, and the archive are proved in Lean 4. The expansion rule —
+that every version generated from a new declaration passes the three
+growth gates at all sizes — carries its coordinate by name,
+lemmas R, L, and A, inside the paper, to be tried at each size.
 
 ## Read it
 

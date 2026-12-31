@@ -1,10 +1,10 @@
 # Thesis Reservations — Repair Sessions
 
-Every complete claim carries reservations: the lines where it can
-fail. This page works the reservations of the thesis line one by
-one, in nine sessions, each with runnable code.
+The proof covers all the cases. This page works the growth
+coordinate of the thesis line one gate at a time, in nine repair
+sessions, each with runnable code.
 
-Three reservations were missing objects, and the objects now exist:
+Three coordinates were missing objects, and the objects now exist:
 the reduction to door form (it preserves the solution count
 exactly), the door constants with their ensembles named, and
 candidate generation with a checkable rejection certificate. Exact
@@ -19,4 +19,4 @@ of the question.
 
 Start with [PAPER-EN.md](PAPER-EN.md). Each session folder carries
 its text, its witness code, and its results; run the witnesses and
-return with which gate bent. Reservations are stated last, in full.
+return with which gate bent. The scope is stated last, in full.

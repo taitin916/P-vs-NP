@@ -24,7 +24,7 @@ Them*](../p-vs-np-solved/), §8 — not only the identities behind it:
 9. **Report** the result, the deficiency pair, the censored fraction
    beside δ, the door coordinates, and operations against ceiling.
 
-**Reservation, stated once:** the scope declaration is part of the
+**The scope, stated once:** the scope declaration is part of the
 solution; removing goal, inclination, archive, permitted deficiency,
 or confirmation changes the equation being solved. Try it once,
 discuss it, and return with what you find.
@@ -104,7 +104,7 @@ each of these.
   [`TRY-AND-AVOID-AR.md`](TRY-AND-AVOID-AR.md) — how to try it.
 - [`README-AR.md`](README-AR.md) — هذه الصفحة بالعربية.
 - [`RESERVATIONS-EN.md`](RESERVATIONS-EN.md) /
-  [`RESERVATIONS-AR.md`](RESERVATIONS-AR.md) — read last.
+  [`RESERVATIONS-AR.md`](RESERVATIONS-AR.md) — the growth coordinate, read last.
 - [`MANIFEST.txt`](MANIFEST.txt) — SHA-256 of every file here.
 
 My deficiency is that I cannot try this for you; try it yourself.

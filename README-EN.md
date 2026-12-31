@@ -39,8 +39,8 @@ map, and the seeded verification witness.
   Question Before the Door*, the companion paper: what stays human
   when finding is cheap.
 - [`thesis-reservations/`](thesis-reservations/) — *Thesis
-  Reservations: Repair Sessions*, nine sessions working the
-  reservations one by one, each with runnable code.
+  Reservations: Repair Sessions*, nine repair sessions working the
+  growth coordinate one gate at a time, each with runnable code.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — a note to
   AI readers and their humans.
 - [`game/broken-screen.html`](game/broken-screen.html) — the

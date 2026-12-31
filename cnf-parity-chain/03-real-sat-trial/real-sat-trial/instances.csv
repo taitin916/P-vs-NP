@@ -1,0 +1,260 @@
+name,group,family,source,url,gbd_result,path
+hole10.cnf,satlib-hole,pigeonhole (hole),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz,,instances/satlib-hole/hole10.cnf
+hole6.cnf,satlib-hole,pigeonhole (hole),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz,,instances/satlib-hole/hole6.cnf
+hole7.cnf,satlib-hole,pigeonhole (hole),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz,,instances/satlib-hole/hole7.cnf
+hole8.cnf,satlib-hole,pigeonhole (hole),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz,,instances/satlib-hole/hole8.cnf
+hole9.cnf,satlib-hole,pigeonhole (hole),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pigeon-hole.tar.gz,,instances/satlib-hole/hole9.cnf
+pret150_25.cnf,satlib-pret,perturbed parity (pret),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz,,instances/satlib-pret/pret150_25.cnf
+pret150_40.cnf,satlib-pret,perturbed parity (pret),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz,,instances/satlib-pret/pret150_40.cnf
+pret150_60.cnf,satlib-pret,perturbed parity (pret),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz,,instances/satlib-pret/pret150_60.cnf
+pret150_75.cnf,satlib-pret,perturbed parity (pret),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz,,instances/satlib-pret/pret150_75.cnf
+pret60_25.cnf,satlib-pret,perturbed parity (pret),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz,,instances/satlib-pret/pret60_25.cnf
+pret60_40.cnf,satlib-pret,perturbed parity (pret),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz,,instances/satlib-pret/pret60_40.cnf
+pret60_60.cnf,satlib-pret,perturbed parity (pret),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz,,instances/satlib-pret/pret60_60.cnf
+pret60_75.cnf,satlib-pret,perturbed parity (pret),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/pret.tar.gz,,instances/satlib-pret/pret60_75.cnf
+dubois100.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois100.cnf
+dubois20.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois20.cnf
+dubois21.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois21.cnf
+dubois22.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois22.cnf
+dubois23.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois23.cnf
+dubois24.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois24.cnf
+dubois25.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois25.cnf
+dubois26.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois26.cnf
+dubois27.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois27.cnf
+dubois28.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois28.cnf
+dubois29.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois29.cnf
+dubois30.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois30.cnf
+dubois50.cnf,satlib-dubois,dubois (Tseitin-like),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/dubois.tar.gz,,instances/satlib-dubois/dubois50.cnf
+par16-1-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-1-c.cnf
+par16-1.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-1.cnf
+par16-2-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-2-c.cnf
+par16-2.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-2.cnf
+par16-3-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-3-c.cnf
+par16-3.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-3.cnf
+par16-4-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-4-c.cnf
+par16-4.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-4.cnf
+par16-5-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-5-c.cnf
+par16-5.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par16-5.cnf
+par32-1-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-1-c.cnf
+par32-1.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-1.cnf
+par32-2-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-2-c.cnf
+par32-2.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-2.cnf
+par32-3-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-3-c.cnf
+par32-3.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-3.cnf
+par32-4-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-4-c.cnf
+par32-4.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-4.cnf
+par32-5-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-5-c.cnf
+par32-5.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par32-5.cnf
+par8-1-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-1-c.cnf
+par8-1.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-1.cnf
+par8-2-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-2-c.cnf
+par8-2.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-2.cnf
+par8-3-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-3-c.cnf
+par8-3.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-3.cnf
+par8-4-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-4-c.cnf
+par8-4.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-4.cnf
+par8-5-c.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-5-c.cnf
+par8-5.cnf,satlib-par,parity learning (par),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/parity.tar.gz,,instances/satlib-par/par8-5.cnf
+aim-100-1_6-no-2.cnf,satlib-aim,AIM crafted,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz,,instances/satlib-aim/aim-100-1_6-no-2.cnf
+aim-100-1_6-yes1-1.cnf,satlib-aim,AIM crafted,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz,,instances/satlib-aim/aim-100-1_6-yes1-1.cnf
+aim-200-1_6-no-1.cnf,satlib-aim,AIM crafted,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz,,instances/satlib-aim/aim-200-1_6-no-1.cnf
+aim-200-1_6-yes1-2.cnf,satlib-aim,AIM crafted,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz,,instances/satlib-aim/aim-200-1_6-yes1-2.cnf
+aim-200-2_0-no-3.cnf,satlib-aim,AIM crafted,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz,,instances/satlib-aim/aim-200-2_0-no-3.cnf
+aim-50-2_0-no-4.cnf,satlib-aim,AIM crafted,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz,,instances/satlib-aim/aim-50-2_0-no-4.cnf
+aim-50-3_4-yes1-3.cnf,satlib-aim,AIM crafted,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz,,instances/satlib-aim/aim-50-3_4-yes1-3.cnf
+aim-50-6_0-yes1-3.cnf,satlib-aim,AIM crafted,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/aim.tar.gz,,instances/satlib-aim/aim-50-6_0-yes1-3.cnf
+bf0432-007.cnf,satlib-bf,circuit fault analysis (bf),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bf.tar.gz,,instances/satlib-bf/bf0432-007.cnf
+bf1355-075.cnf,satlib-bf,circuit fault analysis (bf),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bf.tar.gz,,instances/satlib-bf/bf1355-075.cnf
+bf1355-638.cnf,satlib-bf,circuit fault analysis (bf),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bf.tar.gz,,instances/satlib-bf/bf1355-638.cnf
+bf2670-001.cnf,satlib-bf,circuit fault analysis (bf),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bf.tar.gz,,instances/satlib-bf/bf2670-001.cnf
+ssa0432-003.cnf,satlib-ssa,circuit fault analysis (ssa),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz,,instances/satlib-ssa/ssa0432-003.cnf
+ssa2670-130.cnf,satlib-ssa,circuit fault analysis (ssa),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz,,instances/satlib-ssa/ssa2670-130.cnf
+ssa2670-141.cnf,satlib-ssa,circuit fault analysis (ssa),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz,,instances/satlib-ssa/ssa2670-141.cnf
+ssa6288-047.cnf,satlib-ssa,circuit fault analysis (ssa),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz,,instances/satlib-ssa/ssa6288-047.cnf
+ssa7552-038.cnf,satlib-ssa,circuit fault analysis (ssa),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz,,instances/satlib-ssa/ssa7552-038.cnf
+ssa7552-158.cnf,satlib-ssa,circuit fault analysis (ssa),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz,,instances/satlib-ssa/ssa7552-158.cnf
+ssa7552-159.cnf,satlib-ssa,circuit fault analysis (ssa),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz,,instances/satlib-ssa/ssa7552-159.cnf
+ssa7552-160.cnf,satlib-ssa,circuit fault analysis (ssa),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ssa.tar.gz,,instances/satlib-ssa/ssa7552-160.cnf
+ii16a1.cnf,satlib-ii,inductive inference (ii),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz,,instances/satlib-ii/ii16a1.cnf
+ii16d2.cnf,satlib-ii,inductive inference (ii),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz,,instances/satlib-ii/ii16d2.cnf
+ii16e1.cnf,satlib-ii,inductive inference (ii),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz,,instances/satlib-ii/ii16e1.cnf
+ii32b2.cnf,satlib-ii,inductive inference (ii),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz,,instances/satlib-ii/ii32b2.cnf
+ii32d1.cnf,satlib-ii,inductive inference (ii),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz,,instances/satlib-ii/ii32d1.cnf
+ii8d1.cnf,satlib-ii,inductive inference (ii),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/inductive-inference.tar.gz,,instances/satlib-ii/ii8d1.cnf
+jnh203.cnf,satlib-jnh,random JNH,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz,,instances/satlib-jnh/jnh203.cnf
+jnh204.cnf,satlib-jnh,random JNH,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz,,instances/satlib-jnh/jnh204.cnf
+jnh211.cnf,satlib-jnh,random JNH,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz,,instances/satlib-jnh/jnh211.cnf
+jnh220.cnf,satlib-jnh,random JNH,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz,,instances/satlib-jnh/jnh220.cnf
+jnh3.cnf,satlib-jnh,random JNH,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz,,instances/satlib-jnh/jnh3.cnf
+jnh304.cnf,satlib-jnh,random JNH,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/jnh.tar.gz,,instances/satlib-jnh/jnh304.cnf
+anomaly.cnf,satlib-blocksworld,planning blocks world,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz,,instances/satlib-blocksworld/anomaly.cnf
+bw_large.a.cnf,satlib-blocksworld,planning blocks world,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz,,instances/satlib-blocksworld/bw_large.a.cnf
+bw_large.b.cnf,satlib-blocksworld,planning blocks world,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz,,instances/satlib-blocksworld/bw_large.b.cnf
+bw_large.c.cnf,satlib-blocksworld,planning blocks world,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz,,instances/satlib-blocksworld/bw_large.c.cnf
+bw_large.d.cnf,satlib-blocksworld,planning blocks world,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz,,instances/satlib-blocksworld/bw_large.d.cnf
+huge.cnf,satlib-blocksworld,planning blocks world,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz,,instances/satlib-blocksworld/huge.cnf
+medium.cnf,satlib-blocksworld,planning blocks world,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/blocksworld.tar.gz,,instances/satlib-blocksworld/medium.cnf
+logistics.a.cnf,satlib-logistics,planning logistics,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/logistics.tar.gz,,instances/satlib-logistics/logistics.a.cnf
+logistics.b.cnf,satlib-logistics,planning logistics,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/logistics.tar.gz,,instances/satlib-logistics/logistics.b.cnf
+logistics.c.cnf,satlib-logistics,planning logistics,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/logistics.tar.gz,,instances/satlib-logistics/logistics.c.cnf
+logistics.d.cnf,satlib-logistics,planning logistics,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/logistics.tar.gz,,instances/satlib-logistics/logistics.d.cnf
+bmc-galileo-8.cnf,satlib-bmc,bounded model checking,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz,,instances/satlib-bmc/bmc-galileo-8.cnf
+bmc-galileo-9.cnf,satlib-bmc,bounded model checking,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz,,instances/satlib-bmc/bmc-galileo-9.cnf
+bmc-ibm-1.cnf,satlib-bmc,bounded model checking,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz,,instances/satlib-bmc/bmc-ibm-1.cnf
+bmc-ibm-12.cnf,satlib-bmc,bounded model checking,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz,,instances/satlib-bmc/bmc-ibm-12.cnf
+bmc-ibm-3.cnf,satlib-bmc,bounded model checking,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz,,instances/satlib-bmc/bmc-ibm-3.cnf
+bmc-ibm-6.cnf,satlib-bmc,bounded model checking,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/bmc.tar.gz,,instances/satlib-bmc/bmc-ibm-6.cnf
+flat30-23.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat30-60.tar.gz,,instances/satlib-flat/flat30-23.cnf
+flat30-26.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat30-60.tar.gz,,instances/satlib-flat/flat30-26.cnf
+flat30-66.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat30-60.tar.gz,,instances/satlib-flat/flat30-66.cnf
+flat50-106.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat50-115.tar.gz,,instances/satlib-flat/flat50-106.cnf
+flat50-592.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat50-115.tar.gz,,instances/satlib-flat/flat50-592.cnf
+flat50-872.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat50-115.tar.gz,,instances/satlib-flat/flat50-872.cnf
+flat100-3.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat100-239.tar.gz,,instances/satlib-flat/flat100-3.cnf
+flat100-33.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat100-239.tar.gz,,instances/satlib-flat/flat100-33.cnf
+flat100-56.cnf,satlib-flat,graph colouring flat,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/flat100-239.tar.gz,,instances/satlib-flat/flat100-56.cnf
+uf50-0389.cnf,satlib-random3sat,random 3-SAT uf (sat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf50-218.tar.gz,,instances/satlib-random3sat/uf50-0389.cnf
+uf50-0431.cnf,satlib-random3sat,random 3-SAT uf (sat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf50-218.tar.gz,,instances/satlib-random3sat/uf50-0431.cnf
+uf50-0443.cnf,satlib-random3sat,random 3-SAT uf (sat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf50-218.tar.gz,,instances/satlib-random3sat/uf50-0443.cnf
+uf50-0977.cnf,satlib-random3sat,random 3-SAT uf (sat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf50-218.tar.gz,,instances/satlib-random3sat/uf50-0977.cnf
+uf100-0116.cnf,satlib-random3sat,random 3-SAT uf (sat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf100-430.tar.gz,,instances/satlib-random3sat/uf100-0116.cnf
+uf100-0367.cnf,satlib-random3sat,random 3-SAT uf (sat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf100-430.tar.gz,,instances/satlib-random3sat/uf100-0367.cnf
+uf100-0617.cnf,satlib-random3sat,random 3-SAT uf (sat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf100-430.tar.gz,,instances/satlib-random3sat/uf100-0617.cnf
+uf100-0916.cnf,satlib-random3sat,random 3-SAT uf (sat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uf100-430.tar.gz,,instances/satlib-random3sat/uf100-0916.cnf
+uuf50-0144.cnf,satlib-random3sat,random 3-SAT uuf (unsat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf50-218.tar.gz,,instances/satlib-random3sat/uuf50-0144.cnf
+uuf50-0153.cnf,satlib-random3sat,random 3-SAT uuf (unsat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf50-218.tar.gz,,instances/satlib-random3sat/uuf50-0153.cnf
+uuf50-028.cnf,satlib-random3sat,random 3-SAT uuf (unsat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf50-218.tar.gz,,instances/satlib-random3sat/uuf50-028.cnf
+uuf50-0293.cnf,satlib-random3sat,random 3-SAT uuf (unsat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf50-218.tar.gz,,instances/satlib-random3sat/uuf50-0293.cnf
+uuf100-0354.cnf,satlib-random3sat,random 3-SAT uuf (unsat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf100-430.tar.gz,,instances/satlib-random3sat/uuf100-0354.cnf
+uuf100-0435.cnf,satlib-random3sat,random 3-SAT uuf (unsat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf100-430.tar.gz,,instances/satlib-random3sat/uuf100-0435.cnf
+uuf100-0676.cnf,satlib-random3sat,random 3-SAT uuf (unsat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf100-430.tar.gz,,instances/satlib-random3sat/uuf100-0676.cnf
+uuf100-0878.cnf,satlib-random3sat,random 3-SAT uuf (unsat),SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/uuf100-430.tar.gz,,instances/satlib-random3sat/uuf100-0878.cnf
+ais10.cnf,satlib-ais,all-interval series,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ais.tar.gz,,instances/satlib-ais/ais10.cnf
+ais12.cnf,satlib-ais,all-interval series,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ais.tar.gz,,instances/satlib-ais/ais12.cnf
+ais6.cnf,satlib-ais,all-interval series,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ais.tar.gz,,instances/satlib-ais/ais6.cnf
+ais8.cnf,satlib-ais,all-interval series,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/ais.tar.gz,,instances/satlib-ais/ais8.cnf
+qg3-08.cnf,satlib-qg,quasigroup,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz,,instances/satlib-qg/qg3-08.cnf
+qg3-09.cnf,satlib-qg,quasigroup,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz,,instances/satlib-qg/qg3-09.cnf
+qg4-08.cnf,satlib-qg,quasigroup,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz,,instances/satlib-qg/qg4-08.cnf
+qg4-09.cnf,satlib-qg,quasigroup,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz,,instances/satlib-qg/qg4-09.cnf
+qg6-09.cnf,satlib-qg,quasigroup,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz,,instances/satlib-qg/qg6-09.cnf
+qg7-09.cnf,satlib-qg,quasigroup,SATLIB,https://www.cs.ubc.ca/~hoos/SATLIB/Benchmarks/SAT/QG.tar.gz,,instances/satlib-qg/qg7-09.cnf
+battleship-14-26-sat.cnf,gbd-main-sample,battleship,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/7083b70c1976162e2693d7a493717ffd,sat,instances/gbd-main-sample/battleship-14-26-sat.cnf
+arles_thres20_p10_r7532.cnf,gbd-main-sample,p-center,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/d971241ca861121371d20be1d61c15a3,unsat,instances/gbd-main-sample/arles_thres20_p10_r7532.cnf
+intervals327.cnf,gbd-main-sample,interval-matching,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/67904554c73addf89fe675bd8e494641,unsat,instances/gbd-main-sample/intervals327.cnf
+puzzle30_sat.cnf,gbd-main-sample,sliding-puzzle,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/6c34b7032712e16b08d97a0449d610e2,sat,instances/gbd-main-sample/puzzle30_sat.cnf
+gto_p60c238-sc2018.cnf,gbd-main-sample,grandtour-puzzle,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/3f67f6767764855e516e5394be1145e5,unsat,instances/gbd-main-sample/gto_p60c238-sc2018.cnf
+myciel6-cn.used-as.sat04-319.cnf,gbd-main-sample,coloring-mycielski-graph,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/482295be38dc1d63a16f3cf649ef7ef6,unsat,instances/gbd-main-sample/myciel6-cn.used-as.sat04-319.cnf
+SGI_30_80_26_70_4-log.shuffled-as.sat03-208.cnf,gbd-main-sample,subgraph-isomorphism,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/39fba35826ce8c87cd8e8de1969b2dd2,unsat,instances/gbd-main-sample/SGI_30_80_26_70_4-log.shuffled-as.sat03-208.cnf
+size_5_5_5_i198_r12.cnf,gbd-main-sample,tensors,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/7a67847b81b414d659f005200cf56f6b,sat,instances/gbd-main-sample/size_5_5_5_i198_r12.cnf
+pmg-12-UNSAT.sat05-3940.reshuffled-07.cnf,gbd-main-sample,long-learned-clauses,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/a64f3c1afd7e0f6165efbe9fc2fc8003,unsat,instances/gbd-main-sample/pmg-12-UNSAT.sat05-3940.reshuffled-07.cnf
+jkkk-one-one-10-34-sat.cnf,gbd-main-sample,ensemble-computation,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/67aa1a256f92020dccdf66b235de3986,sat,instances/gbd-main-sample/jkkk-one-one-10-34-sat.cnf
+lec_mult_DvK_11x10.sanitized.cnf,gbd-main-sample,miter,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/278aa933fdef642f33fb02a2b18717c1,unsat,instances/gbd-main-sample/lec_mult_DvK_11x10.sanitized.cnf
+mdp-36-11-sat.cnf,gbd-main-sample,minimum-disagreement-parity,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/6fa8b4b7f4b059bd46913dbe741c0b94,sat,instances/gbd-main-sample/mdp-36-11-sat.cnf
+div-mitern171.cnf,gbd-main-sample,circuit-equivalence-checking,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/fe800e62b55609cb152965c223e72280,unsat,instances/gbd-main-sample/div-mitern171.cnf
+2013113162201nw.shuffled-as.sat03-1668.cnf,gbd-main-sample,purdom-instances,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/e4ac15cf2373fe0a3601065225178916,sat,instances/gbd-main-sample/2013113162201nw.shuffled-as.sat03-1668.cnf
+ramsey_3_6_18.normalised.cnf,gbd-main-sample,ramsey-numbers,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/9118e76885506476cd50cef8b2ec5def,unknown,instances/gbd-main-sample/ramsey_3_6_18.normalised.cnf
+jgiraldezlevy.2200.9086.08.40.41.cnf,gbd-main-sample,random-modularity,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/0fa9521ff633b27be11525a7b0f7d8b6,sat,instances/gbd-main-sample/jgiraldezlevy.2200.9086.08.40.41.cnf
+mp1-ps_5000_21250_3_0_0.8_0_1.50_6.cnf,gbd-main-sample,popularity-similarity,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/2a53e9c6a25a50d753a94ead66065826,unsat,instances/gbd-main-sample/mp1-ps_5000_21250_3_0_0.8_0_1.50_6.cnf
+simon-r24-1.sanitized.cnf,gbd-main-sample,cryptography-simon,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/3129198788f182ce6955b18aa3c7e61e,sat,instances/gbd-main-sample/simon-r24-1.sanitized.cnf
+gensys-icl002.shuffled-as.sat05-2714.cnf,gbd-main-sample,quasigroup-completion,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/70af2c3bfd44bcf9baa2a9605f4a17fe,unsat,instances/gbd-main-sample/gensys-icl002.shuffled-as.sat05-2714.cnf
+rubikcube701-sc2017.cnf,gbd-main-sample,rubikcube,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/047c92e7c0a36a23d8107f4313517719,unsat,instances/gbd-main-sample/rubikcube701-sc2017.cnf
+Schur_161_5_d38.cnf,gbd-main-sample,coloring,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/b172b4c218f1e44e205575d2b51e82c4,unsat,instances/gbd-main-sample/Schur_161_5_d38.cnf
+instance_n6_i6_pp_ci_ce.cnf,gbd-main-sample,parity-games,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/fdfcd52a21824b7181d66672f283ba04,sat,instances/gbd-main-sample/instance_n6_i6_pp_ci_ce.cnf
+case11.normalised.cnf,gbd-main-sample,unknown-cases,GBD SAT Competition main 2022-2025,https://benchmark-database.de/file/2de9b79919882078aea76f297fc923e5,sat,instances/gbd-main-sample/case11.normalised.cnf
+urquhart3_25bis.shuffled.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/01d142c43f3ce9a8c5ef7a1ecdbb6cba,unsat,instances/gbd-tseitin-formulas/urquhart3_25bis.shuffled.cnf
+tseitin_grid_n14_m14.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/47a1a6f5687ed19c5c0f77c2c81f3f81,unsat,instances/gbd-tseitin-formulas/tseitin_grid_n14_m14.cnf
+tseitin_n196_d3.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/9cdf94203777c9f036f412bef1cc7c85,unsat,instances/gbd-tseitin-formulas/tseitin_n196_d3.cnf
+rphp_p14_r14.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/9f7ec7ef3a908c2e93b5553670a207b1,unsat,instances/gbd-relativized-pigeon-hole/rphp_p14_r14.cnf
+tseitin_grid_n16_m16.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/c23aed727ae2d9cbb888d771991995aa,unsat,instances/gbd-tseitin-formulas/tseitin_grid_n16_m16.cnf
+tseitin_n192_d3.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/d21199e73859ca35386912c5c475d6c7,unsat,instances/gbd-tseitin-formulas/tseitin_n192_d3.cnf
+rphp_p6_r28.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/d518d21a9d851741940749cb59f558af,unsat,instances/gbd-relativized-pigeon-hole/rphp_p6_r28.cnf
+tseitin_n200_d3.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/eede03732955f620b5291f9dcf9f95df,unsat,instances/gbd-tseitin-formulas/tseitin_n200_d3.cnf
+mod2c-rand3bip-sat-240-2.shuffled-as.sat05-2519.cnf,gbd-random-graph-xorsat,random-graph-xorsat,GBD,https://benchmark-database.de/file/fff3f8c76467cdf9d92689969fd94281,sat,instances/gbd-random-graph-xorsat/mod2c-rand3bip-sat-240-2.shuffled-as.sat05-2519.cnf
+Urquhart-s3-b3.shuffled-as.sat03-1556.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/0297c2a35f116ffd5382aea5b421e6df,unsat,instances/gbd-tseitin-formulas/Urquhart-s3-b3.shuffled-as.sat03-1556.cnf
+php15-mixed-15percent-blocked.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/03e9d1abe418a1727bbf2ead77d69d02,unknown,instances/gbd-pigeon-hole/php15-mixed-15percent-blocked.cnf
+or_randxor_k3_n600_m600.cnf,gbd-or_randxor,or_randxor,GBD,https://benchmark-database.de/file/0be1e12a8e7282d1a4e389bb90f6dbc7,unsat,instances/gbd-or_randxor/or_randxor_k3_n600_m600.cnf
+mchess16-mixed-35percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/112b0ac22b2a567cd3badfed3a5497fd,unsat,instances/gbd-mutilated-chessboard/mchess16-mixed-35percent-blocked.cnf
+tseitin_d3_n10000.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/1153a473e1d5dd21ccd33189d594a4aa,unsat,instances/gbd-tseitin-formulas/tseitin_d3_n10000.cnf
+rphp_p20_r20.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/189e5991b041a89700513106988e720d,unsat,instances/gbd-relativized-pigeon-hole/rphp_p20_r20.cnf
+tseitin_grid_n100_m100.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/1a20649a8c79d6675d934cec271d573f,unsat,instances/gbd-tseitin-formulas/tseitin_grid_n100_m100.cnf
+rphp_p60_r60.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/23c4e178c94c0dff82ea6c87abed7ecc,unsat,instances/gbd-relativized-pigeon-hole/rphp_p60_r60.cnf
+tseitin_d3_n200.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/385e2c7010a419a9bd47b9258c9d2903,unsat,instances/gbd-tseitin-formulas/tseitin_d3_n200.cnf
+mchess18-mixed-45percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/41457ee03686b32962c12445524f62a9,unsat,instances/gbd-mutilated-chessboard/mchess18-mixed-45percent-blocked.cnf
+php-010-009.shuffled-as.sat05-1185.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/44092fcc83a5cba81419e82cfd18602c,unsat,instances/gbd-pigeon-hole/php-010-009.shuffled-as.sat05-1185.cnf
+tseitingrid7x160_shuffled-sc2016.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/4d2f74ef97b6d40ebd71f85dcb75c543,unsat,instances/gbd-tseitin-formulas/tseitingrid7x160_shuffled-sc2016.cnf
+or_randxor_k3_n520_m520.cnf,gbd-or_randxor,or_randxor,GBD,https://benchmark-database.de/file/4fdcf4248a332c1c9a89d37439c879a9,unsat,instances/gbd-or_randxor/or_randxor_k3_n520_m520.cnf
+rphp_p30_r30.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/54ab5a53d2fdfcda16ec74768b29f901,unsat,instances/gbd-relativized-pigeon-hole/rphp_p30_r30.cnf
+php18-mixed-35percent-blocked.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/578b5e6a2f0b295168cb6c5420810a72,unsat,instances/gbd-pigeon-hole/php18-mixed-35percent-blocked.cnf
+mchess18-mixed-25percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/644fd765d26bd4a380922ccd0f594c58,unsat,instances/gbd-mutilated-chessboard/mchess18-mixed-25percent-blocked.cnf
+mchess20-mixed-25percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/6aacae96461cb65176942b6dc88ea470,unsat,instances/gbd-mutilated-chessboard/mchess20-mixed-25percent-blocked.cnf
+mod2c-rand3bip-sat-250-2.shuffled-as.sat05-2534.cnf,gbd-random-graph-xorsat,random-graph-xorsat,GBD,https://benchmark-database.de/file/73063c6257a4ffc29f5bea7028403a64,sat,instances/gbd-random-graph-xorsat/mod2c-rand3bip-sat-250-2.shuffled-as.sat05-2534.cnf
+mchess20-mixed-45percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/751afd7ddf8f242ed7bd93517ba82149,unsat,instances/gbd-mutilated-chessboard/mchess20-mixed-45percent-blocked.cnf
+or_randxor_k3_n640_m640.cnf,gbd-or_randxor,or_randxor,GBD,https://benchmark-database.de/file/758f9ed67b4d2068c209157335e07266,unsat,instances/gbd-or_randxor/or_randxor_k3_n640_m640.cnf
+or_randxor_k3_n560_m560.cnf,gbd-or_randxor,or_randxor,GBD,https://benchmark-database.de/file/828e1066a477e98e8d834528df3fc874,unsat,instances/gbd-or_randxor/or_randxor_k3_n560_m560.cnf
+tseitin_d3_n160.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/835ac60ca83af6f334b64b61c4ad345b,unsat,instances/gbd-tseitin-formulas/tseitin_d3_n160.cnf
+mchess22-mixed-45percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/87ec32f70c5e3a279e636f7f62e70a19,unsat,instances/gbd-mutilated-chessboard/mchess22-mixed-45percent-blocked.cnf
+mchess16-mixed-45percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/8d458780fb74c28c01a5fe89990ad521,unsat,instances/gbd-mutilated-chessboard/mchess16-mixed-45percent-blocked.cnf
+php18-mixed-15percent-blocked.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/964162c1faee2c1e3a4dfa4f9c75c34f,unknown,instances/gbd-pigeon-hole/php18-mixed-15percent-blocked.cnf
+php17-mixed-15percent-blocked.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/99d134de6323a845a2828596a48bbb1d,unknown,instances/gbd-pigeon-hole/php17-mixed-15percent-blocked.cnf
+php17-mixed-35percent-blocked.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/a6d7268b35eec18656a85ad91b0413e9,unsat,instances/gbd-pigeon-hole/php17-mixed-35percent-blocked.cnf
+rook-47-0-1.cnf,gbd-rooks,rooks,GBD,https://benchmark-database.de/file/a7a9ca7e06b6b1e979950ea96183d07d,unsat,instances/gbd-rooks/rook-47-0-1.cnf
+php16-mixed-15percent-blocked.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/b3840e295097a13e6697fff6be813eeb,unknown,instances/gbd-pigeon-hole/php16-mixed-15percent-blocked.cnf
+mchess22-mixed-35percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/cd86fbfd8b7e0d66ec5fe8fe85c014d3,unsat,instances/gbd-mutilated-chessboard/mchess22-mixed-35percent-blocked.cnf
+tph8.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/d17aa530bbd09452b0f32daf4ab9c8f0,unsat,instances/gbd-pigeon-hole/tph8.cnf
+mchess16-mixed-25percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/d7f381cd99ca40ba3324c8cc03a54269,unsat,instances/gbd-mutilated-chessboard/mchess16-mixed-25percent-blocked.cnf
+or_randxor_k3_n540_m540.cnf,gbd-or_randxor,or_randxor,GBD,https://benchmark-database.de/file/e6d247292b525447a220323901842e4c,unsat,instances/gbd-or_randxor/or_randxor_k3_n540_m540.cnf
+rphp_p8_r250.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/eaf2f0803dd2045f1b189ee834ef0c8f,unsat,instances/gbd-relativized-pigeon-hole/rphp_p8_r250.cnf
+mchess22-mixed-25percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/fb5d0254bc4b8d258eb84ea1dbcdda13,unsat,instances/gbd-mutilated-chessboard/mchess22-mixed-25percent-blocked.cnf
+mchess18-mixed-35percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/fe8b1ef742724947620a419d0180a640,unsat,instances/gbd-mutilated-chessboard/mchess18-mixed-35percent-blocked.cnf
+Urquhart-s5-b4.shuffled.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/ff5170c690129f8c94658e82b6aab05c,unsat,instances/gbd-tseitin-formulas/Urquhart-s5-b4.shuffled.cnf
+mchess20-mixed-35percent-blocked.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/ff867fd35aa52058382a8b0c21cd1f38,unsat,instances/gbd-mutilated-chessboard/mchess20-mixed-35percent-blocked.cnf
+marg5x5.shuffled-as.sat03-1455.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/07b476c83150d3cb7e08f5d045e255ab,unsat,instances/gbd-tseitin-formulas/marg5x5.shuffled-as.sat03-1455.cnf
+or_randxor_k3_n510_m510.sanitized.cnf,gbd-or_randxor,or_randxor,GBD,https://benchmark-database.de/file/0ef029cb7616d4a89eb6d1f63e89f67e,unsat,instances/gbd-or_randxor/or_randxor_k3_n510_m510.sanitized.cnf
+urqh1c5x5.shuffled-as.sat03-1468.cnf.mis-103.debugged.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/0fa8623240b5c14c1308f863a6dc88ab,unsat,instances/gbd-tseitin-formulas/urqh1c5x5.shuffled-as.sat03-1468.cnf.mis-103.debugged.cnf
+rphp_p8_r170.sanitized.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/1156429862d3c03160406d6d1a786f11,unsat,instances/gbd-relativized-pigeon-hole/rphp_p8_r170.sanitized.cnf
+two-trees-511v.sanitized.cnf,gbd-binary-tree-parity,binary-tree-parity,GBD,https://benchmark-database.de/file/16c5482d8e658b54e20d59cfd4b1d588,sat,instances/gbd-binary-tree-parity/two-trees-511v.sanitized.cnf
+rook-42-0-1.cnf,gbd-rooks,rooks,GBD,https://benchmark-database.de/file/2115182958f6cfb5a172a24f989b86dd,unsat,instances/gbd-rooks/rook-42-0-1.cnf
+tseitin_d3_n158.sanitized.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/24bdfb34654b1aa703fae31ea91e7c7f,unsat,instances/gbd-tseitin-formulas/tseitin_d3_n158.sanitized.cnf
+mchess_17.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/2c3c28f6d939d157e909c57a265fc908,unsat,instances/gbd-mutilated-chessboard/mchess_17.cnf
+rphp_p8_r160.sanitized.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/2dd4b14a8a820e7baa073554ae2c6cb0,unsat,instances/gbd-relativized-pigeon-hole/rphp_p8_r160.sanitized.cnf
+tseitingrid6x200_shuffled.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/35789168b67a74985804902008251269,unsat,instances/gbd-tseitin-formulas/tseitingrid6x200_shuffled.cnf
+tseitin_grid_n11_m20.sanitized.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/36dbc206c7d9773bebb03f752070cee9,unsat,instances/gbd-tseitin-formulas/tseitin_grid_n11_m20.sanitized.cnf
+tseitin_d3_n174.sanitized.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/556cf803f9de4b2ec688825b5ff7e325,unsat,instances/gbd-tseitin-formulas/tseitin_d3_n174.sanitized.cnf
+two-trees-1023v.sanitized.cnf,gbd-binary-tree-parity,binary-tree-parity,GBD,https://benchmark-database.de/file/7db30d12cb06f0dc2f30abff80d96d6a,sat,instances/gbd-binary-tree-parity/two-trees-1023v.sanitized.cnf
+mchess_16.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/8704094951693f99fd21403a039c8131,unsat,instances/gbd-mutilated-chessboard/mchess_16.cnf
+FmlaImplyChain_3_7_8.sanitized.cnf,gbd-equivalence-chain-principle,equivalence-chain-principle,GBD,https://benchmark-database.de/file/8d2dfc50c1759dc11a6564d5c368c6df,unsat,instances/gbd-equivalence-chain-principle/FmlaImplyChain_3_7_8.sanitized.cnf
+urq45.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/aa39c6d885d283a085d033ab7b89f8c8,unsat,instances/gbd-tseitin-formulas/urq45.cnf
+StConn_7_128.sanitized.cnf,gbd-st-connectivity-principle,st-connectivity-principle,GBD,https://benchmark-database.de/file/b3c587501567db72e6e66c6930cf15ed,unsat,instances/gbd-st-connectivity-principle/StConn_7_128.sanitized.cnf
+StConn_8_32.sanitized.cnf,gbd-st-connectivity-principle,st-connectivity-principle,GBD,https://benchmark-database.de/file/b3f53d4c67b234d27e21f5e56bfd39e8,unsat,instances/gbd-st-connectivity-principle/StConn_8_32.sanitized.cnf
+tseitin_d3_n162.sanitized.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/c69c5163c9087ffe770743bd4cdafcc9,unsat,instances/gbd-tseitin-formulas/tseitin_d3_n162.sanitized.cnf
+clique_n2_k10.sanitized.cnf,gbd-clique-formulas,clique-formulas,GBD,https://benchmark-database.de/file/cb2e8b7fada420c5046f587ea754d052,unsat,instances/gbd-clique-formulas/clique_n2_k10.sanitized.cnf
+mchess_15.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/ec84eecb124c63d4757e083dd0e5a9ff,unsat,instances/gbd-mutilated-chessboard/mchess_15.cnf
+FmlaImplyChain_3_7_7.sanitized.cnf,gbd-equivalence-chain-principle,equivalence-chain-principle,GBD,https://benchmark-database.de/file/f18c7c7b8666458fd04ea7a253ae1e20,unsat,instances/gbd-equivalence-chain-principle/FmlaImplyChain_3_7_7.sanitized.cnf
+bphp_p23_h22.sanitized.cnf,gbd-binary-pigeon-hole,binary-pigeon-hole,GBD,https://benchmark-database.de/file/fa5c6d6736a42650656c5bc018413254,unsat,instances/gbd-binary-pigeon-hole/bphp_p23_h22.sanitized.cnf
+tseitin_n188_d3.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/42f1311ce504db8cc0cb590a568da20a,unknown,instances/gbd-tseitin-formulas/tseitin_n188_d3.cnf
+mchess_20.cnf,gbd-mutilated-chessboard,mutilated-chessboard,GBD,https://benchmark-database.de/file/45742d067cc851edc1201d8a02586eac,unsat,instances/gbd-mutilated-chessboard/mchess_20.cnf
+harder-fphp-016-015.sat05-1230.reshuffled-07.cnf,gbd-pigeon-hole,pigeon-hole,GBD,https://benchmark-database.de/file/6f40bd5ac85e2a53b392d8f0369e7f1f,unsat,instances/gbd-pigeon-hole/harder-fphp-016-015.sat05-1230.reshuffled-07.cnf
+tseitin_grid_n12_m12.cnf,gbd-tseitin-formulas,tseitin-formulas,GBD,https://benchmark-database.de/file/77a0d54f2fb3740a9a321623c0c10f3e,unsat,instances/gbd-tseitin-formulas/tseitin_grid_n12_m12.cnf
+mod2c-rand3bip-sat-250-3.shuffled-as.sat05-2535.cnf,gbd-random-graph-xorsat,random-graph-xorsat,GBD,https://benchmark-database.de/file/b5431f41e3264c64508c30da215c69c6,sat,instances/gbd-random-graph-xorsat/mod2c-rand3bip-sat-250-3.shuffled-as.sat05-2535.cnf
+rphp5_050_shuffled.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/cb950b9accfb53eb98f77b0f995ac0ae,unsat,instances/gbd-relativized-pigeon-hole/rphp5_050_shuffled.cnf
+rphp5_085_shuffled.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/e12874b16df577b301608d03731595d8,unsat,instances/gbd-relativized-pigeon-hole/rphp5_085_shuffled.cnf
+rphp_p25_r25.cnf,gbd-relativized-pigeon-hole,relativized-pigeon-hole,GBD,https://benchmark-database.de/file/e430acf720b63044e5c825a00a76b0eb,unsat,instances/gbd-relativized-pigeon-hole/rphp_p25_r25.cnf
+9symml_gr_2pin_w5.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/8846c4e670244c665607ebc6d0a9a5cc,unsat,instances/gbd-fpga-routing/9symml_gr_2pin_w5.shuffled.cnf
+9symml_gr_rcs_w5.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/42ed227bc5b6e9fbb40699f87dc4d161,unsat,instances/gbd-fpga-routing/9symml_gr_rcs_w5.shuffled.cnf
+aloul-chnl11-13.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/7399b86263f8b97f37480968786d1a9a,unsat,instances/gbd-fpga-routing/aloul-chnl11-13.cnf
+aloul-sr06-chnl10-13.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/9421f2f63e63850f146c2e2d9413820c,unsat,instances/gbd-fpga-routing/aloul-sr06-chnl10-13.cnf
+alu2_gr_rcs_w7.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/34aebb93dc0f9f68f6cc8b51efe1cc0c,unsat,instances/gbd-fpga-routing/alu2_gr_rcs_w7.shuffled.cnf
+apex7_gr_2pin_w4.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/236316907366f4bdf1528297f457779d,unsat,instances/gbd-fpga-routing/apex7_gr_2pin_w4.shuffled.cnf
+c499_gr_2pin_w5.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/a2392859bd6719021ced9756c30c8933,unsat,instances/gbd-fpga-routing/c499_gr_2pin_w5.shuffled.cnf
+c499_gr_rcs_w5.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/affcb81bcd07d73012f772e174cdab68,unsat,instances/gbd-fpga-routing/c499_gr_rcs_w5.shuffled.cnf
+c880_gr_rcs_w5.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/1f693da03f63d7fe318e511fe32fd09d,unsat,instances/gbd-fpga-routing/c880_gr_rcs_w5.shuffled.cnf
+c880_gr_rcs_w6.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/73279b00b13e6099b1fd727378b0dcae,unsat,instances/gbd-fpga-routing/c880_gr_rcs_w6.shuffled.cnf
+example2_gr_2pin_w5.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/6486cd04a3965e50cc0fa261511b86fc,unsat,instances/gbd-fpga-routing/example2_gr_2pin_w5.shuffled.cnf
+example2_gr_rcs_w5.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/15a96101f9621bd5ed5edf9540c54f55,unsat,instances/gbd-fpga-routing/example2_gr_rcs_w5.shuffled.cnf
+homer06.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/3c194bebd33c343386d0cd3225b6faac,unsat,instances/gbd-fpga-routing/homer06.shuffled.cnf
+homer07.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/95bb75b5ed3f63de357b4d406f0359d9,unsat,instances/gbd-fpga-routing/homer07.shuffled.cnf
+bart23.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/e88d7cee13b8236278250494837bb819,sat,instances/gbd-fpga-routing/bart23.shuffled.cnf
+bart17.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/68fb9e8640946901d3957dc0499bfc4d,sat,instances/gbd-fpga-routing/bart17.shuffled.cnf
+vda_gr_rcs_w9.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/59ded647826181af059f60779b875e67,sat,instances/gbd-fpga-routing/vda_gr_rcs_w9.shuffled.cnf
+vda_gr_rcs_w8.shuffled.cnf,gbd-fpga-routing,fpga-routing,GBD,https://benchmark-database.de/file/4c89e8704c4970eaa101e160cc0710dc,sat,instances/gbd-fpga-routing/vda_gr_rcs_w8.shuffled.cnf

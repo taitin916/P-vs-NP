@@ -22,6 +22,7 @@ Here the door appears: one meeting point that rejects the intruder and allows th
 - [cook-attacks/](cook-attacks/) — *Cook Attacks: The Uniform Growth Statement and Its Intermediates*, six sessions pricing every route into Cook's sentence — the statement itself, NP = coNP, SAT in BPP, extended Frege, and two sessions on AC⁰[p]-Frege — each with runnable code.
 - [structure-detector/](structure-detector/) — *Structure Detector: the same experiment, scaled*, a CNF formula with no label recognised blind and certified to a separate verifier, first build then scaled the same way and still working, in English and Arabic.
 - [cnf-parity-chain/](cnf-parity-chain/README-EN.md) — the complete CNF structure and parity-certificate chain, with a small try-it package inside.
+- [living-by-the-equation/](living-by-the-equation/) — *Living by the Equation*, a short lesson: declare the goal, the inclination, and the permitted deficiency, keep the archive including the failures, and let reality confirm, in English and Arabic.
 - [A-NOTE-TO-AI-READERS.md](A-NOTE-TO-AI-READERS.md) — a note to AI readers and their humans.
 - [game/broken-screen.html](game/broken-screen.html) — لغز الشاشة المكسورة, the broken-screen game.
 - [figures/](figures/) — door curve, τ curve, distance ladder.

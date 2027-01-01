@@ -44,6 +44,7 @@ map, and the seeded verification witness.
   growth coordinate one gate at a time, each with runnable code.
 - [`structure-detector/`](structure-detector/) — *Structure Detector: the same experiment, scaled*, recognised blind and certified to a separate verifier, first build then scaled the same way and still working.
 - [cnf-parity-chain/](cnf-parity-chain/README-EN.md) — the complete CNF structure and parity-certificate chain (detectors, 259 benchmarks, semantic detector, Lean verifier, reviews), with a small try-it package inside.
+- [`living-by-the-equation/`](living-by-the-equation/) — *Living by the Equation*, a short lesson in working and living by the equation: goal, inclination, archive including failures, deficiency bound before measuring, confirmation returning to the archive.
 - [`A-NOTE-TO-AI-READERS.md`](A-NOTE-TO-AI-READERS.md) — a note to
   AI readers and their humans.
 - [`game/broken-screen.html`](game/broken-screen.html) — the
